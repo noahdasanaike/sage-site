@@ -94,14 +94,14 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2018</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">5,516</td><td class="num">73%</td><td class="num">1,590,998</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Bosnia and Herzegovina&amp;y=2018">[map]</a></td></tr>
-<tr><td></td><td>Presidential</td><td>Bosniak member</td><td class="num"></td><td class="num">3,276</td><td class="num">66%</td><td class="num">569,546</td><td>yes</td><td></td></tr>
-<tr><td></td><td>Presidential</td><td>Croat member</td><td class="num"></td><td class="num">3,276</td><td class="num">66%</td><td class="num">408,359</td><td>yes</td><td></td></tr>
-<tr><td></td><td>Presidential</td><td>Serb member</td><td class="num"></td><td class="num">2,240</td><td class="num">82%</td><td class="num">650,939</td><td>yes</td><td></td></tr>
 <tr><td>2022</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">5,557</td><td class="num">75%</td><td class="num">1,529,147</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Bosnia and Herzegovina&amp;y=2022">[map]</a></td></tr>
 <tr><td></td><td>Presidential</td><td>Bosniak member</td><td class="num"></td><td class="num">3,318</td><td class="num">67%</td><td class="num">556,531</td><td>yes</td><td></td></tr>
 <tr><td></td><td>Presidential</td><td>Croat member</td><td class="num"></td><td class="num">3,318</td><td class="num">67%</td><td class="num">391,493</td><td>yes</td><td></td></tr>
 <tr><td></td><td>Presidential</td><td>Serb member</td><td class="num"></td><td class="num">2,239</td><td class="num">87%</td><td class="num">611,651</td><td>yes</td><td></td></tr>
+<tr><td>2018</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">5,516</td><td class="num">73%</td><td class="num">1,590,998</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Bosnia and Herzegovina&amp;y=2018">[map]</a></td></tr>
+<tr><td></td><td>Presidential</td><td>Bosniak member</td><td class="num"></td><td class="num">3,276</td><td class="num">66%</td><td class="num">569,546</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Presidential</td><td>Croat member</td><td class="num"></td><td class="num">3,276</td><td class="num">66%</td><td class="num">408,359</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Presidential</td><td>Serb member</td><td class="num"></td><td class="num">2,240</td><td class="num">82%</td><td class="num">650,939</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -129,6 +129,10 @@ Python: import sage
 <ul><li>Središnje izborno povjerenstvo Bosne i Hercegovine</li></ul>
     <h2>Notes</h2>
 <ul><li>Results are the House of Representatives of the Parliamentary Assembly of Bosnia and Herzegovina (Federation and Republika Srpska parts) and the three members of the Presidency, distinguished by special_type. NAME1 is the entity. Postal, absentee, and mobile-team ballots are counted centrally and are not included. Thiessen polygons are generated per contest over the territory that votes in it.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Bosnia and Herzegovina data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Stored place name columns as text in every file; official codes in Mexico, Kenya, Sweden, and Bosnia and Herzegovina have their leading zeros again</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Replaced Bosnia and Herzegovina's data, which had been the two entity parliaments, with the House of Representatives of Bosnia and Herzegovina and the three members of the Presidency, 2018 and 2022, at polling station-level; polling stations are now located by building, and stations that could not be found are Missing</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Gave polling places in Greece, Argentina, Denmark, and Bosnia and Herzegovina the Thiessen polygons they had been missing, including all of Greece 2019, and set polling places located outside their own province in Argentina 2023 to Missing</li><li><span class="cl-ver">v0.7, January 24th, 2025</span>Fixed Bosnia and Herzegovina Thiessen polygons</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

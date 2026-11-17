@@ -5,6 +5,7 @@ Inputs (all in this repo):
   src/country_meta.json     unit type, sources and notes per country (build/collect_meta.py)
   data/sage_coverage.json   one row per contest (from the coverage build)
   data/sage_downloads.json  download paths and sizes (from build_final.py)
+The changelog on each country page is the entries of the changelog in src/home.html that name the country.
 Outputs: index.html, style.css, <slug>/index.html, sitemap.xml, robots.txt, 404.html.
 
 Usage: python build/build_site.py
@@ -100,6 +101,9 @@ style += """
         .table-scroll { overflow-x: auto; }
         .dl-size { color: #888; }
         td .dl { white-space: nowrap; margin-right: 6px; }
+        ul.changelog { padding-left: 1.1em; }
+        ul.changelog li { margin-bottom: 0.6em; }
+        .cl-ver { display: block; color: #888; font-size: 0.85em; }
 """
 wr('style.css', style)
 
@@ -128,7 +132,85 @@ h = h.replace('const EXPLORER_URL = "explore/";', f'const EXPLORER_URL = "{EXPLO
 anchor = '<tbody id="coverage-body"></tbody>'
 assert h.count(anchor) == 1
 h = h.replace(anchor, '<tbody id="coverage-body">\n' + '\n'.join(static_rows) + '\n            </tbody>')
+# anchor for the country pages' "full changelog" link
+assert '<div class="version-section">' in h
+h = h.replace('<div class="version-section">', '<div class="version-section" id="changelog">', 1)
+# newest year first in the expanded country rows
+old_rows = '            rows.forEach(r => {\n                const first = r.year !== prev;'
+assert h.count(old_rows) == 1
+h = h.replace(old_rows, '            rows.slice().sort((a, b) => b.year - a.year).forEach(r => {\n'
+                        '                const first = r.year !== prev;')
 wr('index.html', h)
+
+# ---------------------------------------------------------------- changelog
+def _text(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', s))).strip()
+
+
+def _squash(s):
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def parse_changelog(src):
+    """[(release label, entry html, entry text)], newest first, from the release sections of home.html."""
+    out = []
+    for title, date, body in re.findall(
+            r'<h3 class="version-title">(.*?)</h3>\s*<span class="version-date">(.*?)</span>.*?'
+            r'<div id="changelog-[^"]*" class="abstract-content">(.*?)</div>', src, re.S):
+        title, date = _squash(title).replace('Release ', ''), _squash(date)
+        lis = re.findall(r'<li>(.*?)</li>', body, re.S)
+        if lis:
+            out += [(f'{title}, {date}', _squash(li), _text(li)) for li in lis]
+            continue
+        para = re.search(r'<p class="abstract-text">(.*?)</p>', body, re.S).group(1)
+        if '<br>' in para:  # earlier releases: <strong>v0.89 (date):</strong> text<br>
+            for line in para.split('<br>'):
+                m = re.match(r'\s*<strong>(.*?)\s*\((.*?)\):</strong>(.*)', line, re.S)
+                if m:
+                    out.append((f'{_squash(m.group(1))}, {_squash(m.group(2))}', _squash(m.group(3)), _text(m.group(3))))
+        else:  # one paragraph of clauses separated by semicolons
+            for part in _squash(para).rstrip('.').split(';'):
+                part = part.strip()
+                part = part[:1].upper() + part[1:]
+                out.append((f'{title}, {date}', part, _text(part)))
+    return out
+
+
+CHANGELOG = parse_changelog(home)
+assert CHANGELOG, 'no changelog entries found in src/home.html'
+
+# Other names an entry may use for a country; each is matched as a whole word.
+CL_ALIASES = {
+    'United States of America': ['United States', 'USA', 'US', 'Alaska', 'Arizona'],
+    'United Kingdom': ['UK', 'British', 'Northern Ireland', 'Northern Irish'],
+    'Czechia': ['Czech'], 'Kyrgyzstan': ['Kyrgyz'], 'Cabo Verde': ['Cape Verde'],
+    'Ivory Coast': ["Côte d'Ivoire"], 'Timor-Leste': ['East Timor'],
+    'Democratic Republic of the Congo': ['DRC', 'DR Congo'],
+    'Iran': ['Iranian'], 'Moldova': ['Moldovan'], 'Malawi': ['Malawian'], 'Brazil': ['Brazilian'],
+    'Finland': ['Finnish'], 'Estonia': ['Estonian'], 'Croatia': ['Croatian'], 'Denmark': ['Danish'],
+    'Iceland': ['Icelandic'], 'Hungary': ['Hungarian'], 'Spain': ['Spanish'], 'Australia': ['Australian'],
+    'Austria': ['Austrian'], 'Lithuania': ['Lithuanian'], 'Romania': ['Romanian'], 'Slovakia': ['Slovak'],
+    'Russia': ['Russian'], 'Greece': ['Greek'], 'Portugal': ['Portuguese'], 'France': ['French'],
+    'South Korea': ['South Korean'],
+}
+# Mentions that are not about the country (a US state, a place where something had wrongly been put).
+CL_NOT = {
+    'Georgia': [r'Arizona and Georgia'],
+    'Indonesia': [r'placed in Indonesia'],
+    'Ireland': [r'Northern Ireland'],
+}
+
+
+def changelog_for(c):
+    pat = re.compile(r'\b(?:' + '|'.join(re.escape(x) for x in [c] + CL_ALIASES.get(c, [])) + r')\b')
+    hits = []
+    for label, entry, txt in CHANGELOG:
+        for x in CL_NOT.get(c, []):
+            txt = re.sub(x, '', txt)
+        if pat.search(txt):
+            hits.append((label, entry))
+    return hits
+
 
 # ---------------------------------------------------------------- country pages
 ALSO_CITE = {'Brazil', 'Afghanistan', 'Pakistan', 'Uganda', 'United States of America', 'Malaysia', 'Mexico',
@@ -147,7 +229,7 @@ def dl_cell(f, label):
 
 
 def country_page(c):
-    rows = sorted(contests[c], key=lambda r: (r['year'], str(r['election_type']), str(r['special_type']), r['round'] or 0))
+    rows = sorted(contests[c], key=lambda r: (-r['year'], str(r['election_type']), str(r['special_type']), r['round'] or 0))
     m = meta.get(c, {})
     unit_raw = m.get('unit', '')
     unit = unit_phrase(unit_raw)
@@ -258,6 +340,14 @@ def country_page(c):
 
     also_cite = ('<p>Some of these data come from other researchers&rsquo; collections; see '
                  '<a href="/#attribution">please also cite</a>.</p>') if c in ALSO_CITE else ''
+    cl = changelog_for(c)
+    if cl:
+        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>Changes to the {E(c)} data in each release, from the '
+                   f'<a href="/#changelog">full changelog</a>.</p>\n    <ul class="changelog">'
+                   + ''.join(f'<li><span class="cl-ver">{lab}</span>{ent}</li>' for lab, ent in cl) + '</ul>')
+    else:
+        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>No release has listed a change to the {E(c)} data. '
+                   f'See the <a href="/#changelog">full changelog</a>.</p>')
     i = countries.index(c)
     prev_c, next_c = countries[i - 1], countries[(i + 1) % N]
     page = f"""<!DOCTYPE html>
@@ -324,6 +414,8 @@ Python: import sage
 
     {src_html}
     {notes_html}
+
+    {cl_html}
 
     <h2>Citation</h2>
     <p>{CITE} <a href="{PAPER}">Paper</a> &middot; <a href="{DOI}">Harvard Dataverse</a></p>

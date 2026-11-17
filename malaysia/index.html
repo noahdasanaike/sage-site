@@ -94,17 +94,17 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2008</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">21,822</td><td class="num">89%</td><td class="num">7,738,651</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2008">[map]</a></td></tr>
-<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">206,030</td><td>yes</td><td></td></tr>
-<tr><td>2013</td><td>Legislative (lower house)</td><td>Early</td><td class="num"></td><td class="num">849</td><td class="num">0%</td><td class="num">211,833</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2013">[map]</a></td></tr>
-<tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">25,279</td><td class="num">100%</td><td class="num">10,723,165</td><td>yes</td><td></td></tr>
-<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">119,889</td><td>yes</td><td></td></tr>
-<tr><td>2018</td><td>Legislative (lower house)</td><td>Early</td><td class="num"></td><td class="num">906</td><td class="num">0%</td><td class="num">229,047</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2018">[map]</a></td></tr>
-<tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">28,112</td><td class="num">100%</td><td class="num">11,681,039</td><td>yes</td><td></td></tr>
-<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">172,893</td><td>yes</td><td></td></tr>
 <tr><td>2022</td><td>Legislative (lower house)</td><td>Early</td><td class="num"></td><td class="num">966</td><td class="num">0%</td><td class="num">210,559</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2022">[map]</a></td></tr>
 <tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">38,349</td><td class="num">100%</td><td class="num">15,101,287</td><td>yes</td><td></td></tr>
 <tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">302,134</td><td>yes</td><td></td></tr>
+<tr><td>2018</td><td>Legislative (lower house)</td><td>Early</td><td class="num"></td><td class="num">906</td><td class="num">0%</td><td class="num">229,047</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2018">[map]</a></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">28,112</td><td class="num">100%</td><td class="num">11,681,039</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">172,893</td><td>yes</td><td></td></tr>
+<tr><td>2013</td><td>Legislative (lower house)</td><td>Early</td><td class="num"></td><td class="num">849</td><td class="num">0%</td><td class="num">211,833</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2013">[map]</a></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">25,279</td><td class="num">100%</td><td class="num">10,723,165</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">119,889</td><td>yes</td><td></td></tr>
+<tr><td>2008</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">21,822</td><td class="num">89%</td><td class="num">7,738,651</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;y=2008">[map]</a></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td>Postal</td><td class="num"></td><td class="num">222</td><td class="num">0%</td><td class="num">206,030</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -134,6 +134,10 @@ Python: import sage
 <ul><li>Election Commission of Malaysia</li></ul>
     <h2>Notes</h2>
 <ul><li>Malaysian coalition results align with Wikipedia aggregates, but there seem to be discrepancies in the vote-shares attained by the parties within each coalition.</li><li>Beginning with the 2013 election, results are provided at the saluran (polling-stream) level: each polling district (daerah mengundi) is divided into several streams that share one polling centre and the same geometry. The party column gives the ballot-symbol party (the coalition for BN/PH/PN/GPS or a standalone party), with the component party in party_b and the coalition in party_c. The 2008 election remains at parliamentary-constituency level. Polling-district polygons are Thiessen cells built from the district points (Tindak Malaysia daerah-mengundi centroids where available, otherwise Google-geocoded polling centres), because gazetted polling-district boundaries are not public for Sarawak and do not tile the country&#x27;s unpopulated interior.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Malaysia data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Deepened Malaysia's 2008 election from constituency to polling stream-level</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Deepened Malaysia's 2013, 2018, and 2022 elections from constituency to polling district-level (daerah mengundi)</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Switched Malaysia to per-election parliamentary boundaries</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

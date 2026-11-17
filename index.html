@@ -807,7 +807,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         </table>
     </div>
 
-    <div class="version-section">
+    <div class="version-section" id="changelog">
         <div class="version-header">
             <h3 class="version-title">Release V1.4</h3>
             <span class="version-date">November 1, 2026</span>
@@ -1501,7 +1501,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                 '<th class="num">Round</th><th class="num">Units</th><th class="num">% located</th>' +
                 '<th class="num">Votes</th><th>Polygons</th><th>Download this year</th></tr></thead><tbody>';
             let prev = null;
-            rows.forEach(r => {
+            rows.slice().sort((a, b) => b.year - a.year).forEach(r => {
                 const first = r.year !== prev;
                 html += `<tr${first ? ' class="year-first"' : ''}><td>${first ? r.year : ''}</td>` +
                     `<td>${covEsc(r.election_type ?? '')}</td><td>${covEsc(r.special_type ?? '')}</td>` +

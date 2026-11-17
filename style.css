@@ -446,3 +446,6 @@
         .table-scroll { overflow-x: auto; }
         .dl-size { color: #888; }
         td .dl { white-space: nowrap; margin-right: 6px; }
+        ul.changelog { padding-left: 1.1em; }
+        ul.changelog li { margin-bottom: 0.6em; }
+        .cl-ver { display: block; color: #888; font-size: 0.85em; }

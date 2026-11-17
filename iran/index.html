@@ -122,6 +122,10 @@ Python: import sage
     <h2>Notes</h2>
 <ul><li>Iranian election results are purportedly reported by city, though in some instances (Chardavol specifically) the unit is above or below that level; furthermore, there appears to be some degree of undercounting in the results. Polygons are obtained by getting “city” centroids then constructing Thiessen polygons, so between the apparent result undercounting and the absence of formal unit boundaries there is more error than expected on average here.</li></ul>
 
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Iran data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Re-geocoded 115 Iranian county seats in 2017 that had been placed on a province-level point or on a different place with the same name</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Restored six Iranian provinces (Qom, Lorestan, Hormozgan, Hamadan, Golestan, and Yazd; 58 counties and about 4.8 million votes) that had been dropped from the 2017 election by a number reading error; a county with an unknown location is now Missing instead of having a placeholder coordinate, and one county that had been placed in the wrong province is now located correctly</li></ul>
+
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
     

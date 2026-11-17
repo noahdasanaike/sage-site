@@ -94,8 +94,8 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2021</td><td>Legislative</td><td></td><td class="num"></td><td class="num">110</td><td class="num">100%</td><td class="num">87,035</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Saint Lucia&amp;y=2021">[map]</a></td></tr>
 <tr><td>2025</td><td>Legislative</td><td></td><td class="num"></td><td class="num">110</td><td class="num">100%</td><td class="num">87,602</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Saint Lucia&amp;y=2025">[map]</a></td></tr>
+<tr><td>2021</td><td>Legislative</td><td></td><td class="num"></td><td class="num">110</td><td class="num">100%</td><td class="num">87,035</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Saint Lucia&amp;y=2021">[map]</a></td></tr>
             </tbody>
         </table>
     </div>
@@ -122,6 +122,10 @@ Python: import sage
     
     <h2>Notes</h2>
 <ul><li>Results are reported at the polling-box level (boxes A1(a), A1(b), etc.) within each constituency. Polling boxes are not individually geolocated, so each box is assigned its constituency&#x27;s polygon and centroid and is therefore flagged as a geocode duplicate.</li><li>Constituency polygons are constructed from OCHA cod-ab settlement boundaries: each settlement is assigned to a constituency by matching its name to voter addresses in the electoral register and taking the majority registered constituency, unmatched settlements are filled by the nearest matched settlement within the same quarter, and settlements are then unioned per constituency. The split-quarter seats (the five Castries constituencies and the Gros Islet/Babonneau, Vieux Fort, Micoud, and Dennery pairs) carry some boundary-reconstruction uncertainty because their settlement-to-seat assignment is inferred from voter registrations rather than an official schedule.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Saint Lucia data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Added the newest elections for Malta (2026), Saint Lucia (2025), Belize (2025), Barbados (2026), Benin (2026 legislative), Albania (2025, polling centre-level), Namibia (2024 presidential and National Assembly), Ghana (2024 presidential and parliamentary), and Sri Lanka (2024 presidential and parliamentary)</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Added 21 new countries (Barbados, Belize, Benin, Cambodia, Democratic Republic of the Congo, Egypt, Gambia, Grenada, Iraq, Ivory Coast, Liberia, Maldives, Mozambique, Nicaragua, Palestine, Saint Lucia, Samoa, Seychelles, Suriname, Timor-Leste, Zimbabwe), bringing total coverage to 131 countries</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

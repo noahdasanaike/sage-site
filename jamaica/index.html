@@ -94,11 +94,11 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2007</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,376</td><td class="num">92%</td><td class="num">816,506</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2007">[map]</a></td></tr>
-<tr><td>2011</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,629</td><td class="num">93%</td><td class="num">870,952</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2011">[map]</a></td></tr>
-<tr><td>2016</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">7,039</td><td class="num">93%</td><td class="num">872,514</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2016">[map]</a></td></tr>
-<tr><td>2020</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,978</td><td class="num">93%</td><td class="num">715,511</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2020">[map]</a></td></tr>
 <tr><td>2025</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">7,294</td><td class="num">98%</td><td class="num">816,593</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2025">[map]</a></td></tr>
+<tr><td>2020</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,978</td><td class="num">93%</td><td class="num">715,511</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2020">[map]</a></td></tr>
+<tr><td>2016</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">7,039</td><td class="num">93%</td><td class="num">872,514</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2016">[map]</a></td></tr>
+<tr><td>2011</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,629</td><td class="num">93%</td><td class="num">870,952</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2011">[map]</a></td></tr>
+<tr><td>2007</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">6,376</td><td class="num">92%</td><td class="num">816,506</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Jamaica&amp;y=2007">[map]</a></td></tr>
             </tbody>
         </table>
     </div>
@@ -128,6 +128,10 @@ Python: import sage
     <h2>Sources</h2>
 <ul><li>Electoral Commission of Jamaica</li></ul>
     
+
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Jamaica data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Added Jamaica's 2025 general election at polling station-level</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Fixed Jamaica 2007&ndash;2020's locations: polling places that had been geocoded outside their parish, many of them onto a single country-level point, are now relocated or Missing, and each division's parish is now taken from the Electoral Commission's own numbering</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Gave Jamaica's two Red Hills divisions distinct names in 2011&ndash;2020</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Rebuilt Jamaica's 2007, 2011, 2016, and 2020 results from the Electoral Commission's box-by-box returns: in about 20 constituencies a year, votes had been assigned to the wrong party and rejected ballots counted as independent votes, and minor parties, some independents, and up to 185 polling stations a year were missing. Every division and constituency total now matches the official returns, and each candidate is named in a <code>candidate</code> column</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

@@ -94,10 +94,10 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2018</td><td>Legislative (unicameral)</td><td>Abroad</td><td class="num"></td><td class="num">2,772</td><td class="num">0%</td><td class="num">45,463</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Lebanon&amp;y=2018">[map]</a></td></tr>
-<tr><td></td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">6,835</td><td class="num">100%</td><td class="num">1,761,802</td><td>yes</td><td></td></tr>
 <tr><td>2022</td><td>Legislative (unicameral)</td><td>Abroad</td><td class="num"></td><td class="num">5,141</td><td class="num">0%</td><td class="num">132,859</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Lebanon&amp;y=2022">[map]</a></td></tr>
 <tr><td></td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">6,860</td><td class="num">100%</td><td class="num">1,556,925</td><td>yes</td><td></td></tr>
+<tr><td>2018</td><td>Legislative (unicameral)</td><td>Abroad</td><td class="num"></td><td class="num">2,772</td><td class="num">0%</td><td class="num">45,463</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Lebanon&amp;y=2018">[map]</a></td></tr>
+<tr><td></td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">6,835</td><td class="num">100%</td><td class="num">1,761,802</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -125,6 +125,10 @@ Python: import sage
 <ul><li>موقع وزارة الداخلية والبلديات اللبنانية (Ministry of Interior and Municipalities)</li></ul>
     <h2>Notes</h2>
 <ul><li>&quot;Abroad&quot; special type inferred using place names in NAME3, some of which are locations definitively outside Lebanon. The 2022 election publishes no polling-station coordinates, so 2022 stations are located by two routes recorded in geometry_type_b: reuse of a 2018 station coordinate where the station recurs, and fresh geocoding of the building name otherwise. Of 6,860 in-country units, 4,937 reuse a 2018 station and 556 are freshly geocoded to the building (80.1% station level); the remaining 1,367 fall back to a locality centroid (1,154 from 2018, 213 geocoded) because the source names the venue only generically, e.g. &quot;the public school&quot;. Every in-country 2022 unit has a location; rows still marked Missing are out-of-country (&quot;Abroad&quot;) voting, which has no location in Lebanon by construction.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>Changes to the Lebanon data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V1.2, July 24, 2026</span>Fixed Lebanon's 2022 election, which had no geometry at all; every polling station now has a location, 80% of them at station level</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
