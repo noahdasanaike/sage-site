@@ -654,7 +654,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
 
     <h2 id="countries"><span id="coverage"></span>Countries</h2>
     <p>Click a country&rsquo;s row to open its downloads and its elections by year, with the election type, the
-        vote type or round where there is one, and the number of units. The country&rsquo;s name and the
+        round where there is one, and the number of units. The country&rsquo;s name and the
         <strong>page</strong> button lead to its own page, with sources and notes. Units are the smallest units in the data, and located units are those with
         coordinates. Click a column to sort. The table by election is also available as a
         <a href="data/sage_coverage.csv" download data-gc="coverage-csv">CSV file</a>.
@@ -1519,7 +1519,25 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             return terms.every(t => hay.includes(t));
         }
 
+        // One row per year, election type and round. Contests that differ only in
+        // vote type (the two ballots of a mixed system, referendum questions,
+        // by-elections) are shown together: units, located units and votes are
+        // those of the largest of them.
+        function mergeVoteTypes(rows) {
+            const by = new Map();
+            rows.forEach(r => {
+                const k = [r.year, r.election_type, r.round ?? ''].join('|');
+                const cur = by.get(k);
+                if (!cur) { by.set(k, { ...r }); return; }
+                if ((r.units ?? 0) > (cur.units ?? 0)) { cur.units = r.units; cur.units_located = r.units_located; cur.share = r.share; }
+                cur.votes = Math.max(cur.votes ?? 0, r.votes ?? 0);
+                cur.poly = cur.poly || r.poly;
+            });
+            return [...by.values()];
+        }
+
         function detailTable(c, rows) {
+            rows = mergeVoteTypes(rows);
             const name = c.country;
             const d = dlData && dlData[name];
             let html = '';
@@ -1532,14 +1550,14 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                 html += '<p class="detail-dl"><strong>By area:</strong> ' +
                     ADMIN_ORDER.filter(lv => a[lv]).map(lv => dlLink(`${a[lv].label.toLowerCase()} csv`, a[lv], `admin_csv/${lv}/${name}`)).join(' ') + '</p>';
             }
-            html += '<table class="cov-years"><thead><tr><th>Year</th><th>Election type</th><th>Vote type</th>' +
+            html += '<table class="cov-years"><thead><tr><th>Year</th><th>Election type</th>' +
                 '<th class="num">Round</th><th class="num">Units</th><th class="num">% located</th>' +
                 '<th class="num">Votes</th><th>Polygons</th><th>Download this year</th></tr></thead><tbody>';
             let prev = null;
             rows.slice().sort((a, b) => b.year - a.year).forEach(r => {
                 const first = r.year !== prev;
                 html += `<tr${first ? ' class="year-first"' : ''}><td>${first ? r.year : ''}</td>` +
-                    `<td>${covEsc(r.election_type ?? '')}</td><td>${covEsc(r.special_type ?? '')}</td>` +
+                    `<td>${covEsc(r.election_type ?? '')}</td>` +
                     `<td class="num">${r.round ?? ''}</td><td class="num">${covNum(r.units)}</td>` +
                     `<td class="num">${covPct(r.share)}</td><td class="num">${covNum(r.votes)}</td>` +
                     `<td>${r.poly ? 'yes' : ''}</td>` +

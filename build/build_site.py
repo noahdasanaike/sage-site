@@ -228,8 +228,26 @@ def dl_cell(f, label):
     return f'<a class="dl" href="{gcs_url(f["path"])}"{tgt}>[{label}{size}]</a>'
 
 
+def merge_vote_types(rows):
+    """One row per year, election type and round, as in home.html's mergeVoteTypes():
+    contests that differ only in special_type are shown together, with the units,
+    located share and votes of the largest of them."""
+    by = {}
+    for r in rows:
+        k = (r['year'], r['election_type'], r['round'])
+        cur = by.get(k)
+        if cur is None:
+            by[k] = dict(r)
+            continue
+        if (r['units'] or 0) > (cur['units'] or 0):
+            cur['units'], cur['share_located'] = r['units'], r['share_located']
+        cur['votes'] = max(cur['votes'] or 0, r['votes'] or 0)
+        cur['polygons'] = cur['polygons'] or r['polygons']
+    return list(by.values())
+
+
 def country_page(c):
-    rows = sorted(contests[c], key=lambda r: (-r['year'], str(r['election_type']), str(r['special_type']), r['round'] or 0))
+    rows = sorted(merge_vote_types(contests[c]), key=lambda r: (-r['year'], str(r['election_type']), r['round'] or 0))
     m = meta.get(c, {})
     unit_raw = m.get('unit', '')
     unit = unit_phrase(unit_raw)
@@ -277,7 +295,7 @@ def country_page(c):
         map_link = '<a href="' + explore + '">[map]</a>'
         trs.append(
             f'<tr><td>{r["year"] if first else ""}</td><td>{E(r["election_type"] or "")}</td>'
-            f'<td>{E(r["special_type"] or "")}</td><td class="num">{r["round"] or ""}</td>'
+            f'<td class="num">{r["round"] or ""}</td>'
             f'<td class="num">{r["units"]:,}</td>'
             f'<td class="num">{"" if r["share_located"] is None else str(round(100 * r["share_located"])) + "%"}</td>'
             f'<td class="num">{"" if r["votes"] is None else format(r["votes"], ",")}</td>'
@@ -389,7 +407,7 @@ def country_page(c):
     <div class="table-scroll">
         <table class="plain">
             <thead>
-                <tr><th>Year</th><th>Election type</th><th>Vote type</th><th class="num">Round</th>
+                <tr><th>Year</th><th>Election type</th><th class="num">Round</th>
                     <th class="num">Units</th><th class="num">% located</th><th class="num">Votes</th>
                     <th>Polygons</th><th></th></tr>
             </thead>
