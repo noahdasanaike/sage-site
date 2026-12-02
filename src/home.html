@@ -16,7 +16,7 @@
       "@type": "Dataset",
       "name": "The Small-Area Global Elections (SAGE) Dataset",
       "alternateName": "SAGE",
-      "description": "Lower-house parliamentary and presidential election returns for 134 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain roughly ten billion votes across more than eight million units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
+      "description": "Lower-house, presidential, regional, local, and referendum election returns for 134 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain more than 32 billion votes in more than 21 million polling units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
       "url": "https://noahdasanaike.github.io/sage.html",
       "sameAs": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L",
       "identifier": "https://doi.org/10.7910/DVN/YGJR1L",
@@ -578,7 +578,8 @@
     <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now many other elections!)</span> for 134 countries at the
         smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer
         than a thousand voters. I scraped, compiled, geocoded, and harmonized the data over the span of 2022-2026. In
-        total, the data contain more than eleven billion votes cast across more than nine million units.</p>
+        total, the data contain more than 32 billion votes, cast in more than 21 million polling units across all
+        election years. In this count, the votes of each election are counted once, for its largest ballot.</p>
 
     <p style="font-size:0.93em; color:#555; margin:1em 0;">
         The dataset is now archived and citable at Harvard Dataverse:
@@ -1132,13 +1133,17 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">United States</dt>
-            <dd style="margin:0.2em 0 0 0;">The data for the 2024 election are drawn from
-                <a href="https://github.com/nytimes/presidential-precinct-map-2024">The New York Times&rsquo;
-                    2024 presidential precinct map</a>, for which the Times assembled precinct returns and boundaries
-                from state and county sources nationwide. For earlier years, I use data from
+            <dd style="margin:0.2em 0 0 0;">Since release 2.0, I collect the results of every presidential election
+                from 1992 to 2024 from the result documents of each state, and I reconcile them with the certified
+                totals. Where a state&rsquo;s own documents could not be used, the results are drawn from
+                <a href="https://openelections.net/">OpenElections</a> transcriptions, the Harvard Election Data
+                Archive, and the collection of Stephen Ansolabehere and Jonathan Rodden. The California results are
+                drawn from the Statewide Database at the University of California, Berkeley. Some precinct
+                boundaries are drawn from
                 <a href="https://dataverse.harvard.edu/dataverse/electionscience">VEST</a> (Voting and Election
-                Science Team), Joshua Metcalf, and Jonathan Rodden, as well as my own collection. See also
-                Baltz et al. under related projects below.
+                Science Team) and from
+                <a href="https://github.com/nytimes/presidential-precinct-map-2024">The New York Times&rsquo;
+                    2024 presidential precinct map</a>. See also Baltz et al. under related projects below.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Malaysia</dt>
