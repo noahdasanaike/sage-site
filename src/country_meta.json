@@ -1016,7 +1016,14 @@
   "unit": "Precinct",
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
-   "Voting and Elections Science Team"
+   "Election offices of each state (official result documents, 1992-2024)",
+   "OpenElections (transcriptions of official results)",
+   "Harvard Election Data Archive and the precinct data of Stephen Ansolabehere and Jonathan Rodden",
+   "Federal Elections Project (David Lublin and D. Stephen Voss)",
+   "Statewide Database, University of California, Berkeley (California)",
+   "U.S. Census Bureau TIGER voting districts (boundaries)",
+   "Voting and Election Science Team (boundaries)",
+   "The New York Times 2024 presidential precinct map (boundaries)"
   ]
  },
  "Uruguay": {

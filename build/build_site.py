@@ -15,6 +15,13 @@ import datetime, html, json, os, re, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SITE = 'https://sage-elections.com'
 OLD = 'https://noahdasanaike.github.io'
+# Countries with a page that lists their sources in more detail than the codebook does.
+SOURCE_PAGES = {
+    'United States of America': (
+        f'{OLD}/posts/usa-precinct-sources.html',
+        'For every state and year, I list the result document that the votes were taken from, the source of that '
+        'document, and the boundary layer of each unit on'),
+}
 EXPLORER = f'{OLD}/explore/'
 GCS = 'https://storage.googleapis.com/sage-archive'
 PAPER = 'https://www.nature.com/articles/s41597-026-07869-x'
@@ -348,6 +355,9 @@ def country_page(c):
     sources = m.get('sources', [])
     notes = m.get('notes', [])
     src_html = ('<h2>Sources</h2>\n<ul>' + ''.join(f'<li>{E(s)}</li>' for s in sources) + '</ul>') if sources else ''
+    if c in SOURCE_PAGES:
+        href, text = SOURCE_PAGES[c]
+        src_html += f'\n<p>{text} <a href="{href}">this page</a>.</p>'
     notes_html = ('<h2>Notes</h2>\n<ul>' + ''.join(f'<li>{E(n)}</li>' for n in notes) + '</ul>') if notes else ''
 
     ld = {
