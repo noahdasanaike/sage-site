@@ -18,7 +18,7 @@ OLD = 'https://noahdasanaike.github.io'
 # Countries with a page that lists their sources in more detail than the codebook does.
 SOURCE_PAGES = {
     'United States of America': (
-        f'{OLD}/posts/usa-precinct-sources.html',
+        '/united-states-of-america/sources/',
         'For every state and year, I list the result document that the votes were taken from, the source of that '
         'document, and the boundary layer of each unit on'),
 }
@@ -483,8 +483,12 @@ Python: import sage
 for c in countries:
     country_page(c)
 
+# Pages kept as hand-written sources in src/ and copied as they are.
+wr('united-states-of-america/sources/index.html', rd('src/usa_sources.html'))
+
 # ---------------------------------------------------------------- sitemap, robots, 404, CNAME
-urls = [f'{SITE}/'] + [f'{SITE}/{slug(c)}/' for c in countries]
+urls = ([f'{SITE}/'] + [f'{SITE}/{slug(c)}/' for c in countries]
+        + [f'{SITE}/united-states-of-america/sources/'])
 wr('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n'
    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
    + ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n')
