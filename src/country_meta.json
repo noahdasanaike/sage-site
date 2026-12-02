@@ -60,7 +60,13 @@
   "unit": "Municipality (gemeente)",
   "election_types": "European Parliament, Legislative",
   "sources": [
-   "IBZ - SPF Intérieur"
+   "IBZ - SPF Intérieur",
+   "Agentschap Binnenlands Bestuur (Flemish Agency for Domestic Governance)",
+   "Service public de Wallonie (Public Service of Wallonia)",
+   "Bruxelles Pouvoirs Locaux (Brussels Local Authorities)",
+   "José Parreiras (resultatselection)",
+   "Nationaal Geografisch Instituut / Institut géographique national (boundaries)",
+   "Stad Antwerpen (district boundaries)"
   ],
   "notes": [
    "Provinces are assigned retrospectively to municipalities due to overlapping spatial polygons, which may introduce some errors."
@@ -68,7 +74,10 @@
  },
  "Belize": {
   "unit": "Constituency",
-  "election_types": "Legislative, Referendum"
+  "election_types": "Legislative, Referendum",
+  "sources": [
+   "Elections and Boundaries Department"
+  ]
  },
  "Benin": {
   "unit": "Constituency",
@@ -85,7 +94,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Órgano Electoral Plurinacional"
+   "Órgano Electoral Plurinacional",
+   "datosbolivia (copies of Órgano Electoral Plurinacional results)"
   ]
  },
  "Bosnia and Herzegovina": {
@@ -102,7 +112,8 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative",
   "sources": [
-   "Independent Electoral Commission"
+   "Independent Electoral Commission",
+   "Brian Engelsma (constituency boundaries)"
   ],
   "notes": [
    "2014 party vote totals differ from Wikipedia aggregates by a notable margin."
@@ -112,7 +123,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Tribunal Superior Eleitoral"
+   "Tribunal Superior Eleitoral",
+   "F. Daniel Hidalgo, geocoded Brazilian polling stations (coordinates)"
   ],
   "notes": [
    "Municipality names are in Latin-ASCII format. To merge with accented data in R, apply: stringi::stri_trans_general(., id = \"Latin-ASCII\")."
@@ -207,7 +219,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
-   "KMD"
+   "KMD",
+   "Danmarks Statistik (Statistics Denmark)"
   ],
   "notes": [
    "The _p suffix on geometry columns refers to latitude-longitude geocodings on individual polling stations, whereas geometry is provided at a higher level in the supplementary shapefiles."
@@ -263,7 +276,9 @@
   "unit": "Voting Districts (2019), Municipality",
   "election_types": "European Parliament, Legislative, Presidential",
   "sources": [
-   "Ministry of Justice"
+   "Ministry of Justice",
+   "Tilastokeskus (Statistics Finland) (boundaries)",
+   "Eurostat GISCO (boundaries)"
   ],
   "notes": [
    "Issues distinguishing between independent candidates and the Independence Party in the 2019 elections."
@@ -387,7 +402,9 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Respective State and Union Territory Election Commissions"
+   "Respective State and Union Territory Election Commissions",
+   "Election Commission of India (Form 20)",
+   "Trivedi Centre for Political Data (candidate lists)"
   ],
   "notes": [
    "Thiessen polygons are generated separately by region, given substantial variation in how results are reported, digitized, and geocoded across states and union territories.",
@@ -424,7 +441,9 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
-   "Oireachtas"
+   "Oireachtas",
+   "Department of Housing, Local Government and Heritage",
+   "Ordnance Survey Ireland (boundaries)"
   ],
   "notes": [
    "All votes reported are for first-preference."
@@ -466,7 +485,11 @@
  },
  "Ivory Coast": {
   "unit": "Constituency",
-  "election_types": "Legislative, Presidential"
+  "election_types": "Legislative, Presidential",
+  "sources": [
+   "Commission Électorale Indépendante (Independent Electoral Commission)",
+   "OCHA common operational datasets (boundaries)"
+  ]
  },
  "Jamaica": {
   "unit": "Polling Station",
@@ -479,7 +502,8 @@
   "unit": "Municipality (市区町村)",
   "election_types": "Legislative",
   "sources": [
-   "総務省 (Ministry of Internal Affairs and Communications)"
+   "総務省 (Ministry of Internal Affairs and Communications)",
+   "国土交通省 国土数値情報 (Ministry of Land, Infrastructure, Transport and Tourism, National Land Numerical Information) (boundaries)"
   ]
  },
  "Kenya": {
@@ -499,6 +523,9 @@
  "Kyrgyzstan": {
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential, Referendum",
+  "sources": [
+   "Борбордук шайлоо комиссиясы"
+  ],
   "notes": [
    "Kyrgyzstan has an \"against all\" vote that is named accordingly in the party column."
   ]
@@ -532,13 +559,19 @@
  },
  "Liberia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential"
+  "election_types": "Legislative, Presidential",
+  "sources": [
+   "National Elections Commission",
+   "geoBoundaries (boundaries)"
+  ]
  },
  "Liechtenstein": {
   "unit": "Municipality",
   "election_types": "Legislative, Referendum",
   "sources": [
-   "Landtagswahlen"
+   "Landtagswahlen",
+   "Abstimmungen (abstimmungen.li)",
+   "Gemeindewahlen (gemeindewahlen.li)"
   ]
  },
  "Lithuania": {
@@ -559,7 +592,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Commission électorale nationale indépendante pour la transition"
+   "Commission électorale nationale indépendante pour la transition",
+   "Commission Électorale Nationale Indépendante"
   ],
   "notes": [
    "2018 election aggregate vote counts differ from official reports, but candidate rank order and second round results are the same."
@@ -576,7 +610,9 @@
   "unit": "Polling District",
   "election_types": "Legislative",
   "sources": [
-   "Election Commission of Malaysia"
+   "Election Commission of Malaysia",
+   "ElectionData.MY (Thevesh Thevananthan)",
+   "Tindak Malaysia (polling-district boundaries)"
   ],
   "notes": [
    "Malaysian coalition results align with Wikipedia aggregates, but there seem to be discrepancies in the vote-shares attained by the parties within each coalition.",
@@ -662,7 +698,10 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative",
   "sources": [
-   "Union Election Commission"
+   "Union Election Commission",
+   "Open Development Mekong",
+   "Thomas Cunningham (2015 results)",
+   "Myanmar Information Management Unit (boundaries)"
   ],
   "notes": [
    "Lower house refers to the Pyithu Hluttaw despite no formal delineation."
@@ -672,7 +711,8 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "The Institute for Public Policy Research"
+   "The Institute for Public Policy Research",
+   "Electoral Commission of Namibia"
   ]
  },
  "Nepal": {
@@ -689,7 +729,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
-   "Kiesraad"
+   "Kiesraad",
+   "WaarIsMijnStemlokaal, Open State Foundation (coordinates)"
   ],
   "notes": [
    "Election results at the municipality level for 2017 due to incomplete polling station results."
@@ -727,7 +768,8 @@
   "unit": "Municipality (<= 2013), Electoral District (>= 2017)",
   "election_types": "Legislative, Sami Parliament",
   "sources": [
-   "Valgdirektoratet"
+   "Valgdirektoratet",
+   "Kartverket, Geonorge (boundaries)"
   ],
   "notes": [
    "Spatial units in Norway before 2021 are a combination of formal municipality boundaries, where the municipality and the voting district are synonymous, and within-municipality Thiessen polygons based on geocodings of unit names."
@@ -745,7 +787,11 @@
  },
  "Palestine": {
   "unit": "Polling Station",
-  "election_types": "Legislative"
+  "election_types": "Legislative",
+  "sources": [
+   "Central Elections Commission - Palestine",
+   "OCHA, Palestinian communities (coordinates)"
+  ]
  },
  "Panama": {
   "unit": "Electoral Circuit",
@@ -794,7 +840,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Państwowa Komisja Wyborcza"
+   "Państwowa Komisja Wyborcza",
+   "Główny Urząd Geodezji i Kartografii (Head Office of Geodesy and Cartography) (boundaries)"
   ],
   "notes": [
    "Thiessen polygons are generated at the address level, with multiple precincts per address.",
@@ -805,7 +852,8 @@
   "unit": "Parish",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Secretaria-Geral do Ministério da Administração Interna"
+   "Secretaria-Geral do Ministério da Administração Interna",
+   "Instituto Nacional de Estatística (boundaries)"
   ],
   "notes": [
    "Parish boundaries from 2001 are used for pre-2001 years."
@@ -815,7 +863,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Autoritatea Electorală Permanentă"
+   "Autoritatea Electorală Permanentă",
+   "Biroul Electoral Central (Central Electoral Bureau)"
   ]
  },
  "Russia": {
@@ -823,7 +872,10 @@
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Shpilkin (2016, 2018, 2020)",
-   "GIS-Lab"
+   "GIS-Lab",
+   "Центральная избирательная комиссия Российской Федерации (Central Election Commission of the Russian Federation, scraped by clockblocker/elections)",
+   "Electoral Graphics",
+   "Shukshin"
   ],
   "notes": [
    "Systematic missingness of polling station coordinates by region means that Thiessen polygons are generated separately by region by year. This is also necessary to address Russian annexation of Crimea and Sevastopol.",
@@ -856,12 +908,17 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
-   "Републички завод за статистику Србије (Statistical Office of the Republic of Serbia)"
+   "Републички завод за статистику Србије (Statistical Office of the Republic of Serbia)",
+   "Републичка изборна комисија (Republic Electoral Commission)"
   ]
  },
  "Seychelles": {
   "unit": "District",
-  "election_types": "Legislative, Presidential"
+  "election_types": "Legislative, Presidential",
+  "sources": [
+   "Electoral Commission of Seychelles",
+   "geoBoundaries (boundaries)"
+  ]
  },
  "Singapore": {
   "unit": "Constituency",
@@ -874,7 +931,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Štatistický úrad Slovenskej republiky"
+   "Štatistický úrad Slovenskej republiky",
+   "Eurostat GISCO (boundaries)"
   ]
  },
  "Slovenia": {
@@ -895,7 +953,8 @@
   "unit": "Voting Districts",
   "election_types": "Legislative",
   "sources": [
-   "Electoral Commission of South Africa (voting units scraped by Adrian Firth)"
+   "Electoral Commission of South Africa (voting units scraped by Adrian Firth)",
+   "SA-Maps, Jason Norwood-Young (boundaries)"
   ],
   "notes": [
    "Party vote totals differ from Wikipedia aggregates by a notable margin, but data are downloaded directly from the government and no observations are dropped."
@@ -1001,7 +1060,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "дekoder"
+   "дekoder",
+   "Центральна виборча комісія (Central Election Commission of Ukraine)"
   ]
  },
  "United Kingdom": {
@@ -1009,7 +1069,8 @@
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Electoral Calculus",
-   "Office for National Statistics"
+   "Office for National Statistics",
+   "Electoral Commission"
   ]
  },
  "United States of America": {
@@ -1030,7 +1091,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential, Primary, Referendum",
   "sources": [
-   "Corte Electoral"
+   "Corte Electoral",
+   "ale-uy (2019 results)"
   ],
   "notes": [
    "Results duplicated for \"Presidential\" and \"Legislative\" due to double simultaneous voting.",
@@ -1058,7 +1120,8 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Electoral Commission of Zambia"
+   "Electoral Commission of Zambia",
+   "Brian Engelsma (constituency boundaries)"
   ]
  },
  "Zimbabwe": {
@@ -1066,10 +1129,7 @@
   "election_types": "Presidential"
  },
  "Kyrgyz Republic": {
-  "unit": "Polling Station",
-  "sources": [
-   "Борбордук шайлоо комиссиясы"
-  ]
+  "unit": "Polling Station"
  },
  "General": {
   "notes": [
