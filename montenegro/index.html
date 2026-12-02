@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Montenegro election results by polling station, 2020 to 2023 | SAGE</title>
-    <meta name="description" content="Montenegro legislative election results by polling station for 2020 and 2023, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Montenegro legislative and local elections and presidential election results by polling station for 2020, 2021, 2022 and 2023, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
     <link rel="canonical" href="https://sage-elections.com/montenegro/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Montenegro election results by polling station, 2020 to 2023 (SAGE)",
- "description": "Montenegro legislative election results by polling station for 2020 and 2023, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Montenegro legislative and local elections and presidential election results by polling station for 2020, 2021, 2022 and 2023, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/montenegro/",
  "keywords": [
   "elections",
@@ -70,11 +70,11 @@
 
     <header>
         <h1>Montenegro: election results by polling station</h1>
-        <p class="facts">2020&ndash;2023 &middot; 2 elections
+        <p class="facts">2020&ndash;2023 &middot; 4 elections
             &middot; MNE</p>
     </header>
 
-    <p>SAGE has legislative election results for Montenegro from 2 elections between 2020 and 2023: 2020 and 2023. The smallest unit is the polling station. The 2023 election has 997 polling stations, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE has legislative and local elections and presidential election results for Montenegro from 4 elections between 2020 and 2023: 2020, 2021, 2022 and 2023. The smallest unit is the polling station. The 2023 election has 994 polling stations, and 98% of them have a location. Unit boundaries are available for 2020 and 2023.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Montenegro">explore on the map</a>]
@@ -94,8 +94,13 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2023</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">997</td><td class="num">100%</td><td class="num">302,442</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2023">[map]</a></td></tr>
-<tr><td>2020</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">824</td><td class="num">100%</td><td class="num">219,041</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2020">[map]</a></td></tr>
+<tr><td>2023</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">994</td><td class="num">98%</td><td class="num">301,957</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2023">[map]</a></td></tr>
+<tr><td></td><td>Legislative (unicameral)</td><td>Prison</td><td class="num"></td><td class="num">3</td><td class="num">0%</td><td class="num">485</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Presidential</td><td>Second Round</td><td class="num">2</td><td class="num">26</td><td class="num">0%</td><td class="num">376,361</td><td>yes</td><td></td></tr>
+<tr><td>2022</td><td>Local Elections (municipal council)</td><td></td><td class="num"></td><td class="num">298</td><td class="num">0%</td><td class="num">122,557</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2022">[map]</a></td></tr>
+<tr><td>2021</td><td>Local Elections (municipal council)</td><td></td><td class="num"></td><td class="num">59</td><td class="num">0%</td><td class="num">14,508</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2021">[map]</a></td></tr>
+<tr><td>2020</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">1,214</td><td class="num">92%</td><td class="num">408,949</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;y=2020">[map]</a></td></tr>
+<tr><td></td><td>Legislative (unicameral)</td><td>Prison</td><td class="num"></td><td class="num">3</td><td class="num">0%</td><td class="num">444</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -104,10 +109,12 @@
     <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
         for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
         <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
-    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_all_years_csv.zip">[csv <span class="dl-size">229 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_all_years_gpkg.zip">[gpkg <span class="dl-size">658 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Montenegro.zip">[parquet <span class="dl-size">908 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Montenegro.RDS">[rds <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Montenegro_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">292 KB</span>]</a></p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_all_years_csv.zip">[csv <span class="dl-size">322 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_all_years_gpkg.zip">[gpkg <span class="dl-size">310 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Montenegro.zip">[parquet <span class="dl-size">372 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Montenegro.RDS">[rds <span class="dl-size">505 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Montenegro_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">356 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
-<tr><td>2023</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2023_csv.zip">[csv <span class="dl-size">145 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_2023_gpkg.zip">[gpkg <span class="dl-size">343 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2023.parquet">[parquet <span class="dl-size">64 KB</span>]</a></td></tr>
-<tr><td>2020</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2020_csv.zip">[csv <span class="dl-size">85 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_2020_gpkg.zip">[gpkg <span class="dl-size">328 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2020.parquet">[parquet <span class="dl-size">49 KB</span>]</a></td></tr>
+<tr><td>2023</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2023_csv.zip">[csv <span class="dl-size">153 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_2023_gpkg.zip">[gpkg <span class="dl-size">160 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2023.parquet">[parquet <span class="dl-size">79 KB</span>]</a></td></tr>
+<tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2022_csv.zip">[csv <span class="dl-size">34 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2022.parquet">[parquet <span class="dl-size">39 KB</span>]</a></td></tr>
+<tr><td>2021</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2021_csv.zip">[csv <span class="dl-size">8 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2021.parquet">[parquet <span class="dl-size">16 KB</span>]</a></td></tr>
+<tr><td>2020</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Montenegro/SAGE_Montenegro_2020_csv.zip">[csv <span class="dl-size">131 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Montenegro/SAGE_Montenegro_2020_gpkg.zip">[gpkg <span class="dl-size">165 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Montenegro/SAGE_Montenegro_2020.parquet">[parquet <span class="dl-size">79 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Montenegro/SAGE_Montenegro_gadm1_csv.zip">[municipality csv <span class="dl-size">14 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Montenegro/SAGE_Montenegro_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">2 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Montenegro/SAGE_Montenegro_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">2 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Montenegro/SAGE_Montenegro_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">2 KB</span>]</a></p>
     <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Montenegro&amp;a=gadm1">map them</a>.</p>

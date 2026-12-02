@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Albania election results by polling station, 2017 to 2025 | SAGE</title>
-    <meta name="description" content="Albania legislative election results by polling station for 2017, 2021 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Albania legislative and local elections election results by polling station for 2017, 2021, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
     <link rel="canonical" href="https://sage-elections.com/albania/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Albania election results by polling station, 2017 to 2025 (SAGE)",
- "description": "Albania legislative election results by polling station for 2017, 2021 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Albania legislative and local elections election results by polling station for 2017, 2021, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/albania/",
  "keywords": [
   "elections",
@@ -70,11 +70,11 @@
 
     <header>
         <h1>Albania: election results by polling station</h1>
-        <p class="facts">2017&ndash;2025 &middot; 3 elections
+        <p class="facts">2017&ndash;2025 &middot; 5 elections
             &middot; ALB</p>
     </header>
 
-    <p>SAGE has legislative election results for Albania from 3 elections between 2017 and 2025: 2017, 2021 and 2025. The smallest unit is the polling station. The 2025 election has 5,218 polling stations, and 97% of them have a location. Unit boundaries are available for 2021 and 2025.</p>
+    <p>SAGE has legislative and local elections election results for Albania from 5 elections between 2017 and 2025: 2017, 2021, 2023, 2024 and 2025. The smallest unit is the polling station. The 2025 election has 5,218 polling stations, and 93% of them have a location. Unit boundaries are available for 2021 and 2025.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Albania">explore on the map</a>]
@@ -94,8 +94,14 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2025</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">5,218</td><td class="num">97%</td><td class="num">1,407,401</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2025">[map]</a></td></tr>
-<tr><td>2021</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">5,199</td><td class="num">100%</td><td class="num">1,578,117</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2021">[map]</a></td></tr>
+<tr><td>2025</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">5,218</td><td class="num">93%</td><td class="num">1,407,401</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2025">[map]</a></td></tr>
+<tr><td></td><td>Local Elections (mayor)</td><td>By-election</td><td class="num"></td><td class="num">472</td><td class="num">0%</td><td class="num">60,348</td><td>yes</td><td></td></tr>
+<tr><td>2024</td><td>Local Elections (mayor)</td><td>By-election</td><td class="num"></td><td class="num">36</td><td class="num">0%</td><td class="num">8,567</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2024">[map]</a></td></tr>
+<tr><td>2023</td><td>Local Elections (mayor)</td><td>By-election</td><td class="num"></td><td class="num">74</td><td class="num">0%</td><td class="num">20,456</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2023">[map]</a></td></tr>
+<tr><td></td><td>Local Elections (mayor)</td><td></td><td class="num"></td><td class="num">5,213</td><td class="num">0%</td><td class="num">1,351,254</td><td></td><td></td></tr>
+<tr><td></td><td>Local Elections (mayor)</td><td>Repeat election</td><td class="num"></td><td class="num">54</td><td class="num">0%</td><td class="num">11,564</td><td></td><td></td></tr>
+<tr><td></td><td>Local Elections (municipal council)</td><td></td><td class="num"></td><td class="num">5,213</td><td class="num">0%</td><td class="num">1,343,082</td><td></td><td></td></tr>
+<tr><td>2021</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">5,199</td><td class="num">94%</td><td class="num">1,578,117</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2021">[map]</a></td></tr>
 <tr><td>2017</td><td>Legislative (unicameral)</td><td></td><td class="num"></td><td class="num">5,361</td><td class="num">0%</td><td class="num">1,582,195</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;y=2017">[map]</a></td></tr>
             </tbody>
         </table>
@@ -105,11 +111,13 @@
     <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
         for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
         <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
-    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_all_years_csv.zip">[csv <span class="dl-size">2.1 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_all_years_gpkg.zip">[gpkg <span class="dl-size">688 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Albania.zip">[parquet <span class="dl-size">1.3 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Albania.RDS">[rds <span class="dl-size">1.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Albania_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">217 KB</span>]</a></p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_all_years_csv.zip">[csv <span class="dl-size">3.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_all_years_gpkg.zip">[gpkg <span class="dl-size">713 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Albania.zip">[parquet <span class="dl-size">2.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Albania.RDS">[rds <span class="dl-size">2.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Albania_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">229 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
-<tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2025_csv.zip">[csv <span class="dl-size">598 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2025_gpkg.zip">[gpkg <span class="dl-size">332 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2025.parquet">[parquet <span class="dl-size">338 KB</span>]</a></td></tr>
-<tr><td>2021</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2021_csv.zip">[csv <span class="dl-size">689 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2021_gpkg.zip">[gpkg <span class="dl-size">329 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2021.parquet">[parquet <span class="dl-size">355 KB</span>]</a></td></tr>
-<tr><td>2017</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2017_csv.zip">[csv <span class="dl-size">805 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2017_gpkg.zip">[gpkg <span class="dl-size">55 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2017.parquet">[parquet <span class="dl-size">275 KB</span>]</a></td></tr>
+<tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2025_csv.zip">[csv <span class="dl-size">638 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2025_gpkg.zip">[gpkg <span class="dl-size">344 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2025.parquet">[parquet <span class="dl-size">401 KB</span>]</a></td></tr>
+<tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2024_csv.zip">[csv <span class="dl-size">3 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2024.parquet">[parquet <span class="dl-size">14 KB</span>]</a></td></tr>
+<tr><td>2023</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2023_csv.zip">[csv <span class="dl-size">868 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2023.parquet">[parquet <span class="dl-size">603 KB</span>]</a></td></tr>
+<tr><td>2021</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2021_csv.zip">[csv <span class="dl-size">704 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2021_gpkg.zip">[gpkg <span class="dl-size">340 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2021.parquet">[parquet <span class="dl-size">396 KB</span>]</a></td></tr>
+<tr><td>2017</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2017_csv.zip">[csv <span class="dl-size">805 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2017_gpkg.zip">[gpkg <span class="dl-size">55 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2017.parquet">[parquet <span class="dl-size">281 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm1_csv.zip">[county csv <span class="dl-size">9 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm2_csv.zip">[second-level division csv <span class="dl-size">23 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm3_csv.zip">[third-level division csv <span class="dl-size">162 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">3 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">4 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">9 KB</span>]</a></p>
     <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;a=gadm1">map them</a>.</p>

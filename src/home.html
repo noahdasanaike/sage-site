@@ -604,7 +604,7 @@
 
     <div class="formats">
         <h3>Formats &amp; access</h3>
-        <p><strong>Tabular (Parquet)</strong>, partitioned by country and year, with coordinates (about 1&nbsp;GB);
+        <p><strong>Tabular (Parquet)</strong>, partitioned by country and year, with coordinates (about 7&nbsp;GB);
             most analyses need only this. <strong>Polygons (GeoParquet)</strong>, one file per country, for
             choropleth mapping. The R and Python packages load one country and year in a single line:</p>
         <pre>R:      install.packages("sage")
@@ -631,7 +631,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     <h2 id="download">Download</h2>
     <p><strong>Single file download:</strong> the full tabular dataset (all countries and years, votes and coordinates)
         as a single Parquet file, <a href="https://storage.googleapis.com/sage-archive/sage.parquet" download
-            data-gc="full-parquet">sage.parquet</a> (~1.1&nbsp;GB), readable with Arrow, DuckDB, GeoPandas, pandas, or
+            data-gc="full-parquet">sage.parquet</a> (~3.1&nbsp;GB), readable with Arrow, DuckDB, GeoPandas, pandas, or
         R&nbsp;<code>arrow</code>. Polygon boundaries are not in this file; use the per-country bundles below or the
         <code>polygons/</code> tree for geometry.
     </p>
@@ -670,6 +670,37 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             <thead id="coverage-head"></thead>
             <tbody id="coverage-body"></tbody>
         </table>
+    </div>
+
+    <div class="version-section">
+        <div class="version-header">
+            <h3 class="version-title">Release V2.0</h3>
+            <span class="version-date">December 1, 2026</span>
+        </div>
+        <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v20')">changelog</button>] [<a
+                href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>] [<a
+                href="https://github.com/noahdasanaike/sage">country-level coverage</a>]</p>
+        <div id="changelog-v20" class="abstract-content">
+            <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
+                <li>Added every other election held in SAGE's countries and years that could be placed at the
+                    polling station or a similar unit: 6,723 elections in 95 countries and about 251 million rows. These
+                    include regional, local and upper-house elections, referendums, by-elections and primaries. They
+                    are part of the main data, and <code>sage_load()</code> returns them by default. The changelog on
+                    GitHub lists what was added for each country</li>
+                <li>Added a <code>polygon_id</code> column, which is the key to each country's polygon file. Polygons
+                    should be joined on <code>polygon_id</code> instead of the name columns, because two elections can
+                    share names that refer to different areas</li>
+                <li>Replaced every United States row with results collected from each state's own records and
+                    reconciled to the certified totals, for nine presidential elections from 1992 to 2024. The 1992,
+                    1996, 2000 and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are now
+                    public</li>
+                <li>Set to Missing the locations of 2,803 polling tables in Peru's 2026 elections that lay more than
+                    50&nbsp;km outside their district</li>
+                <li>Shortened the codebook's vote tables to the ten largest parties or candidates in each election,
+                    with the remainder in one row, so that the totals are unchanged</li>
+                <li>Made corrections to many other countries; the changelog on GitHub lists each of them</li>
+            </ul>
+        </div>
     </div>
 
     <div class="version-section">

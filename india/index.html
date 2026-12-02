@@ -4,16 +4,16 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>India election results by polling station, 2019 | SAGE</title>
-    <meta name="description" content="India legislative election results by polling station for 2019, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <title>India election results by polling station, 2019 to 2024 | SAGE</title>
+    <meta name="description" content="India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
     <link rel="canonical" href="https://sage-elections.com/india/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
 {
  "@context": "https://schema.org/",
  "@type": "Dataset",
- "name": "India election results by polling station, 2019 (SAGE)",
- "description": "India legislative election results by polling station for 2019, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "name": "India election results by polling station, 2019 to 2024 (SAGE)",
+ "description": "India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/india/",
  "keywords": [
   "elections",
@@ -35,7 +35,7 @@
   "url": "https://sage-elections.com/",
   "identifier": "https://doi.org/10.7910/DVN/YGJR1L"
  },
- "temporalCoverage": "2019/2019",
+ "temporalCoverage": "2019/2024",
  "spatialCoverage": {
   "@type": "Place",
   "name": "India"
@@ -70,11 +70,11 @@
 
     <header>
         <h1>India: election results by polling station</h1>
-        <p class="facts">2019 &middot; 1 election
+        <p class="facts">2019&ndash;2024 &middot; 5 elections
             &middot; IND</p>
     </header>
 
-    <p>SAGE has legislative election results for India from 2019. The smallest unit is the polling station. The 2019 election has 1,020,235 polling stations, and 65% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE has legislative and regional parliament election results for India from 5 elections between 2019 and 2024: 2019, 2020, 2021, 2022 and 2024. The smallest unit is the polling station. The 2024 election has 1,020,236 polling stations, and 96% of them have a location. Unit boundaries are available for 2019 and 2024.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=India">explore on the map</a>]
@@ -94,7 +94,13 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2019</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">1,020,235</td><td class="num">65%</td><td class="num">590,767,293</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2019">[map]</a></td></tr>
+<tr><td>2024</td><td>Legislative (lower house)</td><td>AC segment total</td><td class="num"></td><td class="num">131</td><td class="num">0%</td><td class="num">3,132,990</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2024">[map]</a></td></tr>
+<tr><td></td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">1,020,236</td><td class="num">96%</td><td class="num">619,798,093</td><td>yes</td><td></td></tr>
+<tr><td>2022</td><td>Regional Parliament</td><td></td><td class="num"></td><td class="num">163,438</td><td class="num">0%</td><td class="num">87,357,228</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2022">[map]</a></td></tr>
+<tr><td>2021</td><td>Regional Parliament</td><td></td><td class="num"></td><td class="num">32,796</td><td class="num">0%</td><td class="num">18,516,435</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2021">[map]</a></td></tr>
+<tr><td>2020</td><td>Regional Parliament</td><td></td><td class="num"></td><td class="num">12,887</td><td class="num">0%</td><td class="num">8,645,520</td><td></td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2020">[map]</a></td></tr>
+<tr><td>2019</td><td>Legislative (lower house)</td><td></td><td class="num"></td><td class="num">1,020,771</td><td class="num">64%</td><td class="num">590,763,995</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=India&amp;y=2019">[map]</a></td></tr>
+<tr><td></td><td>Regional Parliament</td><td></td><td class="num"></td><td class="num">34,283</td><td class="num">57%</td><td class="num">21,235,611</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -103,19 +109,23 @@
     <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
         for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
         <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
-    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_all_years_csv.zip">[csv <span class="dl-size">121 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_all_years_gpkg.zip">[gpkg <span class="dl-size">37 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/India.zip">[parquet <span class="dl-size">67 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/India.RDS">[rds <span class="dl-size">65 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_India_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">21 MB</span>]</a></p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_all_years_csv.zip">[csv <span class="dl-size">471 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_all_years_gpkg.zip">[gpkg <span class="dl-size">84 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/India.zip">[parquet <span class="dl-size">213 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/India.RDS">[rds <span class="dl-size">316 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_India_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">28 MB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
-<tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2019_csv.zip">[csv <span class="dl-size">121 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_2019_gpkg.zip">[gpkg <span class="dl-size">37 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2019.parquet">[parquet <span class="dl-size">51 MB</span>]</a></td></tr>
+<tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2024_csv.zip">[csv <span class="dl-size">322 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_2024_gpkg.zip">[gpkg <span class="dl-size">43 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2024.parquet">[parquet <span class="dl-size">111 MB</span>]</a></td></tr>
+<tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2022_csv.zip">[csv <span class="dl-size">20 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2022.parquet">[parquet <span class="dl-size">8.7 MB</span>]</a></td></tr>
+<tr><td>2021</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2021_csv.zip">[csv <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2021.parquet">[parquet <span class="dl-size">720 KB</span>]</a></td></tr>
+<tr><td>2020</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2020_csv.zip">[csv <span class="dl-size">1.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2020.parquet">[parquet <span class="dl-size">329 KB</span>]</a></td></tr>
+<tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2019_csv.zip">[csv <span class="dl-size">127 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_2019_gpkg.zip">[gpkg <span class="dl-size">39 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2019.parquet">[parquet <span class="dl-size">59 MB</span>]</a></td></tr>
 </tbody></table></div>
-    <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm1_csv.zip">[state csv <span class="dl-size">46 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm2_csv.zip">[district csv <span class="dl-size">257 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm3_csv.zip">[taluk csv <span class="dl-size">600 KB</span>]</a></p>
+    <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm1_csv.zip">[state csv <span class="dl-size">100 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm2_csv.zip">[district csv <span class="dl-size">550 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm3_csv.zip">[taluk csv <span class="dl-size">1.3 MB</span>]</a></p>
     <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=India&amp;a=gadm1">map them</a>.</p>
 
     <p>In R or Python:</p>
     <pre>R:      install.packages("sage")
-        sage::sage_load("India", years = 2019)
+        sage::sage_load("India", years = 2024)
 
 Python: import sage
-        sage.sage_load("India", years=[2019])</pre>
+        sage.sage_load("India", years=[2024])</pre>
 
     <h2>Sources</h2>
 <ul><li>Respective State and Union Territory Election Commissions</li></ul>

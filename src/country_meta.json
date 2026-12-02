@@ -15,21 +15,21 @@
  },
  "Argentina": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Mercosur Parliament, Presidential, Primary",
   "sources": [
    "Dirección Nacional Electoral"
   ]
  },
  "Armenia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Կենտրոնական ընտրական հանձնաժողով (Central Electoral Commission of Armenia)"
   ]
  },
  "Australia": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Referendum",
   "sources": [
    "Australian Electoral Commission"
   ],
@@ -39,7 +39,7 @@
  },
  "Austria": {
   "unit": "Municipality (gemeinde)",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Popular initiative, Presidential, Referendum",
   "sources": [
    "Statistik Austria",
    "Bundesministerium für Inneres"
@@ -58,7 +58,7 @@
  },
  "Belgium": {
   "unit": "Municipality (gemeente)",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative",
   "sources": [
    "IBZ - SPF Intérieur"
   ],
@@ -68,7 +68,7 @@
  },
  "Belize": {
   "unit": "Constituency",
-  "election_types": "Legislative"
+  "election_types": "Legislative, Referendum"
  },
  "Benin": {
   "unit": "Constituency",
@@ -120,7 +120,7 @@
  },
  "Bulgaria": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Central Election Commission"
   ],
@@ -141,7 +141,7 @@
  },
  "Canada": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative",
   "sources": [
    "Elections Canada"
   ],
@@ -151,7 +151,7 @@
  },
  "Chile": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Constituent Assembly, Legislative, Presidential, Primary, Referendum",
   "sources": [
    "Servicio Electoral de Chile"
   ],
@@ -161,7 +161,7 @@
  },
  "Colombia": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Presidential, Primary",
   "sources": [
    "Registraduría Nacional del Estado Civil"
   ]
@@ -175,7 +175,7 @@
  },
  "Croatia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Državno izborno povjerenstvo"
   ],
@@ -187,14 +187,14 @@
  },
  "Cyprus": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential",
   "sources": [
    "Υπουργείο Εσωτερικών (Ministry of Interior)"
   ]
  },
  "Czechia": {
   "unit": "Election Precinct (okrsek)",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Český statistický úřad"
   ]
@@ -205,7 +205,7 @@
  },
  "Denmark": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "KMD"
   ],
@@ -229,7 +229,7 @@
  },
  "Ecuador": {
   "unit": "Parish",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Andean Parliament, Constituent Assembly, Council of Citizen Participation, Legislative, Presidential, Referendum",
   "sources": [
    "Consejo Nacional Electoral"
   ]
@@ -240,14 +240,14 @@
  },
  "El Salvador": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Central American Parliament, Legislative, Presidential",
   "sources": [
    "Tribunal Supremo Electoral"
   ]
  },
  "Estonia": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative",
   "sources": [
    "Valimised Eestis"
   ]
@@ -261,7 +261,7 @@
  },
  "Finland": {
   "unit": "Voting Districts (2019), Municipality",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential",
   "sources": [
    "Ministry of Justice"
   ],
@@ -271,7 +271,7 @@
  },
  "France": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Ministère de l’Intérieur",
    "INSEE"
@@ -288,14 +288,14 @@
  },
  "Georgia": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Presidential",
   "sources": [
    "Cesko"
   ]
  },
  "Germany": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative",
   "sources": [
    "Die Bundeswahlleiterin",
    "Bundesamt für Kartographie und Geodäsie"
@@ -315,14 +315,14 @@
  },
  "Greece": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Υπουργείο Εσωτερικών και Διοικητικής Ανασυγκρότησης της Ελλάδας (Hellenic Ministry of the Interior and Administrative Reorganization)"
   ]
  },
  "Greenland": {
   "unit": "Settlements",
-  "election_types": "Legislative",
+  "election_types": "Danish Parliament, Legislative",
   "sources": [
    "KIMIK iT"
   ]
@@ -333,7 +333,7 @@
  },
  "Guatemala": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Central American Parliament, Legislative, Presidential",
   "sources": [
    "El Tribunal Supremo Electoral"
   ],
@@ -370,14 +370,14 @@
  },
  "Hungary": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Nemzeti Választási Iroda"
   ]
  },
  "Iceland": {
   "unit": "Parliamentary Constituency",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Hagstofa Íslands",
    "Landmælingar Íslands"
@@ -422,7 +422,7 @@
  },
  "Ireland": {
   "unit": "Parliamentary Constituency",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Oireachtas"
   ],
@@ -455,7 +455,7 @@
  },
  "Italy": {
   "unit": "Municipality (commune)",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Ministero dell'Interno",
    "ISTAT"
@@ -466,7 +466,7 @@
  },
  "Ivory Coast": {
   "unit": "Constituency",
-  "election_types": "Legislative"
+  "election_types": "Legislative, Presidential"
  },
  "Jamaica": {
   "unit": "Polling Station",
@@ -498,14 +498,14 @@
  },
  "Kyrgyzstan": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "notes": [
    "Kyrgyzstan has an \"against all\" vote that is named accordingly in the party column."
   ]
  },
  "Latvia": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative",
   "sources": [
    "Centrālā vēlēšanu komisija"
   ],
@@ -532,32 +532,32 @@
  },
  "Liberia": {
   "unit": "Polling Station",
-  "election_types": "Presidential"
+  "election_types": "Legislative, Presidential"
  },
  "Liechtenstein": {
   "unit": "Municipality",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Referendum",
   "sources": [
    "Landtagswahlen"
   ]
  },
  "Lithuania": {
   "unit": "Precinct (apylinkės)",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Central Electoral Commission"
   ]
  },
  "Luxembourg": {
   "unit": "Municipality (commune)",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Grand-Duché de Luxembourg"
   ]
  },
  "Madagascar": {
   "unit": "Polling Station",
-  "election_types": "Presidential",
+  "election_types": "Legislative, Presidential",
   "sources": [
    "Commission électorale nationale indépendante pour la transition"
   ],
@@ -609,7 +609,7 @@
  },
  "Mexico": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Instituto Nacional Electoral",
    "Magar (2019)"
@@ -620,7 +620,7 @@
  },
  "Moldova": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Comisia Electorală Centrală a Republicii Moldova"
   ]
@@ -634,7 +634,7 @@
  },
  "Montenegro": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Presidential",
   "sources": [
    "Državna izborna komisija - Crna Gora"
   ]
@@ -687,7 +687,7 @@
  },
  "Netherlands": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Kiesraad"
   ],
@@ -697,7 +697,7 @@
  },
  "New Zealand": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Referendum",
   "sources": [
    "Electoral Commission"
   ]
@@ -718,14 +718,14 @@
  },
  "North Macedonia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Државна Изборна Комисија (State Election Commission)"
   ]
  },
  "Norway": {
   "unit": "Municipality (<= 2013), Electoral District (>= 2017)",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Sami Parliament",
   "sources": [
    "Valgdirektoratet"
   ],
@@ -749,7 +749,7 @@
  },
  "Panama": {
   "unit": "Electoral Circuit",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Electoral Tribunal of Panama"
   ],
@@ -771,28 +771,28 @@
  },
  "Paraguay": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Mercosur Parliament, Presidential",
   "sources": [
    "Justicia Electoral"
   ]
  },
  "Peru": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Andean Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Oficina Nacional de Procesos Electorales"
   ]
  },
  "Philippines": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Vice Presidential",
   "sources": [
    "Commission on Elections"
   ]
  },
  "Poland": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Państwowa Komisja Wyborcza"
   ],
@@ -803,7 +803,7 @@
  },
  "Portugal": {
   "unit": "Parish",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Secretaria-Geral do Ministério da Administração Interna"
   ],
@@ -813,14 +813,14 @@
  },
  "Romania": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Autoritatea Electorală Permanentă"
   ]
  },
  "Russia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Shpilkin (2016, 2018, 2020)",
    "GIS-Lab"
@@ -854,7 +854,7 @@
  },
  "Serbia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Републички завод за статистику Србије (Statistical Office of the Republic of Serbia)"
   ]
@@ -872,14 +872,14 @@
  },
  "Slovakia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Štatistický úrad Slovenskej republiky"
   ]
  },
  "Slovenia": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Državna volilna komisija"
   ]
@@ -910,7 +910,7 @@
  },
  "Spain": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Ministerio del Interior",
    "Instituto Nacional de Estadística",
@@ -930,14 +930,14 @@
  },
  "Sweden": {
   "unit": "Electoral District",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Valmyndigheten"
   ]
  },
  "Switzerland": {
   "unit": "Municipality",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Referendum",
   "sources": [
    "Bundesamt für Statistik",
    "Statistical Atlas of Switzerland"
@@ -948,7 +948,7 @@
  },
  "Taiwan": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, National Assembly, Presidential, Referendum",
   "sources": [
    "中央選舉委員會 (Central Election Commission, Taiwan)"
   ],
@@ -985,7 +985,7 @@
  },
  "Turkey": {
   "unit": "Polling Station",
-  "election_types": "Legislative, Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Yüksek Seçim Kurulu"
   ]
@@ -1006,7 +1006,7 @@
  },
  "United Kingdom": {
   "unit": "Parliamentary Constituency",
-  "election_types": "Legislative",
+  "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Electoral Calculus",
    "Office for National Statistics"
@@ -1014,14 +1014,14 @@
  },
  "United States of America": {
   "unit": "Precinct",
-  "election_types": "Presidential",
+  "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Voting and Elections Science Team"
   ]
  },
  "Uruguay": {
   "unit": "Polling Station",
-  "election_types": "Legislative",
+  "election_types": "Legislative, Presidential, Primary, Referendum",
   "sources": [
    "Corte Electoral"
   ],
@@ -1049,7 +1049,7 @@
  },
  "Zambia": {
   "unit": "Parliamentary Constituency",
-  "election_types": "Presidential",
+  "election_types": "Legislative, Presidential",
   "sources": [
    "Electoral Commission of Zambia"
   ]
