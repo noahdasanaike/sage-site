@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Polling station election results for 134 countries | SAGE</title>
-    <meta name="description" content="Free, geocoded election results at the polling station or smallest published unit for 134 countries, 1948 to 2026, with boundaries. Download as CSV, GeoPackage, Parquet or R, or load with the R and Python packages." />
+    <meta name="description" content="Free, geocoded election results at the polling station or the smallest published unit for 134 countries from 1948 to 2026, with boundaries. The results can be downloaded as CSV, GeoPackage, Parquet, or R files, or loaded with the R and Python packages." />
     <link rel="canonical" href="https://sage-elections.com/" />
 
     <!-- schema.org/Dataset markup -> Google Dataset Search indexing.
@@ -16,7 +16,7 @@
       "@type": "Dataset",
       "name": "The Small-Area Global Elections (SAGE) Dataset",
       "alternateName": "SAGE",
-      "description": "Lower-house parliamentary and presidential election returns for 134 countries and territories at the smallest unit each electoral authority publishes — for most countries a polling station with fewer than a thousand voters. SAGE geocodes the units and harmonizes party and candidate identifiers across languages, covering roughly ten billion votes across more than eight million units between 1948 and 2026. Distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
+      "description": "Lower-house parliamentary and presidential election returns for 134 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain roughly ten billion votes across more than eight million units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
       "url": "https://sage-elections.com/",
       "sameAs": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L",
       "identifier": "https://doi.org/10.7910/DVN/YGJR1L",
@@ -576,12 +576,12 @@
     </script>
 
     <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now many other elections!)</span> for 134 countries at the
-        smallest unit each electoral authority publishes, which for most countries is a polling station with fewer
+        smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer
         than a thousand voters. I scraped, compiled, geocoded, and harmonized the data over the span of 2022-2026. In
         total, the data contain more than eleven billion votes cast across more than nine million units.</p>
 
     <p style="font-size:0.93em; color:#555; margin:1em 0;">
-        Now archived and citable at Harvard Dataverse:
+        The dataset is now archived and citable at Harvard Dataverse:
         <a href="https://doi.org/10.7910/DVN/YGJR1L">doi.org/10.7910/DVN/YGJR1L</a>.
     </p>
 
@@ -598,9 +598,10 @@
 
     <div class="formats">
         <h3>Formats &amp; access</h3>
-        <p><strong>Tabular (Parquet)</strong>, partitioned by country and year, with coordinates (about 7&nbsp;GB);
-            most analyses need only this. <strong>Polygons (GeoParquet)</strong>, one file per country, for
-            choropleth mapping. The R and Python packages load one country and year in a single line:</p>
+        <p>The <strong>tabular data (Parquet)</strong> are partitioned by country and year and include coordinates
+            (about 7&nbsp;GB). Most analyses require only the tabular data. The <strong>polygons
+            (GeoParquet)</strong> are stored in one file per country, for choropleth mapping. Using the R and Python
+            packages, you can load the data for one country and year with a single line of code:</p>
         <pre>R:      install.packages("sage")
         sage_load("Germany", years = 2021)
 
@@ -608,12 +609,14 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         import sage; sage.sage_load("Germany", years=2021)</pre>
         <p style="font-size:0.9em;color:#666;">Coverage, sources, and column definitions for each country are in the
             codebook. R users who want the polygons joined to the vote rows can load the native
-            <code>sf</code> objects; see the <a href="https://github.com/noahdasanaike/sage">code repository</a>.
+            <code>sf</code> objects. Instructions for loading these objects are in the <a
+                href="https://github.com/noahdasanaike/sage">code repository</a>.
         </p>
     </div>
 
     <p style="color:#555; font-size:0.95em; margin-top:1.5em; margin-bottom:0.6em;">I release new versions as I add
-        countries, election years, and corrections. Sign up for announcements:</p>
+        countries and election years and make corrections. To receive an announcement of each new version, sign
+        up below:</p>
     <form action="https://buttondown.com/api/emails/embed-subscribe/dasanaike" method="post" target="_blank"
         style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:2em;">
         <input type="email" name="email" placeholder="you@university.edu" required
@@ -623,38 +626,44 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     </form>
 
     <h2 id="download">Download</h2>
-    <p><strong>Single file download:</strong> the full tabular dataset (all countries and years, votes and coordinates)
-        as a single Parquet file, <a href="https://storage.googleapis.com/sage-archive/sage.parquet" download
-            data-gc="full-parquet">sage.parquet</a> (~3.1&nbsp;GB), readable with Arrow, DuckDB, GeoPandas, pandas, or
-        R&nbsp;<code>arrow</code>. Polygon boundaries are not in this file; use the per-country bundles below or the
-        <code>polygons/</code> tree for geometry.
+    <p><strong>Single file download:</strong> The full tabular dataset, with the votes and coordinates for all
+        countries and years, is available as a single Parquet file, <a
+            href="https://storage.googleapis.com/sage-archive/sage.parquet" download
+            data-gc="full-parquet">sage.parquet</a> (~3.1&nbsp;GB), which can be read with Arrow, DuckDB, GeoPandas,
+        pandas, or R&nbsp;<code>arrow</code>. Polygon boundaries are not included in this file. For geometry, use the
+        per-country bundles below or the <code>polygons/</code> tree.
     </p>
-    <p><strong>By country:</strong> open a country in the <a href="#countries">Countries</a> table below to download
-        its files, for all years or for one election. <strong>csv</strong> is a ZIP with one CSV file per election year, which opens in
-        Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries as a GeoPackage for QGIS, ArcGIS,
-        R, or Python. <strong>parquet</strong> has the vote rows as Parquet; for all years it is a ZIP with the
-        GeoParquet boundaries as well. <strong>rds</strong> is the native R <code>sf</code> object, with the polygons
-        joined to the vote rows, for all years only. <strong>codebook</strong> is that country's section of the
-        codebook, with its sources and notes. The citable copy of the full dataset is the <a id="dataverse-inline"
+    <p><strong>By country:</strong> To download the files for a country, either for all years or for a single
+        election, open the country in the <a href="#countries">Countries</a> table below. The <strong>csv</strong>
+        download is a ZIP archive with one CSV file per election year, which can be opened in Excel, Stata, R, or
+        Python. The <strong>gpkg</strong> download contains the unit boundaries as a GeoPackage for use in QGIS,
+        ArcGIS, R, or Python. The <strong>parquet</strong> download contains the vote rows as Parquet. For all years,
+        the parquet download is a ZIP archive that also contains the GeoParquet boundaries. The <strong>rds</strong>
+        download, which is available for all years only, is the native R <code>sf</code> object, with the polygons
+        joined to the vote rows. The <strong>codebook</strong> download is the section of the codebook for that
+        country, with the sources and notes for the country. The citable copy of the full dataset is the <a id="dataverse-inline"
             href="#" target="_blank" rel="noopener">Harvard Dataverse deposit</a>.</p>
-    <p><strong>By administrative area:</strong> I also added up the results within standard areas: the GADM 4.1
-        divisions (such as provinces, districts and communes), Eurostat NUTS regions for European countries, and US
-        counties. Each country has one CSV file per level, under <em>By area</em> when you open
-        it in the Countries table and on its own page, and the map can show any level under <em>Aggregate to</em>. A polling unit with a drawn boundary goes to the area that holds most of it, and one
-        placed by its point goes to the area that contains the point. The <a
-            href="https://storage.googleapis.com/sage-archive/admin/README.md">method note</a> describes the rules, and
-        <a href="https://storage.googleapis.com/sage-archive/admin/coverage.parquet">coverage.parquet</a> gives the
-        share of each contest's votes placed in an area.</p>
+    <p><strong>By administrative area:</strong> I also added up the results within standard administrative areas.
+        These areas are the GADM 4.1 divisions (such as provinces, districts, and communes), the Eurostat NUTS regions
+        for European countries, and U.S. counties. For each country, there is one CSV file per level. The files are
+        listed under <em>By area</em> when you open the country in the Countries table, as well as on the page of the
+        country. On the map, any level can be displayed under <em>Aggregate to</em>. A polling unit with a drawn
+        boundary is assigned to the area that contains most of the unit. A polling unit that is placed by its point
+        is assigned to the area that contains the point. I describe the assignment rules in the <a
+            href="https://storage.googleapis.com/sage-archive/admin/README.md">method note</a>. In <a
+            href="https://storage.googleapis.com/sage-archive/admin/coverage.parquet">coverage.parquet</a>, I report
+        the share of the votes in each contest that was placed in an area.</p>
 
     <h2 id="countries"><span id="coverage"></span>Countries</h2>
-    <p>Click a country&rsquo;s row to open its downloads and its elections by year, with the election type, the
-        round where there is one, and the number of units. The country&rsquo;s name and the
-        <strong>page</strong> button lead to its own page, with sources and notes. Units are the smallest units in the data, and located units are those with
-        coordinates. Click a column to sort. The table by election is also available as a
+    <p>Click the row of a country to open the downloads for that country and its elections by year, with the
+        election type, the round (where there is one), and the number of units. The name of the country and the
+        <strong>page</strong> button link to the page of the country, which contains the sources and notes. Units are
+        the smallest units in the data. Located units are the units that have coordinates. Click a column header to
+        sort the table by that column. The table of elections is also available as a
         <a href="data/sage_coverage.csv" download data-gc="coverage-csv">CSV file</a>.
     </p>
     <div class="coverage-controls">
-        <input type="text" id="coverage-search" placeholder="Filter by country, year or election type&hellip;"
+        <input type="text" id="coverage-search" placeholder="Filter by country, year, or election type&hellip;"
             oninput="renderCoverage()">
         <label><input type="checkbox" id="coverage-poly" onchange="renderCoverage()"> with polygons only</label>
         <span id="coverage-count" style="color:#666; font-size:0.9em;"></span>
@@ -811,29 +820,32 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                 rel="noopener">full changelog</a>] [<a
                 href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>] [<a
                 href="https://github.com/noahdasanaike/sage">country-level coverage</a>]</p>
-        <p style="font-size:0.95em;"><strong>Note for users of earlier versions.</strong> A country and year can now
-            hold several contests, and <code>sage_load()</code> returns all of them unless you set
-            <code>election_type</code>. Code that adds up votes by country and year without filtering on
+        <p style="font-size:0.95em;"><strong>Note for users of earlier versions.</strong> A given country and year can
+            now contain several contests. Unless you set <code>election_type</code>, <code>sage_load()</code>
+            returns all of these contests. Code that adds up votes by country and year without filtering on
             <code>election_type</code> will combine different elections.</p>
         <div id="changelog-v20" class="abstract-content">
             <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
-                <li>Added every other election held in SAGE's countries and years that could be placed at the
-                    polling station or a similar unit: 6,723 elections in 95 countries and about 251 million rows. These
-                    include regional, local and upper-house elections, referendums, by-elections and primaries. They
-                    are part of the main data, and <code>sage_load()</code> returns them by default. The changelog on
-                    GitHub lists what was added for each country</li>
-                <li>Added a <code>polygon_id</code> column, which is the key to each country's polygon file. Polygons
-                    should be joined on <code>polygon_id</code> instead of the name columns, because two elections can
-                    share names that refer to different areas</li>
-                <li>Replaced every United States row with results collected from each state's own records and
+                <li>Added every other election that was held in a country and year covered by SAGE and that could be
+                    placed at the polling station or a similar unit. The added elections comprise 6,723 elections in
+                    95 countries and about 251 million rows. These elections include regional, local, and upper-house
+                    elections, referendums, by-elections, and primaries. The added elections are part of the main data
+                    and are returned by <code>sage_load()</code> by default. The elections added for each country are
+                    listed in the changelog on GitHub</li>
+                <li>Added a <code>polygon_id</code> column, which is the key to the polygon file of each country.
+                    Because two elections can share names that refer to different areas, polygons should be joined on
+                    <code>polygon_id</code> instead of the name columns</li>
+                <li>Replaced each United States row with results that I collected from the records of each state and
                     reconciled to the certified totals, for nine presidential elections from 1992 to 2024. The 1992,
-                    1996, 2000 and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are now
-                    public</li>
-                <li>Set to Missing the locations of 2,803 polling tables in Peru's 2026 elections that lay more than
-                    50&nbsp;km outside their district</li>
-                <li>Shortened the codebook's vote tables to the ten largest parties or candidates in each election,
-                    with the remainder in one row, so that the totals are unchanged</li>
-                <li>Made corrections to many other countries; the changelog on GitHub lists each of them</li>
+                    1996, 2000, and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are
+                    now public</li>
+                <li>Set to Missing the locations of 2,803 polling tables in the 2026 elections in Peru for which the
+                    location was more than 50&nbsp;km outside the district of the polling table</li>
+                <li>Shortened the vote tables in the codebook to the ten largest parties or candidates in each
+                    election, with the remaining parties or candidates combined in a single row. The totals in each
+                    table are therefore unchanged</li>
+                <li>Made corrections to the data for many other countries. Each of these corrections is listed in the
+                    changelog on GitHub</li>
             </ul>
         </div>
     </div>
@@ -1218,89 +1230,91 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     </blockquote>
 
     <h2 id="attribution">Please also cite</h2>
-    <p>I scraped nearly every SAGE country from official government sources, then geocoded and harmonized the results.
-        For several countries, though, I started from data that other researchers gathered and released first. If you
-        use one of these countries, please cite the original source alongside SAGE.</p>
+    <p>I scraped the data for nearly every SAGE country from official government sources and then geocoded and
+        harmonized the results. However, for several countries, I started from data that other researchers had
+        gathered and released first. If you use the data for one of these countries, please cite the original source
+        alongside SAGE.</p>
 
     <div class="formats">
         <dl style="margin:0;">
             <dt style="font-weight:600; margin-top:0.9em;">Brazil (polling-station coordinates)</dt>
             <dd style="margin:0.2em 0 0 0;">Since release 1.2, the polling-station coordinates for 2014, 2018, and 2022
-                come from <a href="https://github.com/fdhidalgo/geocode_br_polling_stations">F. Daniel Hidalgo&rsquo;s
+                are drawn from <a href="https://github.com/fdhidalgo/geocode_br_polling_stations">F. Daniel Hidalgo&rsquo;s
                     geocoded Brazilian polling stations</a> instead of the official TSE coordinates.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Afghanistan</dt>
-            <dd style="margin:0.2em 0 0 0;">Results compiled by Colin Cookman from the Independent Election
-                Commission:
+            <dd style="margin:0.2em 0 0 0;">The results for the
                 <a href="https://github.com/colincookman/afghanistan_election_results_2018">2018 parliamentary</a>
                 and
                 <a href="https://github.com/colincookman/afghanistan_presidential_election_2019">2019
-                    presidential</a>.
+                    presidential</a> elections were compiled by Colin Cookman from the Independent Election
+                Commission.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Pakistan</dt>
-            <dd style="margin:0.2em 0 0 0;">Polling-station data for the 2018 general election, transcribed from
-                Election Commission of Pakistan scans by Colin Cookman and team:
-                <a
-                    href="https://github.com/colincookman/pakistan_polling_stations_2018">pakistan_polling_stations_2018</a>.
+            <dd style="margin:0.2em 0 0 0;">The polling-station data for the 2018 general election were transcribed
+                from Election Commission of Pakistan scans by Colin Cookman and his team
+                (<a
+                    href="https://github.com/colincookman/pakistan_polling_stations_2018">pakistan_polling_stations_2018</a>).
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Uganda</dt>
-            <dd style="margin:0.2em 0 0 0;">2006, 2011 and 2016 polling-station results from the
+            <dd style="margin:0.2em 0 0 0;">The polling-station results for 2006, 2011, and 2016 are drawn from the
                 <a href="https://github.com/bt-IRI/UEDP">Uganda Elections Data Portal</a>, a project of the
-                International Republican Institute, which converted the Electoral Commission&rsquo;s PDFs into
+                International Republican Institute in which the PDFs of the Electoral Commission were converted into
                 machine-readable form.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">United States</dt>
-            <dd style="margin:0.2em 0 0 0;">The 2024 election comes from
+            <dd style="margin:0.2em 0 0 0;">The data for the 2024 election are drawn from
                 <a href="https://github.com/nytimes/presidential-precinct-map-2024">The New York Times&rsquo;
                     2024 presidential precinct map</a>, for which the Times assembled precinct returns and boundaries
-                from state and county sources nationwide. Earlier years use
+                from state and county sources nationwide. For earlier years, I use data from
                 <a href="https://dataverse.harvard.edu/dataverse/electionscience">VEST</a> (Voting and Election
-                Science Team), Joshua Metcalf, and Jonathan Rodden, as well as my own collection; see also
+                Science Team), Joshua Metcalf, and Jonathan Rodden, as well as my own collection. See also
                 Baltz et al. under related projects below.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Malaysia</dt>
-            <dd style="margin:0.2em 0 0 0;">Since release 1.2, the polling-district results come from
-                <a href="https://electiondata.my/">ElectionData.MY</a> (Thevesh Thevananthan), which compiled them
-                from Form 14 returns obtained from stakeholders, and polling-district boundaries from Tindak Malaysia.
+            <dd style="margin:0.2em 0 0 0;">Since release 1.2, the polling-district results are drawn from
+                <a href="https://electiondata.my/">ElectionData.MY</a> (Thevesh Thevananthan), which compiled the
+                results from Form 14 returns obtained from stakeholders. The polling-district boundaries are drawn from
+                Tindak Malaysia.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Mexico</dt>
-            <dd style="margin:0.2em 0 0 0;">For 1991 through 2021, I use Eric Magar&rsquo;s compiled
-                returns (Magar 2019), <a href="https://github.com/emagar/elecRetrns">elecRetrns</a>, and
-                added the coordinates myself. I collected the 2024 election directly from INE.</dd>
+            <dd style="margin:0.2em 0 0 0;">For 1991 through 2021, I use the returns compiled by Eric Magar
+                (Magar 2019), <a href="https://github.com/emagar/elecRetrns">elecRetrns</a>, to which I added the
+                coordinates myself. I collected the results of the 2024 election directly from INE.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Papua New Guinea and Solomon Islands</dt>
-            <dd style="margin:0.2em 0 0 0;">Constituency results compiled by Terence Wood (2019).</dd>
+            <dd style="margin:0.2em 0 0 0;">The constituency results were compiled by Terence Wood (2019).</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">Russia</dt>
-            <dd style="margin:0.2em 0 0 0;">Polling-station returns come from the compilations of Sergey
-                Shpilkin and Ivan Shukshin, scraped from the Central Election Commission and distributed at
+            <dd style="margin:0.2em 0 0 0;">The polling-station returns are drawn from the compilations of Sergey
+                Shpilkin and Ivan Shukshin, which were scraped from the Central Election Commission and distributed at
                 <a href="https://github.com/dkobak/elections">dkobak/elections</a>. The Commission has never released
-                station-level results in bulk and has closed many of its results pages over time. The collection
-                therefore cannot be rebuilt from the official source. Station addresses used for
-                geocoding come partly from the
+                station-level results in bulk. Over time, the Commission has also closed many of the pages on which it
+                published results. The collection therefore cannot be rebuilt from the official source. The station
+                addresses that I used for geocoding are drawn partly from the
                 <a href="https://gis-lab.info/qa/cik-data.html">GIS-Lab CIK commission directory</a> and the UIK
                 GEO crowdsourcing project.
             </dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">South Africa</dt>
-            <dd style="margin:0.2em 0 0 0;">Boundary files from
+            <dd style="margin:0.2em 0 0 0;">The boundary files are drawn from
                 <a href="https://github.com/j-norwood-young/SA-Maps">SA-Maps</a>.
             </dd>
 
-            <dt style="font-weight:600; margin-top:0.9em;">Ghana, Zambia and Botswana</dt>
-            <dd style="margin:0.2em 0 0 0;">Parliamentary constituency boundaries from
+            <dt style="font-weight:600; margin-top:0.9em;">Ghana, Zambia, and Botswana</dt>
+            <dd style="margin:0.2em 0 0 0;">The parliamentary constituency boundaries are drawn from
                 <a href="https://www.brianengelsma.com/research/african-parliamentary-constituencies-shapefiles/">Brian
                     Engelsma&rsquo;s African parliamentary constituency shapefiles</a>.
             </dd>
 
-            <dt style="font-weight:600; margin-top:0.9em;">Belgium, DR Congo, Myanmar, Uruguay</dt>
-            <dd style="margin:0.2em 0 0 0;">From openly released compilations by
+            <dt style="font-weight:600; margin-top:0.9em;">Belgium, DR Congo, Myanmar, and Uruguay</dt>
+            <dd style="margin:0.2em 0 0 0;">The data are drawn from openly released compilations by
                 <a href="https://github.com/joseparreiras/resultatselection">Jos&eacute; Parreiras</a> (Belgium),
                 <a href="https://github.com/bernard-ng/drc-election-2023">Bernard Ng&rsquo;andu</a> (DR Congo
                 2023),
@@ -1313,58 +1327,62 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     </div>
 
     <h2 id="related">Related projects</h2>
-    <p>SAGE is one of several projects that make election returns comparable across places. For some questions, one of
-        these will suit better than SAGE:</p>
+    <p>SAGE is one of several projects that make election returns comparable across localities. For some research
+        questions, one of the following projects will be better suited than SAGE.</p>
     <div class="formats">
         <dl style="margin:0;">
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://electiondataarchive.org/">Constituency-Level Elections Archive (CLEA)</a>
             </dt>
-            <dd style="margin:0.2em 0 0 0;">Constituency-level results for lower and upper chambers in 183 countries,
-                going much further back than SAGE. I use CLEA to check SAGE&rsquo;s country totals.</dd>
+            <dd style="margin:0.2em 0 0 0;">CLEA contains constituency-level results for lower and upper chambers in
+                183 countries. The coverage of CLEA extends much further back in time than that of SAGE. I use CLEA to
+                check the country totals in SAGE.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://www.german-elections.com/">GERDA: The German Election Database</a>
             </dt>
-            <dd style="margin:0.2em 0 0 0;">Local, state, and federal German results by municipality and county over
-                three decades, harmonized across boundary changes and mail-in districts. GERDA covers far more German
-                elections than SAGE does and has an R package.</dd>
+            <dd style="margin:0.2em 0 0 0;">GERDA contains local, state, and federal German election results by
+                municipality and county over three decades, harmonized across boundary changes and mail-in districts.
+                GERDA covers far more German elections than SAGE does. An R package for GERDA is also available.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://www.nature.com/articles/s41597-022-01745-0">American election results at the
                     precinct level</a> (Baltz et al. 2022)
             </dt>
-            <dd style="margin:0.2em 0 0 0;">Nearly all available US precinct results for 2016, 2018, and 2020, for every
-                office from president down to ballot initiatives. The collection covers many more offices than SAGE
+            <dd style="margin:0.2em 0 0 0;">This collection contains nearly all available U.S. precinct results for
+                2016, 2018, and 2020, for each office from president down to ballot initiatives. The collection covers many more offices than SAGE
                 does.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YN4TLR">Precinct-Level
                     Election Data</a> (Ansolabehere, Palmer and Lee)
             </dt>
-            <dd style="margin:0.2em 0 0 0;">US precinct returns by state for 2002 to 2012, before SAGE&rsquo;s US
-                precinct data begin.</dd>
+            <dd style="margin:0.2em 0 0 0;">This collection contains U.S. precinct returns by state for 2002 to 2012,
+                the years before the U.S. precinct data in SAGE begin.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://adrian.frith.dev/">Adrian Frith</a>, South African election and census maps
             </dt>
-            <dd style="margin:0.2em 0 0 0;">An interactive map of South African general election results,
-                2004 to 2019, down to the voting district, along with census and boundary maps.</dd>
+            <dd style="margin:0.2em 0 0 0;">Adrian Frith provides an interactive map of South African general
+                election results from 2004 to 2019, down to the level of the voting district, along with census and
+                boundary maps.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://github.com/emagar/elecRetrns">elecRetrns</a> (Eric Magar)
             </dt>
-            <dd style="margin:0.2em 0 0 0;">Mexican federal and state election returns, kept up to date for many years.
-                The collection includes state races; SAGE has only federal ones.</dd>
+            <dd style="margin:0.2em 0 0 0;">This collection contains Mexican federal and state election returns,
+                which Eric Magar has kept up to date for many years. Unlike SAGE, which contains only federal races, the
+                collection also includes state races.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
                 <a href="https://www.nature.com/articles/s41597-025-04918-9">Electoral precinct-level database for
                     Mexican municipal elections</a> (Calder&oacute;n-Hern&aacute;ndez, Larreguy, Marshall and
                 P&eacute;rez-Castellanos 2025)
             </dt>
-            <dd style="margin:0.2em 0 0 0;">Precinct-level returns for Mexican <em>municipal</em> elections,
-                1994 to 2019, with identifiers for the incumbent coalition, registration, and turnout. SAGE has federal
-                elections only; for local Mexican contests, use this database.</dd>
+            <dd style="margin:0.2em 0 0 0;">This database contains precinct-level returns for Mexican
+                <em>municipal</em> elections from 1994 to 2019, with identifiers for the incumbent coalition,
+                registration, and turnout. Because SAGE contains only federal elections, users who study local Mexican
+                contests should use this database.</dd>
         </dl>
     </div>
 

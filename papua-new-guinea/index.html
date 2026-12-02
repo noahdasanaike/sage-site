@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Papua New Guinea election results by electorate, 1987 to 2017 | SAGE</title>
-    <meta name="description" content="Papua New Guinea legislative election results by electorate for 1987, 1992, 1997, 2002, 2007, 2012 and 2017, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Papua New Guinea legislative election results by electorate for 1987, 1992, 1997, 2002, 2007, 2012, and 2017, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/papua-new-guinea/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Papua New Guinea election results by electorate, 1987 to 2017 (SAGE)",
- "description": "Papua New Guinea legislative election results by electorate for 1987, 1992, 1997, 2002, 2007, 2012 and 2017, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Papua New Guinea legislative election results by electorate for 1987, 1992, 1997, 2002, 2007, 2012, and 2017, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/papua-new-guinea/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; PNG</p>
     </header>
 
-    <p>SAGE has legislative election results for Papua New Guinea from 7 elections between 1987 and 2017: 1987, 1992, 1997, 2002, 2007, 2012 and 2017. The smallest unit is the electorate. The 2017 election has 89 electorates, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative election results for Papua New Guinea from 7 elections between 1987 and 2017. These elections were held in 1987, 1992, 1997, 2002, 2007, 2012, and 2017. The smallest unit in the data is the electorate. The 2017 election contains 89 electorates. Of these electorates, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Papua New Guinea">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -106,9 +107,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_all_years_csv.zip">[csv <span class="dl-size">152 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_all_years_gpkg.zip">[gpkg <span class="dl-size">9.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Papua%20New%20Guinea.zip">[parquet <span class="dl-size">4.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Papua%20New%20Guinea.RDS">[rds <span class="dl-size">184 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Papua%20New%20Guinea_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">109 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2017</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_2017_csv.zip">[csv <span class="dl-size">32 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_2017_gpkg.zip">[gpkg <span class="dl-size">1.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_2017.parquet">[parquet <span class="dl-size">36 KB</span>]</a></td></tr>
@@ -120,9 +122,9 @@
 <tr><td>1987</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_1987_csv.zip">[csv <span class="dl-size">15 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_1987_gpkg.zip">[gpkg <span class="dl-size">1.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_1987.parquet">[parquet <span class="dl-size">23 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_gadm1_csv.zip">[province csv <span class="dl-size">70 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Papua%20New%20Guinea/SAGE_Papua%20New%20Guinea_gadm2_csv.zip">[district csv <span class="dl-size">165 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Papua New Guinea&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Papua New Guinea&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Papua New Guinea", years = 2017)
 
@@ -135,12 +137,12 @@ Python: import sage
 <ul><li>Party vote totals differ from Wikipedia aggregates by a notable margin.</li><li>Port Moresby district boundaries are manually estimated.</li><li>Coordinates across all years assume current districts boundaries.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Papua New Guinea data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Papua New Guinea data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Relocated a Romanian 2014 polling station that had been placed in Indonesia, a Lithuanian 2019 precinct whose polygon reached far into the Baltic Sea, and 11 Papua New Guinea island districts in 1987&ndash;2017 whose locations were in the sea</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/panama/">Panama</a> &middot; <a href="/">All countries</a> &middot;

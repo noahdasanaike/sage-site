@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Malaysia election results by polling district, 2008 to 2022 | SAGE</title>
-    <meta name="description" content="Malaysia legislative and regional parliament election results by polling district for 2008, 2013, 2018, 2020, 2021 and 2022, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Malaysia legislative and regional parliament election results by polling district for 2008, 2013, 2018, 2020, 2021, and 2022, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/malaysia/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Malaysia election results by polling district, 2008 to 2022 (SAGE)",
- "description": "Malaysia legislative and regional parliament election results by polling district for 2008, 2013, 2018, 2020, 2021 and 2022, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Malaysia legislative and regional parliament election results by polling district for 2008, 2013, 2018, 2020, 2021, and 2022, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/malaysia/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; MYS</p>
     </header>
 
-    <p>SAGE has legislative and regional parliament election results for Malaysia from 6 elections between 2008 and 2022: 2008, 2013, 2018, 2020, 2021 and 2022. The smallest unit is the polling district. The 2022 election has 38,349 polling districts, and 100% of them have a location. Unit boundaries are available for 2008, 2013, 2018, 2021 and 2022.</p>
+    <p>SAGE contains legislative and regional parliament election results for Malaysia from 6 elections between 2008 and 2022. These elections were held in 2008, 2013, 2018, 2020, 2021, and 2022. The smallest unit in the data is the polling district. The 2022 election contains 38,349 polling districts. Of these polling districts, 100% have a location. Unit boundaries are available for 2008, 2013, 2018, 2021, and 2022.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Malaysia">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -109,9 +110,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Malaysia/SAGE_Malaysia_all_years_csv.zip">[csv <span class="dl-size">10 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Malaysia/SAGE_Malaysia_all_years_gpkg.zip">[gpkg <span class="dl-size">12 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Malaysia.zip">[parquet <span class="dl-size">18 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Malaysia.RDS">[rds <span class="dl-size">21 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Malaysia_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">752 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Malaysia/SAGE_Malaysia_2022_csv.zip">[csv <span class="dl-size">3.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Malaysia/SAGE_Malaysia_2022_gpkg.zip">[gpkg <span class="dl-size">3.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Malaysia/SAGE_Malaysia_2022.parquet">[parquet <span class="dl-size">2.1 MB</span>]</a></td></tr>
@@ -122,9 +124,9 @@
 <tr><td>2008</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Malaysia/SAGE_Malaysia_2008_csv.zip">[csv <span class="dl-size">1.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Malaysia/SAGE_Malaysia_2008_gpkg.zip">[gpkg <span class="dl-size">2.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Malaysia/SAGE_Malaysia_2008.parquet">[parquet <span class="dl-size">1.8 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Malaysia/SAGE_Malaysia_gadm1_csv.zip">[state csv <span class="dl-size">31 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Malaysia/SAGE_Malaysia_gadm2_csv.zip">[district csv <span class="dl-size">163 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Malaysia&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Malaysia", years = 2022)
 
@@ -137,12 +139,12 @@ Python: import sage
 <ul><li>Malaysian coalition results align with Wikipedia aggregates, but there seem to be discrepancies in the vote-shares attained by the parties within each coalition.</li><li>Beginning with the 2013 election, results are provided at the saluran (polling-stream) level: each polling district (daerah mengundi) is divided into several streams that share one polling centre and the same geometry. The party column gives the ballot-symbol party (the coalition for BN/PH/PN/GPS or a standalone party), with the component party in party_b and the coalition in party_c. The 2008 election remains at parliamentary-constituency level. Polling-district polygons are Thiessen cells built from the district points (Tindak Malaysia daerah-mengundi centroids where available, otherwise Google-geocoded polling centres), because gazetted polling-district boundaries are not public for Sarawak and do not tile the country&#x27;s unpopulated interior.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Malaysia data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Malaysia data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Deepened Malaysia's 2008 election from constituency to polling stream-level</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Deepened Malaysia's 2013, 2018, and 2022 elections from constituency to polling district-level (daerah mengundi)</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Switched Malaysia to per-election parliamentary boundaries</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/malawi/">Malawi</a> &middot; <a href="/">All countries</a> &middot;

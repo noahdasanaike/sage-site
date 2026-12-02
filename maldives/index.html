@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Maldives election results by ballot box, 2024 | SAGE</title>
-    <meta name="description" content="Maldives legislative election results by ballot box for 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Maldives legislative election results by ballot box for 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/maldives/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Maldives election results by ballot box, 2024 (SAGE)",
- "description": "Maldives legislative election results by ballot box for 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Maldives legislative election results by ballot box for 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/maldives/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; MDV</p>
     </header>
 
-    <p>SAGE has legislative election results for the Maldives from 2024. The smallest unit is the ballot box. The 2024 election has 8,811 ballot boxes, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative election results for the Maldives from 2024. The smallest unit in the data is the ballot box. The 2024 election contains 8,811 ballot boxes. Of these ballot boxes, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Maldives">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -100,15 +101,16 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Maldives/SAGE_Maldives_all_years_csv.zip">[csv <span class="dl-size">566 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Maldives/SAGE_Maldives_all_years_gpkg.zip">[gpkg <span class="dl-size">13 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Maldives.zip">[parquet <span class="dl-size">3.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Maldives.RDS">[rds <span class="dl-size">42 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Maldives_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">63 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Maldives/SAGE_Maldives_2024_csv.zip">[csv <span class="dl-size">566 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Maldives/SAGE_Maldives_2024_gpkg.zip">[gpkg <span class="dl-size">13 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Maldives/SAGE_Maldives_2024.parquet">[parquet <span class="dl-size">194 KB</span>]</a></td></tr>
 </tbody></table></div>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Maldives", years = 2024)
 
@@ -119,7 +121,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Maldives data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Maldives data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.2, July 24, 2026</span>Added 21 new countries (Barbados, Belize, Benin, Cambodia, Democratic Republic of the Congo, Egypt, Gambia, Grenada, Iraq, Ivory Coast, Liberia, Maldives, Mozambique, Nicaragua, Palestine, Saint Lucia, Samoa, Seychelles, Suriname, Timor-Leste, Zimbabwe), bringing total coverage to 131 countries</li></ul>
 
     <h2>Citation</h2>

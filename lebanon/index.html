@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Lebanon election results by polling station, 2018 to 2022 | SAGE</title>
-    <meta name="description" content="Lebanon legislative election results by polling station for 2018 and 2022, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Lebanon legislative election results by polling station for 2018 and 2022, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/lebanon/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Lebanon election results by polling station, 2018 to 2022 (SAGE)",
- "description": "Lebanon legislative election results by polling station for 2018 and 2022, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Lebanon legislative election results by polling station for 2018 and 2022, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/lebanon/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; LBN</p>
     </header>
 
-    <p>SAGE has legislative election results for Lebanon from 2 elections between 2018 and 2022: 2018 and 2022. The smallest unit is the polling station. The 2022 election has 6,860 polling stations, and 80% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative election results for Lebanon from 2 elections between 2018 and 2022. These elections were held in 2018 and 2022. The smallest unit in the data is the polling station. The 2022 election contains 6,860 polling stations. Of these polling stations, 80% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Lebanon">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -101,18 +102,19 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Lebanon/SAGE_Lebanon_all_years_csv.zip">[csv <span class="dl-size">1.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Lebanon/SAGE_Lebanon_all_years_gpkg.zip">[gpkg <span class="dl-size">976 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Lebanon.zip">[parquet <span class="dl-size">1.1 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Lebanon.RDS">[rds <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Lebanon_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">222 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Lebanon/SAGE_Lebanon_2022_csv.zip">[csv <span class="dl-size">862 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Lebanon/SAGE_Lebanon_2022_gpkg.zip">[gpkg <span class="dl-size">526 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Lebanon/SAGE_Lebanon_2022.parquet">[parquet <span class="dl-size">482 KB</span>]</a></td></tr>
 <tr><td>2018</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Lebanon/SAGE_Lebanon_2018_csv.zip">[csv <span class="dl-size">617 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Lebanon/SAGE_Lebanon_2018_gpkg.zip">[gpkg <span class="dl-size">467 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Lebanon/SAGE_Lebanon_2018.parquet">[parquet <span class="dl-size">343 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Lebanon/SAGE_Lebanon_gadm1_csv.zip">[governorate csv <span class="dl-size">10 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Lebanon/SAGE_Lebanon_gadm2_csv.zip">[district csv <span class="dl-size">20 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Lebanon/SAGE_Lebanon_gadm3_csv.zip">[municipality csv <span class="dl-size">277 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Lebanon&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Lebanon&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Lebanon", years = 2022)
 
@@ -125,7 +127,7 @@ Python: import sage
 <ul><li>&quot;Abroad&quot; special type inferred using place names in NAME3, some of which are locations definitively outside Lebanon. The 2022 election publishes no polling-station coordinates, so 2022 stations are located by two routes recorded in geometry_type_b: reuse of a 2018 station coordinate where the station recurs, and fresh geocoding of the building name otherwise. Of 6,860 in-country units, 4,937 reuse a 2018 station and 556 are freshly geocoded to the building (80.1% station level); the remaining 1,367 fall back to a locality centroid (1,154 from 2018, 213 geocoded) because the source names the venue only generically, e.g. &quot;the public school&quot;. Every in-country 2022 unit has a location; rows still marked Missing are out-of-country (&quot;Abroad&quot;) voting, which has no location in Lebanon by construction.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Lebanon data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Lebanon data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.2, July 24, 2026</span>Fixed Lebanon's 2022 election, which had no geometry at all; every polling station now has a location, 80% of them at station level</li></ul>
 
     <h2>Citation</h2>

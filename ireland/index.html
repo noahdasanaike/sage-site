@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ireland election results by parliamentary constituency, 2002 to 2025 | SAGE</title>
-    <meta name="description" content="Ireland legislative and presidential and referendum election results by parliamentary constituency for 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Ireland legislative, presidential, and referendum election results by parliamentary constituency for 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/ireland/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Ireland election results by parliamentary constituency, 2002 to 2025 (SAGE)",
- "description": "Ireland legislative and presidential and referendum election results by parliamentary constituency for 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Ireland legislative, presidential, and referendum election results by parliamentary constituency for 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/ireland/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; IRL</p>
     </header>
 
-    <p>SAGE has legislative and presidential and referendum election results for Ireland from 15 elections between 2002 and 2025: 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024 and 2025. The smallest unit is the parliamentary constituency. The 2025 election has 43 parliamentary constituencies, and 100% of them have a location. Unit boundaries are available for 2016, 2018, 2019, 2020, 2024 and 2025.</p>
+    <p>SAGE contains legislative, presidential, and referendum election results for Ireland from 15 elections between 2002 and 2025. These elections were held in 2002, 2004, 2007, 2008, 2009, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2020, 2024, and 2025. The smallest unit in the data is the parliamentary constituency. The 2025 election contains 43 parliamentary constituencies. Of these parliamentary constituencies, 100% have a location. Unit boundaries are available for 2016, 2018, 2019, 2020, 2024, and 2025.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Ireland">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -119,9 +120,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ireland/SAGE_Ireland_all_years_csv.zip">[csv <span class="dl-size">86 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ireland/SAGE_Ireland_all_years_gpkg.zip">[gpkg <span class="dl-size">7.2 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Ireland.zip">[parquet <span class="dl-size">5.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Ireland.RDS">[rds <span class="dl-size">39 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Ireland_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">165 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ireland/SAGE_Ireland_2025_csv.zip">[csv <span class="dl-size">5 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ireland/SAGE_Ireland_2025_gpkg.zip">[gpkg <span class="dl-size">728 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Ireland/SAGE_Ireland_2025.parquet">[parquet <span class="dl-size">15 KB</span>]</a></td></tr>
@@ -141,9 +143,9 @@
 <tr><td>2002</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ireland/SAGE_Ireland_2002_csv.zip">[csv <span class="dl-size">10 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ireland/SAGE_Ireland_2002_gpkg.zip">[gpkg <span class="dl-size">6 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Ireland/SAGE_Ireland_2002.parquet">[parquet <span class="dl-size">18 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ireland/SAGE_Ireland_gadm1_csv.zip">[county csv <span class="dl-size">30 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ireland/SAGE_Ireland_gadm2_csv.zip">[municipal district csv <span class="dl-size">44 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ireland/SAGE_Ireland_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">4 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ireland/SAGE_Ireland_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">7 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ireland/SAGE_Ireland_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">14 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Ireland&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1 and Eurostat NUTS), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Ireland&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Ireland", years = 2025)
 
@@ -156,7 +158,7 @@ Python: import sage
 <ul><li>All votes reported are for first-preference.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Ireland data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Ireland data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.2, July 24, 2026</span>Added Ireland's 2024 general and 2025 presidential elections</li></ul>
 
     <h2>Citation</h2>

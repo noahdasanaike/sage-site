@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>United States of America election results by precinct, 1992 to 2024 | SAGE</title>
-    <meta name="description" content="United States of America legislative and local elections and presidential and referendum and regional elections and regional parliament election results by precinct for 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="United States of America legislative, local, presidential, referendum, regional, and regional parliament election results by precinct for 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/united-states-of-america/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "United States of America election results by precinct, 1992 to 2024 (SAGE)",
- "description": "United States of America legislative and local elections and presidential and referendum and regional elections and regional parliament election results by precinct for 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "United States of America legislative, local, presidential, referendum, regional, and regional parliament election results by precinct for 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/united-states-of-america/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; USA</p>
     </header>
 
-    <p>SAGE has legislative and local elections and presidential and referendum and regional elections and regional parliament election results for the United States of America from 14 elections between 1992 and 2024: 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021 and 2024. The smallest unit is the precinct. The 2024 election has 179,266 precincts, and 97% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative, local, presidential, referendum, regional, and regional parliament election results for the United States of America from 14 elections between 1992 and 2024. These elections were held in 1992, 1996, 2000, 2004, 2008, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021, and 2024. The smallest unit in the data is the precinct. The 2024 election contains 179,266 precincts. Of these precincts, 97% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=United States of America">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -171,9 +172,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_all_years_csv.zip">[csv <span class="dl-size">340 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/United%20States%20of%20America/SAGE_United%20States%20of%20America_all_years_gpkg.zip">[gpkg <span class="dl-size">6.1 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/United%20States%20of%20America.zip">[parquet <span class="dl-size">7.1 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/United%20States%20of%20America.RDS">[rds <span class="dl-size">33.5 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_United%20States%20of%20America_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">4.0 MB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_2024_csv.zip">[csv <span class="dl-size">24 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/United%20States%20of%20America/SAGE_United%20States%20of%20America_2024_gpkg.zip">[gpkg <span class="dl-size">1.1 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/United%20States%20of%20America/SAGE_United%20States%20of%20America_2024.parquet">[parquet <span class="dl-size">18 MB</span>]</a></td></tr>
@@ -192,9 +194,9 @@
 <tr><td>1992</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_1992_csv.zip">[csv <span class="dl-size">5.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/United%20States%20of%20America/SAGE_United%20States%20of%20America_1992_gpkg.zip">[gpkg <span class="dl-size">198 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/United%20States%20of%20America/SAGE_United%20States%20of%20America_1992.parquet">[parquet <span class="dl-size">5.2 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_gadm1_csv.zip">[state csv <span class="dl-size">162 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_gadm2_csv.zip">[county csv <span class="dl-size">8.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/United%20States%20of%20America/SAGE_United%20States%20of%20America_us_county_csv.zip">[census county csv <span class="dl-size">8.1 MB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, US counties), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=United States of America&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1 and U.S. counties), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=United States of America&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("United States of America", years = 2024)
 
@@ -206,12 +208,12 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the United States of America data in each release, from the <a href="/#changelog">full changelog</a>.</p>
-    <ul class="changelog"><li><span class="cl-ver">V2.0, December 1, 2026</span>Replaced every United States row with results collected from each state's own records and reconciled to the certified totals, for nine presidential elections from 1992 to 2024. The 1992, 1996, 2000 and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are now public</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Added the state codes missing from the United States' 2024 election in the <code>NAME1_b</code> column for Alabama, Arizona and Georgia. Votes and all other columns are unchanged (corrected November 6th, 2026)</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Restored 49 Arizona precincts in Navajo, Pinal and Santa Cruz counties to the 2024 presidential election</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Moved Alaska's Aleutians No. 1 district back to Alaska in 2016&ndash;2024; it had been placed in Quebec and Ontario</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Fixed a bug that corrupted the "other"/third-party vote column in the 2024 USA presidential results across 27 states</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Updated the 2024 United States presidential precincts</li><li><span class="cl-ver">v0.86, May 6th, 2025</span>Added registered voter turnout in the United States for 2012 to 2020</li><li><span class="cl-ver">v0.85, April 5th, 2025</span>Redid all of the United States; presidential results only from 2008 to 2024</li></ul>
+    <p>The changes to the United States of America data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V2.0, December 1, 2026</span>Replaced each United States row with results that I collected from the records of each state and reconciled to the certified totals, for nine presidential elections from 1992 to 2024. The 1992, 1996, 2000, and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are now public</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Added the state codes missing from the United States' 2024 election in the <code>NAME1_b</code> column for Alabama, Arizona and Georgia. Votes and all other columns are unchanged (corrected November 6th, 2026)</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Restored 49 Arizona precincts in Navajo, Pinal and Santa Cruz counties to the 2024 presidential election</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Moved Alaska's Aleutians No. 1 district back to Alaska in 2016&ndash;2024; it had been placed in Quebec and Ontario</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Fixed a bug that corrupted the "other"/third-party vote column in the 2024 USA presidential results across 27 states</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Updated the 2024 United States presidential precincts</li><li><span class="cl-ver">v0.86, May 6th, 2025</span>Added registered voter turnout in the United States for 2012 to 2020</li><li><span class="cl-ver">v0.85, April 5th, 2025</span>Redid all of the United States; presidential results only from 2008 to 2024</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/united-kingdom/">United Kingdom</a> &middot; <a href="/">All countries</a> &middot;

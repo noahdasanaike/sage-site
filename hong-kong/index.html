@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Hong Kong election results by polling station, 2016 to 2021 | SAGE</title>
-    <meta name="description" content="Hong Kong legislative and local elections election results by polling station for 2016, 2017, 2018, 2019 and 2021, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Hong Kong legislative and local election results by polling station for 2016, 2017, 2018, 2019, and 2021, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/hong-kong/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Hong Kong election results by polling station, 2016 to 2021 (SAGE)",
- "description": "Hong Kong legislative and local elections election results by polling station for 2016, 2017, 2018, 2019 and 2021, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Hong Kong legislative and local election results by polling station for 2016, 2017, 2018, 2019, and 2021, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/hong-kong/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; HKG</p>
     </header>
 
-    <p>SAGE has legislative and local elections election results for Hong Kong from 5 elections between 2016 and 2021: 2016, 2017, 2018, 2019 and 2021. The smallest unit is the polling station. The 2021 election has 656 polling stations, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative and local election results for Hong Kong from 5 elections between 2016 and 2021. These elections were held in 2016, 2017, 2018, 2019, and 2021. The smallest unit in the data is the polling station. The 2021 election contains 656 polling stations. Of these polling stations, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Hong Kong">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -105,9 +106,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Hong%20Kong/SAGE_Hong%20Kong_all_years_csv.zip">[csv <span class="dl-size">404 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Hong%20Kong/SAGE_Hong%20Kong_all_years_gpkg.zip">[gpkg <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Hong%20Kong.zip">[parquet <span class="dl-size">2.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Hong%20Kong.RDS">[rds <span class="dl-size">2.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Hong%20Kong_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">363 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2021</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Hong%20Kong/SAGE_Hong%20Kong_2021_csv.zip">[csv <span class="dl-size">50 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Hong%20Kong/SAGE_Hong%20Kong_2021_gpkg.zip">[gpkg <span class="dl-size">284 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Hong%20Kong/SAGE_Hong%20Kong_2021.parquet">[parquet <span class="dl-size">181 KB</span>]</a></td></tr>
@@ -117,9 +119,9 @@
 <tr><td>2016</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Hong%20Kong/SAGE_Hong%20Kong_2016_csv.zip">[csv <span class="dl-size">251 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Hong%20Kong/SAGE_Hong%20Kong_2016_gpkg.zip">[gpkg <span class="dl-size">294 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Hong%20Kong/SAGE_Hong%20Kong_2016.parquet">[parquet <span class="dl-size">238 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Hong%20Kong/SAGE_Hong%20Kong_gadm1_csv.zip">[prefecture city csv <span class="dl-size">17 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Hong Kong&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Hong Kong&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Hong Kong", years = 2021)
 
@@ -132,7 +134,7 @@ Python: import sage
 <ul><li>Thiessen polygons are buffered by 2km to include all polling stations.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>No release has listed a change to the Hong Kong data. See the <a href="/#changelog">full changelog</a>.</p>
+    <p>No change to the Hong Kong data has been recorded in any release. See the <a href="/#changelog">full changelog</a>.</p>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

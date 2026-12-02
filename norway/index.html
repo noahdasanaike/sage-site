@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Norway election results by municipality, 2001 to 2025 | SAGE</title>
-    <meta name="description" content="Norway legislative and local elections and sami parliament election results by municipality for 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Norway legislative, local, and Sami Parliament election results by municipality for 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/norway/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Norway election results by municipality, 2001 to 2025 (SAGE)",
- "description": "Norway legislative and local elections and sami parliament election results by municipality for 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Norway legislative, local, and Sami Parliament election results by municipality for 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/norway/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; NOR</p>
     </header>
 
-    <p>SAGE has legislative and local elections and sami parliament election results for Norway from 11 elections between 2001 and 2025: 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023 and 2025. The smallest unit is the municipality (<= 2013), electoral district (>= 2017). The 2025 election has 3,602 units, and 45% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative, local, and Sami Parliament election results for Norway from 11 elections between 2001 and 2025. These elections were held in 2001, 2005, 2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, and 2025. The smallest unit in the data is the municipality (<= 2013), electoral district (>= 2017). The 2025 election contains 3,602 units. Of these units, 45% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Norway">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -119,9 +120,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Norway/SAGE_Norway_all_years_csv.zip">[csv <span class="dl-size">3.2 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Norway/SAGE_Norway_all_years_gpkg.zip">[gpkg <span class="dl-size">305 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Norway.zip">[parquet <span class="dl-size">361 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Norway.RDS">[rds <span class="dl-size">4.6 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Norway_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">183 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Norway/SAGE_Norway_2025_csv.zip">[csv <span class="dl-size">694 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Norway/SAGE_Norway_2025_gpkg.zip">[gpkg <span class="dl-size">20 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Norway/SAGE_Norway_2025.parquet">[parquet <span class="dl-size">269 KB</span>]</a></td></tr>
@@ -137,9 +139,9 @@
 <tr><td>2001</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Norway/SAGE_Norway_2001_csv.zip">[csv <span class="dl-size">90 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Norway/SAGE_Norway_2001_gpkg.zip">[gpkg <span class="dl-size">34 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Norway/SAGE_Norway_2001.parquet">[parquet <span class="dl-size">69 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Norway/SAGE_Norway_gadm1_csv.zip">[county csv <span class="dl-size">120 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Norway/SAGE_Norway_gadm2_csv.zip">[municipality csv <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Norway/SAGE_Norway_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">30 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Norway/SAGE_Norway_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">61 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Norway/SAGE_Norway_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">107 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Norway&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1 and Eurostat NUTS), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Norway&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Norway", years = 2025)
 
@@ -152,7 +154,7 @@ Python: import sage
 <ul><li>Spatial units in Norway before 2021 are a combination of formal municipality boundaries, where the municipality and the voting district are synonymous, and within-municipality Thiessen polygons based on geocodings of unit names.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Norway data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Norway data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Labelled Suriname 2025's polygons correctly as Thiessen polygons, and added the country code to Norway's data files</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Extended Luxembourg back to 2004 and 2009, Norway back to 2001 and 2005, Finland back to 2003 and 2007, and Sweden back to 2002</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Fixed Norway 2017, whose real district boundaries were labelled as Thiessen polygons, and removed whole municipality shapes from Norway's 2021 advance vote pools</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Added 2025 national elections (Germany, Vanuatu, Ecuador, Australia, Philippines, Portugal, Singapore, Poland, Kosovo, Bolivia, Norway, Moldova, Argentina, Netherlands, Kyrgyzstan) and 2026 national elections (Portugal, Japan, Thailand, Nepal, Colombia, Slovenia, Denmark, Hungary, Peru, Bulgaria, Cyprus, Armenia, Kosovo)</li></ul>
 
     <h2>Citation</h2>

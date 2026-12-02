@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Brazil election results by polling station, 1998 to 2026 | SAGE</title>
-    <meta name="description" content="Brazil legislative and local elections and presidential and regional elections and regional parliament election results by polling station for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and 2026, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Brazil legislative, local, presidential, regional, and regional parliament election results by polling station for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/brazil/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Brazil election results by polling station, 1998 to 2026 (SAGE)",
- "description": "Brazil legislative and local elections and presidential and regional elections and regional parliament election results by polling station for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and 2026, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Brazil legislative, local, presidential, regional, and regional parliament election results by polling station for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/brazil/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; BRA</p>
     </header>
 
-    <p>SAGE has legislative and local elections and presidential and regional elections and regional parliament election results for Brazil from 26 elections between 1998 and 2026: 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and 2026. The smallest unit is the polling station. The 2026 election has 94,539 polling stations, and 99% of them have a location. Unit boundaries are available for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and 2026.</p>
+    <p>SAGE contains legislative, local, presidential, regional, and regional parliament election results for Brazil from 26 elections between 1998 and 2026. These elections were held in 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026. The smallest unit in the data is the polling station. The 2026 election contains 94,539 polling stations. Of these polling stations, 99% have a location. Unit boundaries are available for 1998, 2000, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Brazil">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -208,9 +209,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Brazil/SAGE_Brazil_all_years_csv.zip">[csv <span class="dl-size">936 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Brazil/SAGE_Brazil_all_years_gpkg.zip">[gpkg <span class="dl-size">235 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Brazil.zip">[parquet <span class="dl-size">1.2 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Brazil.RDS">[rds <span class="dl-size">1.8 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Brazil_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">3.1 MB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2026</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Brazil/SAGE_Brazil_2026_csv.zip">[csv <span class="dl-size">83 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Brazil/SAGE_Brazil_2026_gpkg.zip">[gpkg <span class="dl-size">30 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Brazil/SAGE_Brazil_2026.parquet">[parquet <span class="dl-size">73 MB</span>]</a></td></tr>
@@ -241,9 +243,9 @@
 <tr><td>1998</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Brazil/SAGE_Brazil_1998_csv.zip">[csv <span class="dl-size">5.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Brazil/SAGE_Brazil_1998_gpkg.zip">[gpkg <span class="dl-size">2.7 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Brazil/SAGE_Brazil_1998.parquet">[parquet <span class="dl-size">4.9 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Brazil/SAGE_Brazil_gadm1_csv.zip">[state csv <span class="dl-size">753 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Brazil/SAGE_Brazil_gadm2_csv.zip">[municipality csv <span class="dl-size">81 MB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Brazil&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Brazil&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Brazil", years = 2026)
 
@@ -256,12 +258,12 @@ Python: import sage
 <ul><li>Municipality names are in Latin-ASCII format. To merge with accented data in R, apply: stringi::stri_trans_general(., id = &quot;Latin-ASCII&quot;).</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Brazil data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Brazil data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Added Brazil's 2026 presidential runoff at polling station-level; the totals match the official results nationally and in every state and municipality</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Added Brazil's 2026 election (first round) and labelled every Brazilian presidential election from 2002 onward as first or second round, including votes cast abroad. Brazil's 1998&ndash;2022 totals now match the official results in every state and round: votes cast for a party rather than a candidate and the 1998 abroad votes are added, and annulled votes for federal deputy in 2014&ndash;2022 are removed</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Added Brazil's 1998&ndash;2010 presidential and legislative elections at electoral zone-level, extending Brazil's coverage back from 2014 to 1998</li><li><span class="cl-ver">V1.2, July 24, 2026</span>Switched Brazil's polling station coordinates to a more accurate independent geocoding source</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/botswana/">Botswana</a> &middot; <a href="/">All countries</a> &middot;

@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Thailand election results by parliamentary constituency, 2023 to 2026 | SAGE</title>
-    <meta name="description" content="Thailand legislative election results by parliamentary constituency for 2023 and 2026, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Thailand legislative election results by parliamentary constituency for 2023 and 2026, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/thailand/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Thailand election results by parliamentary constituency, 2023 to 2026 (SAGE)",
- "description": "Thailand legislative election results by parliamentary constituency for 2023 and 2026, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Thailand legislative election results by parliamentary constituency for 2023 and 2026, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/thailand/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; THA</p>
     </header>
 
-    <p>SAGE has legislative election results for Thailand from 2 elections between 2023 and 2026: 2023 and 2026. The smallest unit is the parliamentary constituency. The 2026 election has 400 parliamentary constituencies, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative election results for Thailand from 2 elections between 2023 and 2026. These elections were held in 2023 and 2026. The smallest unit in the data is the parliamentary constituency. The 2026 election contains 400 parliamentary constituencies. Of these parliamentary constituencies, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Thailand">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -101,18 +102,19 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Thailand/SAGE_Thailand_all_years_csv.zip">[csv <span class="dl-size">716 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Thailand/SAGE_Thailand_all_years_gpkg.zip">[gpkg <span class="dl-size">107 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Thailand.zip">[parquet <span class="dl-size">129 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Thailand.RDS">[rds <span class="dl-size">8.4 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Thailand_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">191 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2026</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Thailand/SAGE_Thailand_2026_csv.zip">[csv <span class="dl-size">341 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Thailand/SAGE_Thailand_2026_gpkg.zip">[gpkg <span class="dl-size">54 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Thailand/SAGE_Thailand_2026.parquet">[parquet <span class="dl-size">270 KB</span>]</a></td></tr>
 <tr><td>2023</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Thailand/SAGE_Thailand_2023_csv.zip">[csv <span class="dl-size">376 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Thailand/SAGE_Thailand_2023_gpkg.zip">[gpkg <span class="dl-size">53 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Thailand/SAGE_Thailand_2023.parquet">[parquet <span class="dl-size">254 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Thailand/SAGE_Thailand_gadm1_csv.zip">[province csv <span class="dl-size">234 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Thailand/SAGE_Thailand_gadm2_csv.zip">[district csv <span class="dl-size">986 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Thailand/SAGE_Thailand_gadm3_csv.zip">[sub district csv <span class="dl-size">1.1 MB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Thailand&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Thailand&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Thailand", years = 2026)
 
@@ -124,7 +126,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Thailand data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Thailand data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.1, July 7, 2026</span>Added 2025 national elections (Germany, Vanuatu, Ecuador, Australia, Philippines, Portugal, Singapore, Poland, Kosovo, Bolivia, Norway, Moldova, Argentina, Netherlands, Kyrgyzstan) and 2026 national elections (Portugal, Japan, Thailand, Nepal, Colombia, Slovenia, Denmark, Hungary, Peru, Bulgaria, Cyprus, Armenia, Kosovo)</li></ul>
 
     <h2>Citation</h2>

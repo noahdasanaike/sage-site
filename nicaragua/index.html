@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Nicaragua election results by polling station, 2001 | SAGE</title>
-    <meta name="description" content="Nicaragua presidential election results by polling station for 2001, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Nicaragua presidential election results by polling station for 2001, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/nicaragua/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Nicaragua election results by polling station, 2001 (SAGE)",
- "description": "Nicaragua presidential election results by polling station for 2001, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Nicaragua presidential election results by polling station for 2001, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/nicaragua/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; NIC</p>
     </header>
 
-    <p>SAGE has presidential election results for Nicaragua from 2001. The smallest unit is the polling station. The 2001 election has 9,453 polling stations, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains presidential election results for Nicaragua from 2001. The smallest unit in the data is the polling station. The 2001 election contains 9,453 polling stations. Of these polling stations, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Nicaragua">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -100,17 +101,18 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nicaragua/SAGE_Nicaragua_all_years_csv.zip">[csv <span class="dl-size">279 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nicaragua/SAGE_Nicaragua_all_years_gpkg.zip">[gpkg <span class="dl-size">2.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Nicaragua.zip">[parquet <span class="dl-size">3.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Nicaragua.RDS">[rds <span class="dl-size">223 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Nicaragua_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">87 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2001</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nicaragua/SAGE_Nicaragua_2001_csv.zip">[csv <span class="dl-size">279 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nicaragua/SAGE_Nicaragua_2001_gpkg.zip">[gpkg <span class="dl-size">2.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Nicaragua/SAGE_Nicaragua_2001.parquet">[parquet <span class="dl-size">287 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Nicaragua/SAGE_Nicaragua_gadm1_csv.zip">[department csv <span class="dl-size">4 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Nicaragua/SAGE_Nicaragua_gadm2_csv.zip">[municipality csv <span class="dl-size">17 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Nicaragua&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Nicaragua&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Nicaragua", years = 2001)
 
@@ -121,7 +123,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Nicaragua data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Nicaragua data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.2, July 24, 2026</span>Added 21 new countries (Barbados, Belize, Benin, Cambodia, Democratic Republic of the Congo, Egypt, Gambia, Grenada, Iraq, Ivory Coast, Liberia, Maldives, Mozambique, Nicaragua, Palestine, Saint Lucia, Samoa, Seychelles, Suriname, Timor-Leste, Zimbabwe), bringing total coverage to 131 countries</li></ul>
 
     <h2>Citation</h2>

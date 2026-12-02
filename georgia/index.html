@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Georgia election results by polling station, 2012 to 2024 | SAGE</title>
-    <meta name="description" content="Georgia legislative and local elections and presidential election results by polling station for 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Georgia legislative, local, and presidential election results by polling station for 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/georgia/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Georgia election results by polling station, 2012 to 2024 (SAGE)",
- "description": "Georgia legislative and local elections and presidential election results by polling station for 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Georgia legislative, local, and presidential election results by polling station for 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/georgia/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; GEO</p>
     </header>
 
-    <p>SAGE has legislative and local elections and presidential election results for Georgia from 13 elections between 2012 and 2024: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 and 2024. The smallest unit is the polling station. The 2024 election has 3,043 polling stations, and 99% of them have a location. Unit boundaries are available for 2012, 2016, 2020, 2021, 2022, 2023 and 2024.</p>
+    <p>SAGE contains legislative, local, and presidential election results for Georgia from 13 elections between 2012 and 2024. These elections were held in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024. The smallest unit in the data is the polling station. The 2024 election contains 3,043 polling stations. Of these polling stations, 99% have a location. Unit boundaries are available for 2012, 2016, 2020, 2021, 2022, 2023, and 2024.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Georgia">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -139,9 +140,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Georgia/SAGE_Georgia_all_years_csv.zip">[csv <span class="dl-size">11 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Georgia/SAGE_Georgia_all_years_gpkg.zip">[gpkg <span class="dl-size">4.2 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Georgia.zip">[parquet <span class="dl-size">73 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Georgia.RDS">[rds <span class="dl-size">21 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Georgia_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">627 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Georgia/SAGE_Georgia_2024_csv.zip">[csv <span class="dl-size">560 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Georgia/SAGE_Georgia_2024_gpkg.zip">[gpkg <span class="dl-size">719 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Georgia/SAGE_Georgia_2024.parquet">[parquet <span class="dl-size">5.3 MB</span>]</a></td></tr>
@@ -159,9 +161,9 @@
 <tr><td>2012</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Georgia/SAGE_Georgia_2012_csv.zip">[csv <span class="dl-size">802 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Georgia/SAGE_Georgia_2012_gpkg.zip">[gpkg <span class="dl-size">239 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Georgia/SAGE_Georgia_2012.parquet">[parquet <span class="dl-size">5.4 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Georgia/SAGE_Georgia_gadm1_csv.zip">[region csv <span class="dl-size">69 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Georgia/SAGE_Georgia_gadm2_csv.zip">[district csv <span class="dl-size">241 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Georgia&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Georgia&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Georgia", years = 2024)
 
@@ -173,7 +175,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>No release has listed a change to the Georgia data. See the <a href="/#changelog">full changelog</a>.</p>
+    <p>No change to the Georgia data has been recorded in any release. See the <a href="/#changelog">full changelog</a>.</p>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>

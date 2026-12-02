@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Albania election results by polling station, 2017 to 2025 | SAGE</title>
-    <meta name="description" content="Albania legislative and local elections election results by polling station for 2017, 2021, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Albania legislative and local election results by polling station for 2017, 2021, 2023, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/albania/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Albania election results by polling station, 2017 to 2025 (SAGE)",
- "description": "Albania legislative and local elections election results by polling station for 2017, 2021, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Albania legislative and local election results by polling station for 2017, 2021, 2023, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/albania/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; ALB</p>
     </header>
 
-    <p>SAGE has legislative and local elections election results for Albania from 5 elections between 2017 and 2025: 2017, 2021, 2023, 2024 and 2025. The smallest unit is the polling station. The 2025 election has 5,218 polling stations, and 93% of them have a location. Unit boundaries are available for 2021 and 2025.</p>
+    <p>SAGE contains legislative and local election results for Albania from 5 elections between 2017 and 2025. These elections were held in 2017, 2021, 2023, 2024, and 2025. The smallest unit in the data is the polling station. The 2025 election contains 5,218 polling stations. Of these polling stations, 93% have a location. Unit boundaries are available for 2021 and 2025.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Albania">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -106,9 +107,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_all_years_csv.zip">[csv <span class="dl-size">3.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_all_years_gpkg.zip">[gpkg <span class="dl-size">713 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Albania.zip">[parquet <span class="dl-size">2.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Albania.RDS">[rds <span class="dl-size">2.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Albania_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">229 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2025_csv.zip">[csv <span class="dl-size">638 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2025_gpkg.zip">[gpkg <span class="dl-size">344 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2025.parquet">[parquet <span class="dl-size">401 KB</span>]</a></td></tr>
@@ -118,9 +120,9 @@
 <tr><td>2017</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Albania/SAGE_Albania_2017_csv.zip">[csv <span class="dl-size">805 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Albania/SAGE_Albania_2017_gpkg.zip">[gpkg <span class="dl-size">55 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Albania/SAGE_Albania_2017.parquet">[parquet <span class="dl-size">281 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm1_csv.zip">[county csv <span class="dl-size">9 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm2_csv.zip">[second-level division csv <span class="dl-size">23 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_gadm3_csv.zip">[third-level division csv <span class="dl-size">162 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">3 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">4 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Albania/SAGE_Albania_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">9 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1 and Eurostat NUTS), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Albania&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Albania", years = 2025)
 
@@ -132,7 +134,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Albania data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Albania data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Added the newest elections for Malta (2026), Saint Lucia (2025), Belize (2025), Barbados (2026), Benin (2026 legislative), Albania (2025, polling centre-level), Namibia (2024 presidential and National Assembly), Ghana (2024 presidential and parliamentary), and Sri Lanka (2024 presidential and parliamentary)</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Fixed Albania 2021: restored the 4,247 votes for independent candidates that had been dropped, gave every polling centre its full official code (centres with similar numbers had been confused), and relocated polling centres that had been placed outside their own municipality</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Fixed Albania 2025's polling centre locations and addresses: centres that were split off from another centre had been given that centre's 2021 location and address; each now has its own address, and its own location where one can be verified</li></ul>
 
     <h2>Citation</h2>

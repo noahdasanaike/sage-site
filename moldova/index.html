@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Moldova election results by polling station, 2014 to 2025 | SAGE</title>
-    <meta name="description" content="Moldova legislative and local elections and presidential and referendum election results by polling station for 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Moldova legislative, local, presidential, and referendum election results by polling station for 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/moldova/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Moldova election results by polling station, 2014 to 2025 (SAGE)",
- "description": "Moldova legislative and local elections and presidential and referendum election results by polling station for 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 and 2025, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Moldova legislative, local, presidential, and referendum election results by polling station for 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, and 2025, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/moldova/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; MDA</p>
     </header>
 
-    <p>SAGE has legislative and local elections and presidential and referendum election results for Moldova from 12 elections between 2014 and 2025: 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 and 2025. The smallest unit is the polling station. The 2025 election has 2,274 polling stations, and 86% of them have a location. Unit boundaries are available for 2014, 2016, 2019, 2020, 2021, 2024 and 2025.</p>
+    <p>SAGE contains legislative, local, presidential, and referendum election results for Moldova from 12 elections between 2014 and 2025. These elections were held in 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, and 2025. The smallest unit in the data is the polling station. The 2025 election contains 2,274 polling stations. Of these polling stations, 86% have a location. Unit boundaries are available for 2014, 2016, 2019, 2020, 2021, 2024, and 2025.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Moldova">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -143,9 +144,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Moldova/SAGE_Moldova_all_years_csv.zip">[csv <span class="dl-size">6.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Moldova/SAGE_Moldova_all_years_gpkg.zip">[gpkg <span class="dl-size">1.7 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Moldova.zip">[parquet <span class="dl-size">6.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Moldova.RDS">[rds <span class="dl-size">7.0 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Moldova_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">527 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2025</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Moldova/SAGE_Moldova_2025_csv.zip">[csv <span class="dl-size">461 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Moldova/SAGE_Moldova_2025_gpkg.zip">[gpkg <span class="dl-size">270 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Moldova/SAGE_Moldova_2025.parquet">[parquet <span class="dl-size">342 KB</span>]</a></td></tr>
@@ -162,9 +164,9 @@
 <tr><td>2014</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Moldova/SAGE_Moldova_2014_csv.zip">[csv <span class="dl-size">448 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Moldova/SAGE_Moldova_2014_gpkg.zip">[gpkg <span class="dl-size">150 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Moldova/SAGE_Moldova_2014.parquet">[parquet <span class="dl-size">201 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Moldova/SAGE_Moldova_gadm1_csv.zip">[district csv <span class="dl-size">127 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Moldova&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Moldova&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Moldova", years = 2025)
 
@@ -176,7 +178,7 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Moldova data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Moldova data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.3, October 9, 2026</span>Added Moldova's 2019 parliamentary election (national party lists) at polling station-level</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Replaced Moldova's geocoded polling station locations with the Central Election Commission's official station points; 2014 and 2016, which had no locations before, now have them for about half and a quarter of stations, and 2019&ndash;2025 stations are no longer placed in the wrong district</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Corrected several Moldovan party labels, including two 2021 parties whose names had been swapped, and labelled Moldova's 2016 presidential runoff as the second round (it had been labelled as part of the first)</li><li><span class="cl-ver">V1.1, July 7, 2026</span>Added 2025 national elections (Germany, Vanuatu, Ecuador, Australia, Philippines, Portugal, Singapore, Poland, Kosovo, Bolivia, Norway, Moldova, Argentina, Netherlands, Kyrgyzstan) and 2026 national elections (Portugal, Japan, Thailand, Nepal, Colombia, Slovenia, Denmark, Hungary, Peru, Bulgaria, Cyprus, Armenia, Kosovo)</li></ul>
 
     <h2>Citation</h2>

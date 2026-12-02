@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Solomon Islands election results by parliamentary constituency, 2006 to 2019 | SAGE</title>
-    <meta name="description" content="Solomon Islands legislative election results by parliamentary constituency for 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018 and 2019, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Solomon Islands legislative election results by parliamentary constituency for 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, and 2019, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/solomon-islands/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Solomon Islands election results by parliamentary constituency, 2006 to 2019 (SAGE)",
- "description": "Solomon Islands legislative election results by parliamentary constituency for 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018 and 2019, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Solomon Islands legislative election results by parliamentary constituency for 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, and 2019, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/solomon-islands/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; SLB</p>
     </header>
 
-    <p>SAGE has legislative election results for the Solomon Islands from 10 elections between 2006 and 2019: 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018 and 2019. The smallest unit is the parliamentary constituency. The 2019 election has 50 parliamentary constituencies, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative election results for the Solomon Islands from 10 elections between 2006 and 2019. These elections were held in 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, and 2019. The smallest unit in the data is the parliamentary constituency. The 2019 election contains 50 parliamentary constituencies. Of these parliamentary constituencies, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Solomon Islands">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -109,9 +110,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Solomon%20Islands/SAGE_Solomon%20Islands_all_years_csv.zip">[csv <span class="dl-size">26 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Solomon%20Islands/SAGE_Solomon%20Islands_all_years_gpkg.zip">[gpkg <span class="dl-size">10 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Solomon%20Islands.zip">[parquet <span class="dl-size">3.1 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Solomon%20Islands.RDS">[rds <span class="dl-size">38 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Solomon%20Islands_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">119 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Solomon%20Islands/SAGE_Solomon%20Islands_2019_csv.zip">[csv <span class="dl-size">6 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Solomon%20Islands/SAGE_Solomon%20Islands_2019_gpkg.zip">[gpkg <span class="dl-size">2.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Solomon%20Islands/SAGE_Solomon%20Islands_2019.parquet">[parquet <span class="dl-size">16 KB</span>]</a></td></tr>
@@ -126,9 +128,9 @@
 <tr><td>2006</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Solomon%20Islands/SAGE_Solomon%20Islands_2006_csv.zip">[csv <span class="dl-size">6 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Solomon%20Islands/SAGE_Solomon%20Islands_2006_gpkg.zip">[gpkg <span class="dl-size">2.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Solomon%20Islands/SAGE_Solomon%20Islands_2006.parquet">[parquet <span class="dl-size">16 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Solomon%20Islands/SAGE_Solomon%20Islands_gadm1_csv.zip">[province csv <span class="dl-size">9 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Solomon%20Islands/SAGE_Solomon%20Islands_gadm2_csv.zip">[ward csv <span class="dl-size">27 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Solomon Islands&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Solomon Islands&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Solomon Islands", years = 2019)
 
@@ -140,12 +142,12 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Solomon Islands data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Solomon Islands data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">v0.1, September 5th, 2024</span>Fixed vote count totals for Uruguay and the Solomon Islands</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/slovenia/">Slovenia</a> &middot; <a href="/">All countries</a> &middot;

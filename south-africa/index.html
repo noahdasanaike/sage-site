@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>South Africa election results by voting districts, 2004 to 2024 | SAGE</title>
-    <meta name="description" content="South Africa legislative and local elections and regional parliament election results by voting districts for 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="South Africa legislative, local, and regional parliament election results by voting districts for 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/south-africa/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "South Africa election results by voting districts, 2004 to 2024 (SAGE)",
- "description": "South Africa legislative and local elections and regional parliament election results by voting districts for 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "South Africa legislative, local, and regional parliament election results by voting districts for 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/south-africa/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; ZAF</p>
     </header>
 
-    <p>SAGE has legislative and local elections and regional parliament election results for South Africa from 9 elections between 2004 and 2024: 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021 and 2024. The smallest unit is the voting districts. The 2024 election has 23,291 voting districtses, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative, local, and regional parliament election results for South Africa from 9 elections between 2004 and 2024. These elections were held in 2004, 2006, 2009, 2011, 2014, 2016, 2019, 2021, and 2024. The smallest unit in the data is the voting districts. The 2024 election contains 23,291 voting districtses. Of these voting districtses, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=South Africa">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -117,9 +118,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/South%20Africa/SAGE_South%20Africa_all_years_csv.zip">[csv <span class="dl-size">115 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/South%20Africa/SAGE_South%20Africa_all_years_gpkg.zip">[gpkg <span class="dl-size">739 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/South%20Africa.zip">[parquet <span class="dl-size">1.0 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/South%20Africa.RDS">[rds <span class="dl-size">4.4 GB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_South%20Africa_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">835 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/South%20Africa/SAGE_South%20Africa_2024_csv.zip">[csv <span class="dl-size">28 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/South%20Africa/SAGE_South%20Africa_2024_gpkg.zip">[gpkg <span class="dl-size">168 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/South%20Africa/SAGE_South%20Africa_2024.parquet">[parquet <span class="dl-size">27 MB</span>]</a></td></tr>
@@ -133,9 +135,9 @@
 <tr><td>2004</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/South%20Africa/SAGE_South%20Africa_2004_csv.zip">[csv <span class="dl-size">7.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/South%20Africa/SAGE_South%20Africa_2004_gpkg.zip">[gpkg <span class="dl-size">49 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/South%20Africa/SAGE_South%20Africa_2004.parquet">[parquet <span class="dl-size">21 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/South%20Africa/SAGE_South%20Africa_gadm1_csv.zip">[province csv <span class="dl-size">191 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/South%20Africa/SAGE_South%20Africa_gadm2_csv.zip">[district municipality csv <span class="dl-size">629 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/South%20Africa/SAGE_South%20Africa_gadm3_csv.zip">[local municipality csv <span class="dl-size">2.1 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/South%20Africa/SAGE_South%20Africa_gadm4_csv.zip">[ward csv <span class="dl-size">26 MB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=South Africa&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=South Africa&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("South Africa", years = 2024)
 
@@ -148,12 +150,12 @@ Python: import sage
 <ul><li>Party vote totals differ from Wikipedia aggregates by a notable margin, but data are downloaded directly from the government and no observations are dropped.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the South Africa data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the South Africa data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Replaced South Africa's 2024 election, which had been a copy of 2019 with some voting districts missing, with the Electoral Commission's results: 23,291 voting districts and 16,039,009 votes (corrected November 5th, 2026)</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/solomon-islands/">Solomon Islands</a> &middot; <a href="/">All countries</a> &middot;

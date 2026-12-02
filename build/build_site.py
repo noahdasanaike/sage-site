@@ -67,9 +67,23 @@ def plural(w):
     return w + 's'
 
 
+def type_word(t):
+    """'Local Elections (mayor)' -> 'local'; 'Legislative (lower house)' -> 'legislative';
+    names of bodies such as 'European Parliament' keep their capitals."""
+    w = re.sub(r' Elections?$', '', t.split(' (')[0])
+    generic = {'Legislative', 'Presidential', 'Vice Presidential', 'Primary', 'Referendum', 'Popular initiative',
+               'Local', 'Regional', 'Regional Parliament'}
+    return w.lower() if w in generic else w
+
+
 def year_list(ys):
+    """A list in prose, with the serial comma: '2019', '2019 and 2024', '2014, 2019, and 2024'."""
     ys = [str(y) for y in ys]
-    return ys[0] if len(ys) == 1 else ', '.join(ys[:-1]) + ' and ' + ys[-1]
+    if len(ys) == 1:
+        return ys[0]
+    if len(ys) == 2:
+        return ys[0] + ' and ' + ys[1]
+    return ', '.join(ys[:-1]) + ', and ' + ys[-1]
 
 
 # ---------------------------------------------------------------- data
@@ -121,9 +135,9 @@ h = home
 h = re.sub(r'<title>.*?</title>',
            f'<title>Polling station election results for {N} countries | SAGE</title>', h, flags=re.S)
 h = re.sub(r'<meta name="description"\s+content="[^"]*"\s*/>',
-           f'<meta name="description" content="Free, geocoded election results at the polling station or '
-           f'smallest published unit for {N} countries, 1948 to 2026, with boundaries. Download as CSV, '
-           f'GeoPackage, Parquet or R, or load with the R and Python packages." />\n'
+           f'<meta name="description" content="Free, geocoded election results at the polling station or the '
+           f'smallest published unit for {N} countries from 1948 to 2026, with boundaries. The results can be '
+           f'downloaded as CSV, GeoPackage, Parquet, or R files, or loaded with the R and Python packages." />\n'
            f'    <link rel="canonical" href="{SITE}/" />', h, count=1)
 h = h.replace('"url": "https://noahdasanaike.github.io/sage.html"', f'"url": "{SITE}/"')
 h = h.replace('href="index.html"', f'href="{OLD}/"')
@@ -256,7 +270,7 @@ def country_page(c):
     span = f'{y0}&ndash;{y1}' if y0 != y1 else f'{y0}'
     span_txt = f'{y0} to {y1}' if y0 != y1 else f'{y0}'
     types = sorted({r['election_type'] for r in rows if r['election_type']})
-    type_words = sorted({t.split(' (')[0].lower() for t in types})
+    type_words = sorted({type_word(t) for t in types}, key=str.lower)
     last = [r for r in rows if r['year'] == y1]
     top = max(last, key=lambda r: r['units'])
     poly_years = sorted({r['year'] for r in rows if r['polygons']})
@@ -265,26 +279,27 @@ def country_page(c):
     # prose
     the = 'the ' if c.startswith(('United', 'Democratic Republic', 'Netherlands', 'Philippines', 'Gambia',
                                    'Dominican Republic', 'Maldives', 'Seychelles', 'Solomon', 'Isle of Man')) else ''
-    s1 = (f'SAGE has {" and ".join(type_words)} election results for {the}{c} '
-          f'{"from " + str(y0) if len(years) == 1 else "from " + str(len(years)) + " elections between " + str(y0) + " and " + str(y1)}'
-          f'{"" if len(years) == 1 else ": " + year_list(years)}.')
-    s2 = f'The smallest unit is the {unit}.' if unit_raw and ',' not in unit_raw else (
-        f'The smallest unit is the {unit_raw.lower()}.' if unit_raw else '')
+    s1 = (f'SAGE contains {year_list(type_words)} election results for {the}{c} '
+          f'{"from " + str(y0) + "." if len(years) == 1 else "from " + str(len(years)) + " elections between " + str(y0) + " and " + str(y1) + ". These elections were held in " + year_list(years) + "."}')
+    s2 = f'The smallest unit in the data is the {unit}.' if unit_raw and ',' not in unit_raw else (
+        f'The smallest unit in the data is the {unit_raw.lower()}.' if unit_raw else '')
     pct = round(100 * top['share_located']) if top['share_located'] is not None else None
-    s3 = (f'The {y1} election has {top["units"]:,} {plural(unit) if unit_raw and "," not in unit_raw else "units"}'
-          + (f', and {pct}% of them have a location.' if pct else '.'))
+    unit_pl = plural(unit) if unit_raw and ',' not in unit_raw else 'units'
+    s3 = (f'The {y1} election contains {top["units"]:,} {unit_pl}.'
+          + (f' Of these {unit_pl}, {pct}% have a location.' if pct else ''))
     if len(poly_years) == len(years):
-        s4 = 'Unit boundaries are available for every election.'
+        s4 = 'Unit boundaries are available for each election.'
     elif poly_years:
         s4 = f'Unit boundaries are available for {year_list(poly_years)}.'
     else:
-        s4 = 'There are no unit boundaries for this country.'
+        s4 = 'Unit boundaries are not available for any election in this country.'
     summary = ' '.join(x for x in (s1, s2, s3, s4) if x)
 
     title_unit = unit if unit_raw else 'smallest unit'
     title = f'{c} election results by {title_unit}, {span_txt} | SAGE'
-    desc = (f'{c} {" and ".join(type_words)} election results by {title_unit} for {year_list(years)}, '
-            f'geocoded{" with boundaries" if poly_years else ""}. Free download as CSV, GeoPackage, Parquet or R.')
+    desc = (f'{c} {year_list(type_words)} election results by {title_unit} for {year_list(years)}, '
+            f'geocoded{" and with boundaries" if poly_years else ""}. The results are free to download as CSV, '
+            f'GeoPackage, Parquet, or R files.')
 
     # elections table
     trs = []
@@ -322,11 +337,13 @@ def country_page(c):
         order = ['gadm1', 'gadm2', 'gadm3', 'gadm4', 'gadm5', 'nuts1', 'nuts2', 'nuts3', 'us_county']
         cells = ' '.join(dl_cell({'path': a[lv]['path'], 'bytes': a[lv]['bytes']},
                                  f'{a[lv]["label"].lower()} csv') for lv in order if lv in a)
+        area_sets = (['GADM 4.1'] + (['Eurostat NUTS'] if any(k.startswith('nuts') for k in a) else [])
+                     + (['U.S. counties'] if 'us_county' in a else []))
         dl_html += (f'\n    <p><strong>By area:</strong> {cells}</p>\n'
-                    f'    <p class="facts" style="font-size:0.9em;">The same results added up within administrative '
-                    f'areas (GADM 4.1{", Eurostat NUTS" if any(k.startswith("nuts") for k in a) else ""}'
-                    f'{", US counties" if "us_county" in a else ""}), all years in one file per level. You can also '
-                    f'<a href="{EXPLORER}#c={E(c)}&amp;a={next(lv for lv in order if lv in a)}">map them</a>.</p>')
+                    f'    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up '
+                    f'within administrative areas ({year_list(area_sets)}), with all years in one file per level. '
+                    f'You can also <a href="{EXPLORER}#c={E(c)}&amp;a={next(lv for lv in order if lv in a)}">display '
+                    f'these results on the map</a>.</p>')
 
     sources = m.get('sources', [])
     notes = m.get('notes', [])
@@ -356,16 +373,17 @@ def country_page(c):
                              'contentUrl': gcs_url(f['path'])})
         ld['distribution'] = dist
 
-    also_cite = ('<p>Some of these data come from other researchers&rsquo; collections; see '
-                 '<a href="/#attribution">please also cite</a>.</p>') if c in ALSO_CITE else ''
+    also_cite = ('<p>Some of these data are drawn from the collections of other researchers. For these sources, see '
+                 'the <a href="/#attribution">Please also cite</a> section.</p>') if c in ALSO_CITE else ''
     cl = changelog_for(c)
     if cl:
-        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>Changes to the {E(c)} data in each release, from the '
-                   f'<a href="/#changelog">full changelog</a>.</p>\n    <ul class="changelog">'
+        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>The changes to the {E(c)} data in each release are '
+                   f'listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>\n'
+                   f'    <ul class="changelog">'
                    + ''.join(f'<li><span class="cl-ver">{lab}</span>{ent}</li>' for lab, ent in cl) + '</ul>')
     else:
-        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>No release has listed a change to the {E(c)} data. '
-                   f'See the <a href="/#changelog">full changelog</a>.</p>')
+        cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>No change to the {E(c)} data has been recorded in any '
+                   f'release. See the <a href="/#changelog">full changelog</a>.</p>')
     i = countries.index(c)
     prev_c, next_c = countries[i - 1], countries[(i + 1) % N]
     page = f"""<!DOCTYPE html>
@@ -402,8 +420,9 @@ def country_page(c):
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -418,12 +437,13 @@ def country_page(c):
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     {dl_html}
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("{E(c)}", years = {y1})
 
@@ -464,6 +484,6 @@ wr('.nojekyll', '')
 wr('404.html', f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Page not found | SAGE</title><link rel="stylesheet" href="/style.css" /></head>
-<body><h1>Page not found</h1><p><a href="/">Go to the SAGE home page</a>, which lists all {N} countries.</p></body></html>
+<body><h1>Page not found</h1><p><a href="/">Go to the SAGE home page</a>, on which all {N} countries are listed.</p></body></html>
 """)
 print(f'built index + {N} country pages; downloads for {len(downloads)} countries')

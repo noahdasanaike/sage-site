@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>India election results by polling station, 2019 to 2024 | SAGE</title>
-    <meta name="description" content="India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/india/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "India election results by polling station, 2019 to 2024 (SAGE)",
- "description": "India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "India legislative and regional parliament election results by polling station for 2019, 2020, 2021, 2022, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/india/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; IND</p>
     </header>
 
-    <p>SAGE has legislative and regional parliament election results for India from 5 elections between 2019 and 2024: 2019, 2020, 2021, 2022 and 2024. The smallest unit is the polling station. The 2024 election has 1,020,236 polling stations, and 96% of them have a location. Unit boundaries are available for 2019 and 2024.</p>
+    <p>SAGE contains legislative and regional parliament election results for India from 5 elections between 2019 and 2024. These elections were held in 2019, 2020, 2021, 2022, and 2024. The smallest unit in the data is the polling station. The 2024 election contains 1,020,236 polling stations. Of these polling stations, 96% have a location. Unit boundaries are available for 2019 and 2024.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=India">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -105,9 +106,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_all_years_csv.zip">[csv <span class="dl-size">471 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_all_years_gpkg.zip">[gpkg <span class="dl-size">84 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/India.zip">[parquet <span class="dl-size">213 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/India.RDS">[rds <span class="dl-size">316 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_India_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">28 MB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2024_csv.zip">[csv <span class="dl-size">322 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_2024_gpkg.zip">[gpkg <span class="dl-size">43 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2024.parquet">[parquet <span class="dl-size">111 MB</span>]</a></td></tr>
@@ -117,9 +119,9 @@
 <tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/India/SAGE_India_2019_csv.zip">[csv <span class="dl-size">127 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/India/SAGE_India_2019_gpkg.zip">[gpkg <span class="dl-size">39 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/India/SAGE_India_2019.parquet">[parquet <span class="dl-size">59 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm1_csv.zip">[state csv <span class="dl-size">100 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm2_csv.zip">[district csv <span class="dl-size">550 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/India/SAGE_India_gadm3_csv.zip">[taluk csv <span class="dl-size">1.3 MB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=India&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=India&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("India", years = 2024)
 
@@ -132,7 +134,7 @@ Python: import sage
 <ul><li>Thiessen polygons are generated separately by region, given substantial variation in how results are reported, digitized, and geocoded across states and union territories.</li><li>Three supplementary shapefiles for India are provided: Thiessen polygons, 1km point buffer, and 5km point buffer.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the India data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the India data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Rebuilt India's 2019 Lok Sabha election from the Election Commission's polling station results (Form 20): 1,020,235 polling stations and 590.8 million votes, up from 867,645 stations and 463.6 million votes. In 3,681 of the 4,126 assembly segments, the total is within 0.5% of the official count. A station has a location where the Election Commission's station coordinates, Karnataka's polling area maps or the national school directory place it, or where two independent sources agree. All other stations are Missing. 658,615 stations now have a location, up from 456,395</li></ul>
 
     <h2>Citation</h2>

@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ghana election results by parliamentary constituency, 2012 to 2024 | SAGE</title>
-    <meta name="description" content="Ghana legislative and presidential election results by parliamentary constituency for 2012, 2016, 2020 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Ghana legislative and presidential election results by parliamentary constituency for 2012, 2016, 2020, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/ghana/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Ghana election results by parliamentary constituency, 2012 to 2024 (SAGE)",
- "description": "Ghana legislative and presidential election results by parliamentary constituency for 2012, 2016, 2020 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Ghana legislative and presidential election results by parliamentary constituency for 2012, 2016, 2020, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/ghana/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; GHA</p>
     </header>
 
-    <p>SAGE has legislative and presidential election results for Ghana from 4 elections between 2012 and 2024: 2012, 2016, 2020 and 2024. The smallest unit is the parliamentary constituency. The 2024 election has 276 parliamentary constituencies, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains legislative and presidential election results for Ghana from 4 elections between 2012 and 2024. These elections were held in 2012, 2016, 2020, and 2024. The smallest unit in the data is the parliamentary constituency. The 2024 election contains 276 parliamentary constituencies. Of these parliamentary constituencies, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Ghana">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -107,9 +108,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ghana/SAGE_Ghana_all_years_csv.zip">[csv <span class="dl-size">276 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ghana/SAGE_Ghana_all_years_gpkg.zip">[gpkg <span class="dl-size">1.8 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Ghana.zip">[parquet <span class="dl-size">762 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Ghana.RDS">[rds <span class="dl-size">6.1 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Ghana_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">95 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ghana/SAGE_Ghana_2024_csv.zip">[csv <span class="dl-size">71 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ghana/SAGE_Ghana_2024_gpkg.zip">[gpkg <span class="dl-size">434 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Ghana/SAGE_Ghana_2024.parquet">[parquet <span class="dl-size">75 KB</span>]</a></td></tr>
@@ -118,9 +120,9 @@
 <tr><td>2012</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Ghana/SAGE_Ghana_2012_csv.zip">[csv <span class="dl-size">73 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Ghana/SAGE_Ghana_2012_gpkg.zip">[gpkg <span class="dl-size">462 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Ghana/SAGE_Ghana_2012.parquet">[parquet <span class="dl-size">72 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ghana/SAGE_Ghana_gadm1_csv.zip">[region csv <span class="dl-size">28 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Ghana/SAGE_Ghana_gadm2_csv.zip">[district csv <span class="dl-size">303 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Ghana&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Ghana&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Ghana", years = 2024)
 
@@ -132,12 +134,12 @@ Python: import sage
     
 
     <h2 id="changelog">Changelog</h2>
-    <p>Changes to the Ghana data in each release, from the <a href="/#changelog">full changelog</a>.</p>
+    <p>The changes to the Ghana data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
     <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Restored Techiman South to Ghana's 2020 presidential election from the Electoral Commission's results; every candidate there had zero votes</li><li><span class="cl-ver">V1.3, October 9, 2026</span>Added the newest elections for Malta (2026), Saint Lucia (2025), Belize (2025), Barbados (2026), Benin (2026 legislative), Albania (2025, polling centre-level), Namibia (2024 presidential and National Assembly), Ghana (2024 presidential and parliamentary), and Sri Lanka (2024 presidential and parliamentary)</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/germany/">Germany</a> &middot; <a href="/">All countries</a> &middot;

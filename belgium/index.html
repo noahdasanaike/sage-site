@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Belgium election results by municipality, 2014 to 2024 | SAGE</title>
-    <meta name="description" content="Belgium european parliament and legislative and local elections and regional parliament election results by municipality for 2014, 2018, 2019 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R." />
+    <meta name="description" content="Belgium European Parliament, legislative, local, and regional parliament election results by municipality for 2014, 2018, 2019, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
     <link rel="canonical" href="https://sage-elections.com/belgium/" />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
@@ -13,7 +13,7 @@
  "@context": "https://schema.org/",
  "@type": "Dataset",
  "name": "Belgium election results by municipality, 2014 to 2024 (SAGE)",
- "description": "Belgium european parliament and legislative and local elections and regional parliament election results by municipality for 2014, 2018, 2019 and 2024, geocoded with boundaries. Free download as CSV, GeoPackage, Parquet or R. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "description": "Belgium European Parliament, legislative, local, and regional parliament election results by municipality for 2014, 2018, 2019, and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
  "url": "https://sage-elections.com/belgium/",
  "keywords": [
   "elections",
@@ -74,7 +74,7 @@
             &middot; BEL</p>
     </header>
 
-    <p>SAGE has european parliament and legislative and local elections and regional parliament election results for Belgium from 4 elections between 2014 and 2024: 2014, 2018, 2019 and 2024. The smallest unit is the municipality. The 2024 election has 581 municipalities, and 100% of them have a location. Unit boundaries are available for every election.</p>
+    <p>SAGE contains European Parliament, legislative, local, and regional parliament election results for Belgium from 4 elections between 2014 and 2024. These elections were held in 2014, 2018, 2019, and 2024. The smallest unit in the data is the municipality. The 2024 election contains 581 municipalities. Of these municipalities, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Belgium">explore on the map</a>]
@@ -84,8 +84,9 @@
     </p>
 
     <h2>Elections</h2>
-    <p>Units are the smallest units in the data, and located units are those with coordinates.
-        A year with several rows has several contests or votes; filter on them before you add up votes.</p>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
     <div class="table-scroll">
         <table class="plain">
             <thead>
@@ -114,9 +115,10 @@
     </div>
 
     <h2 id="download">Download</h2>
-    <p><strong>csv</strong> opens in Excel, Stata, R, or Python. <strong>gpkg</strong> has the unit boundaries
-        for QGIS, ArcGIS, R, or Python. <strong>parquet</strong> has the vote rows as Parquet.
-        <strong>rds</strong> is the native R <code>sf</code> object. Each ZIP has a README with the columns.</p>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
     <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Belgium/SAGE_Belgium_all_years_csv.zip">[csv <span class="dl-size">782 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Belgium/SAGE_Belgium_all_years_gpkg.zip">[gpkg <span class="dl-size">54 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Belgium.zip">[parquet <span class="dl-size">32 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Belgium.RDS">[rds <span class="dl-size">543 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Belgium_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">270 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
 <tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Belgium/SAGE_Belgium_2024_csv.zip">[csv <span class="dl-size">253 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Belgium/SAGE_Belgium_2024_gpkg.zip">[gpkg <span class="dl-size">20 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Belgium/SAGE_Belgium_2024.parquet">[parquet <span class="dl-size">230 KB</span>]</a></td></tr>
@@ -125,9 +127,9 @@
 <tr><td>2014</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Belgium/SAGE_Belgium_2014_csv.zip">[csv <span class="dl-size">248 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Belgium/SAGE_Belgium_2014_gpkg.zip">[gpkg <span class="dl-size">20 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Belgium/SAGE_Belgium_2014.parquet">[parquet <span class="dl-size">185 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_gadm1_csv.zip">[region csv <span class="dl-size">66 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_gadm2_csv.zip">[province csv <span class="dl-size">94 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_gadm3_csv.zip">[arrondissement csv <span class="dl-size">181 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_gadm4_csv.zip">[commune csv <span class="dl-size">1.4 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_nuts1_csv.zip">[nuts 1 region csv <span class="dl-size">67 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_nuts2_csv.zip">[nuts 2 region csv <span class="dl-size">93 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Belgium/SAGE_Belgium_nuts3_csv.zip">[nuts 3 region csv <span class="dl-size">175 KB</span>]</a></p>
-    <p class="facts" style="font-size:0.9em;">The same results added up within administrative areas (GADM 4.1, Eurostat NUTS), all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Belgium&amp;a=gadm1">map them</a>.</p>
+    <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1 and Eurostat NUTS), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Belgium&amp;a=gadm1">display these results on the map</a>.</p>
 
-    <p>In R or Python:</p>
+    <p>To load the data in R or Python:</p>
     <pre>R:      install.packages("sage")
         sage::sage_load("Belgium", years = 2024)
 
@@ -140,11 +142,11 @@ Python: import sage
 <ul><li>Provinces are assigned retrospectively to municipalities due to overlapping spatial polygons, which may introduce some errors.</li></ul>
 
     <h2 id="changelog">Changelog</h2>
-    <p>No release has listed a change to the Belgium data. See the <a href="/#changelog">full changelog</a>.</p>
+    <p>No change to the Belgium data has been recorded in any release. See the <a href="/#changelog">full changelog</a>.</p>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
-    <p>Some of these data come from other researchers&rsquo; collections; see <a href="/#attribution">please also cite</a>.</p>
+    <p>Some of these data are drawn from the collections of other researchers. For these sources, see the <a href="/#attribution">Please also cite</a> section.</p>
 
     <p class="crumbs" style="margin-top:2em;">
         &larr; <a href="/barbados/">Barbados</a> &middot; <a href="/">All countries</a> &middot;
