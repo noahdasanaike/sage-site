@@ -680,6 +680,10 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v20')">changelog</button>] [<a
                 href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>] [<a
                 href="https://github.com/noahdasanaike/sage">country-level coverage</a>]</p>
+        <p style="font-size:0.95em;"><strong>Note for users of earlier versions.</strong> A country and year can now
+            hold several contests, and <code>sage_load()</code> returns all of them unless you set
+            <code>election_type</code>. Code that adds up votes by country and year without filtering on
+            <code>election_type</code> will combine different elections.</p>
         <div id="changelog-v20" class="abstract-content">
             <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
                 <li>Added every other election held in SAGE's countries and years that could be placed at the
