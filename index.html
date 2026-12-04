@@ -787,7 +787,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                 <tr><td><a class="cov-page" href="/solomon-islands/">Solomon Islands</a></td><td>2006&ndash;2019</td><td class="num">10</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/solomon-islands/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
                 <tr><td><a class="cov-page" href="/south-africa/">South Africa</a></td><td>2004&ndash;2024</td><td class="num">9</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/south-africa/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
                 <tr><td><a class="cov-page" href="/south-korea/">South Korea</a></td><td>2002&ndash;2025</td><td class="num">21</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/south-korea/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
-                <tr><td><a class="cov-page" href="/spain/">Spain</a></td><td>1982&ndash;2023</td><td class="num">25</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/spain/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/spain/">Spain</a></td><td>1982&ndash;2026</td><td class="num">26</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/spain/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
                 <tr><td><a class="cov-page" href="/sri-lanka/">Sri Lanka</a></td><td>2020&ndash;2024</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/sri-lanka/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
                 <tr><td><a class="cov-page" href="/suriname/">Suriname</a></td><td>2025</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/suriname/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
                 <tr><td><a class="cov-page" href="/sweden/">Sweden</a></td><td>2002&ndash;2026</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/sweden/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
@@ -812,6 +812,35 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     </div>
 
     <div class="version-section" id="changelog">
+        <div class="version-header">
+            <h3 class="version-title">Release V2.0.1</h3>
+            <span class="version-date">December 4, 2026</span>
+        </div>
+        <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v201')">changelog headlines</button>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v201-december-4th-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
+                href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>]</p>
+        <div id="changelog-v201" class="abstract-content">
+            <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
+                <li>Located on municipality polygons the elections that had no geometry in sixteen European countries
+                    (Romania, Sweden, Hungary, Malta, Poland, Lithuania, Denmark, Greece, Serbia, Bosnia and
+                    Herzegovina, Spain, Austria, Albania, North Macedonia, Italy, and Iceland). About 2.47 billion
+                    votes that had no location are now located</li>
+                <li>Placed each election at a single geometry level. An election keeps its polling-station geometry
+                    only if that geometry covers at least 90% of the votes cast in ordinary units; otherwise the whole
+                    election moves to the municipality polygons</li>
+                <li>Added the Spanish general election of November 29th, 2026, from the Interior Ministry's
+                    <strong>provisional</strong> count at the <strong>municipality level</strong>, without the votes
+                    cast abroad. It will be rebuilt at the polling-table level once the polling-table files are
+                    published</li>
+                <li>Set to Missing the rows of the first round of the 2020 French municipal elections that were on
+                    commune polygons, so that the election is at the polling-station level only</li>
+                <li>Fixed the coverage table, which counted a unit as located only if it had a point</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="version-section">
         <div class="version-header">
             <h3 class="version-title">Release V2.0</h3>
             <span class="version-date">December 1, 2026</span>

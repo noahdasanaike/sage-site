@@ -5,13 +5,13 @@ Afghanistan,AFG,2018,Legislative (lower house),,,17700,17439,0.985,3228054,True
 Afghanistan,AFG,2019,Presidential,,,25075,24745,0.987,1824391,True
 Albania,ALB,2017,Legislative (unicameral),,,5361,0,0.0,1582195,False
 Albania,ALB,2021,Legislative (unicameral),,,5199,4888,0.94,1578117,True
-Albania,ALB,2023,Local Elections (mayor),By-election,,74,0,0.0,20456,False
-Albania,ALB,2023,Local Elections (mayor),Repeat election,,54,0,0.0,11564,False
-Albania,ALB,2023,Local Elections (mayor),,,5213,0,0.0,1351254,False
-Albania,ALB,2023,Local Elections (municipal council),,,5213,0,0.0,1343082,False
-Albania,ALB,2024,Local Elections (mayor),By-election,,36,0,0.0,8567,False
+Albania,ALB,2023,Local Elections (mayor),By-election,,74,74,1.0,20456,True
+Albania,ALB,2023,Local Elections (mayor),Repeat election,,54,54,1.0,11564,True
+Albania,ALB,2023,Local Elections (mayor),,,5213,5213,1.0,1351254,True
+Albania,ALB,2023,Local Elections (municipal council),,,5213,5213,1.0,1343082,True
+Albania,ALB,2024,Local Elections (mayor),By-election,,36,36,1.0,8567,True
 Albania,ALB,2025,Legislative (unicameral),,,5218,4833,0.926,1407401,True
-Albania,ALB,2025,Local Elections (mayor),By-election,,472,0,0.0,60348,True
+Albania,ALB,2025,Local Elections (mayor),By-election,,472,472,1.0,60348,True
 Argentina,ARG,2011,Legislative (lower house),,,84429,0,0.0,20158660,False
 Argentina,ARG,2011,Legislative (upper house),,,39165,0,0.0,9744240,False
 Argentina,ARG,2011,Local Elections (mayor),,,32298,0,0.0,8024879,False
@@ -250,10 +250,10 @@ Australia,AUS,2025,Legislative (lower house),Provisional,,150,0,0.0,25649,True
 Australia,AUS,2025,Legislative (lower house),Telephone Voting,,150,0,0.0,2366,True
 Australia,AUS,2025,Legislative (lower house),Two Candidate Preferred,,9540,8113,0.85,15490236,True
 Australia,AUS,2025,Legislative (lower house),,,8115,8113,1.0,12218907,True
-Austria,AUT,1999,European Parliament,Postal,,43,0,0.0,22237,False
-Austria,AUT,1999,European Parliament,,,2381,0,0.0,2779116,False
-Austria,AUT,1999,Legislative (lower house),Postal,,43,0,0.0,245400,False
-Austria,AUT,1999,Legislative (lower house),,,2381,0,0.0,4376954,False
+Austria,AUT,1999,European Parliament,Postal,,43,0,0.0,22237,True
+Austria,AUT,1999,European Parliament,,,2381,2380,1.0,2779116,True
+Austria,AUT,1999,Legislative (lower house),Postal,,43,0,0.0,245400,True
+Austria,AUT,1999,Legislative (lower house),,,2381,2380,1.0,4376954,True
 Austria,AUT,2002,Legislative (lower house),Postal,,43,0,0.0,221584,True
 Austria,AUT,2002,Legislative (lower house),,,2381,2331,0.979,4688061,True
 Austria,AUT,2004,European Parliament,Postal,,43,0,0.0,37055,True
@@ -454,31 +454,31 @@ Bolivia,BOL,2025,Presidential,Abroad,1,1227,0,0.0,119709,True
 Bolivia,BOL,2025,Presidential,Abroad,2,1227,0,0.0,151585,True
 Bolivia,BOL,2025,Presidential,,1,34026,34026,1.0,5236925,True
 Bolivia,BOL,2025,Presidential,,2,34026,34026,1.0,6252610,True
-Bosnia and Herzegovina,BIH,2018,Legislative (lower house),,,5516,3972,0.72,1590998,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Bosniak member,,3276,2153,0.657,569546,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Croat member,,3276,2153,0.657,408359,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Serb member,,2240,1819,0.812,650939,True
-Bosnia and Herzegovina,BIH,2018,Regional Elections (governor),President of Republika Srpska,,2240,0,0.0,645391,True
-Bosnia and Herzegovina,BIH,2018,Regional Parliament,Cantonal Assembly,,3145,0,0.0,963496,True
-Bosnia and Herzegovina,BIH,2018,Regional Parliament,House of Representatives of the Federation of BiH,,3276,0,0.0,969818,True
-Bosnia and Herzegovina,BIH,2018,Regional Parliament,National Assembly of Republika Srpska,,2240,0,0.0,650520,True
-Bosnia and Herzegovina,BIH,2019,Local Elections (mayor),Early election,,293,0,0.0,78976,False
-Bosnia and Herzegovina,BIH,2020,Local Elections (mayor),,,5106,0,0.0,1442624,False
-Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),,,5140,0,0.0,1443387,False
-Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),City-area constituency,,150,0,0.0,49567,False
-Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),City-wide constituency,,150,0,0.0,50309,False
-Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),National minority seats,,1510,0,0.0,8568,False
-Bosnia and Herzegovina,BIH,2021,Local Elections (mayor),Early election,,80,0,0.0,13461,True
+Bosnia and Herzegovina,BIH,2018,Legislative (lower house),,,5516,5331,0.966,1590998,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Bosniak member,,3276,3212,0.98,569546,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Croat member,,3276,3212,0.98,408359,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Serb member,,2240,2119,0.946,650939,True
+Bosnia and Herzegovina,BIH,2018,Regional Elections (governor),President of Republika Srpska,,2240,2119,0.946,645391,True
+Bosnia and Herzegovina,BIH,2018,Regional Parliament,Cantonal Assembly,,3145,3081,0.98,963496,True
+Bosnia and Herzegovina,BIH,2018,Regional Parliament,House of Representatives of the Federation of BiH,,3276,3212,0.98,969818,True
+Bosnia and Herzegovina,BIH,2018,Regional Parliament,National Assembly of Republika Srpska,,2240,2119,0.946,650520,True
+Bosnia and Herzegovina,BIH,2019,Local Elections (mayor),Early election,,293,187,0.638,78976,True
+Bosnia and Herzegovina,BIH,2020,Local Elections (mayor),,,5106,4920,0.964,1442624,True
+Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),,,5140,5060,0.984,1443387,True
+Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),City-area constituency,,150,150,1.0,49567,True
+Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),City-wide constituency,,150,150,1.0,50309,True
+Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),National minority seats,,1510,1510,1.0,8568,True
+Bosnia and Herzegovina,BIH,2021,Local Elections (mayor),Early election,,80,80,1.0,13461,True
 Bosnia and Herzegovina,BIH,2021,Local Elections (mayor),Repeat election (2020 vote annulled),,106,94,0.887,30089,True
 Bosnia and Herzegovina,BIH,2021,Local Elections (municipal council),Repeat election (2020 vote annulled),,106,94,0.887,31078,True
-Bosnia and Herzegovina,BIH,2022,Legislative (lower house),,,5557,4113,0.74,1529147,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Bosniak member,,3318,2201,0.663,556531,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Croat member,,3318,2201,0.663,391493,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Serb member,,2239,1912,0.854,611651,True
-Bosnia and Herzegovina,BIH,2022,Regional Elections (governor),President of Republika Srpska,,2239,0,0.0,614798,True
-Bosnia and Herzegovina,BIH,2022,Regional Parliament,Cantonal Assembly,,3181,0,0.0,934729,True
-Bosnia and Herzegovina,BIH,2022,Regional Parliament,House of Representatives of the Federation of BiH,,3318,0,0.0,940180,True
-Bosnia and Herzegovina,BIH,2022,Regional Parliament,National Assembly of Republika Srpska,,2239,0,0.0,616422,True
+Bosnia and Herzegovina,BIH,2022,Legislative (lower house),,,5557,5371,0.967,1529147,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Bosniak member,,3318,3253,0.98,556531,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Croat member,,3318,3253,0.98,391493,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Serb member,,2239,2118,0.946,611651,True
+Bosnia and Herzegovina,BIH,2022,Regional Elections (governor),President of Republika Srpska,,2239,2118,0.946,614798,True
+Bosnia and Herzegovina,BIH,2022,Regional Parliament,Cantonal Assembly,,3181,3116,0.98,934729,True
+Bosnia and Herzegovina,BIH,2022,Regional Parliament,House of Representatives of the Federation of BiH,,3318,3253,0.98,940180,True
+Bosnia and Herzegovina,BIH,2022,Regional Parliament,National Assembly of Republika Srpska,,2239,2118,0.946,616422,True
 Botswana,BWA,2014,Legislative (unicameral),,,57,57,1.0,690242,True
 Botswana,BWA,2014,Local Elections (municipal council),,,489,0,0.0,681653,True
 Botswana,BWA,2019,Legislative (unicameral),,,57,57,1.0,772158,True
@@ -612,19 +612,19 @@ Brazil,BRA,2026,Regional Elections (governor),First Round,1,94539,93695,0.991,11
 Brazil,BRA,2026,Regional Elections (governor),Second Round,2,7187,7136,0.993,9404837,True
 Brazil,BRA,2026,Regional Parliament,,,94538,93694,0.991,112364946,True
 Bulgaria,BGR,2013,Legislative (unicameral),Abroad,,227,0,0.0,110484,True
-Bulgaria,BGR,2013,Legislative (unicameral),,,11675,8738,0.748,3430075,True
-Bulgaria,BGR,2013,Local Elections (mayor),"By-election, First Round",1,385,321,0.834,72945,True
-Bulgaria,BGR,2013,Local Elections (mayor),"By-election, Second Round",2,385,321,0.834,75169,True
-Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, First Round",1,32,21,0.656,9855,True
-Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, Second Round",2,8,3,0.375,2591,True
-Bulgaria,BGR,2013,Referendum,Nuclear energy via a new nuclear power plant,,11655,9207,0.79,1385283,True
+Bulgaria,BGR,2013,Legislative (unicameral),,,11675,11675,1.0,3430075,True
+Bulgaria,BGR,2013,Local Elections (mayor),"By-election, First Round",1,385,385,1.0,72945,True
+Bulgaria,BGR,2013,Local Elections (mayor),"By-election, Second Round",2,385,385,1.0,75169,True
+Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, First Round",1,32,31,0.969,9855,True
+Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, Second Round",2,8,7,0.875,2591,True
+Bulgaria,BGR,2013,Referendum,Nuclear energy via a new nuclear power plant,,11655,11611,0.996,1385283,True
 Bulgaria,BGR,2014,European Parliament,,,11881,11619,0.978,2239430,True
 Bulgaria,BGR,2014,Legislative (unicameral),Abroad,,428,0,0.0,138126,True
-Bulgaria,BGR,2014,Legislative (unicameral),,,11749,8754,0.745,3145039,True
+Bulgaria,BGR,2014,Legislative (unicameral),,,11749,11749,1.0,3145039,True
 Bulgaria,BGR,2014,Local Elections (mayor),"By-election, First Round",1,3,3,1.0,1384,True
 Bulgaria,BGR,2014,Local Elections (mayor),"By-election, Second Round",2,3,3,1.0,1342,True
-Bulgaria,BGR,2014,Local Elections (village mayor),"By-election, First Round",1,26,19,0.731,7761,True
-Bulgaria,BGR,2014,Local Elections (village mayor),"By-election, Second Round",2,9,6,0.667,3063,True
+Bulgaria,BGR,2014,Local Elections (village mayor),"By-election, First Round",1,26,25,0.962,7761,True
+Bulgaria,BGR,2014,Local Elections (village mayor),"By-election, Second Round",2,9,8,0.889,3063,True
 Bulgaria,BGR,2014,Referendum,"Local referendum, Radomir (question not published by CIK)",,51,46,0.902,7474,True
 Bulgaria,BGR,2015,Local Elections (district mayor),First Round,1,2400,2374,0.989,619107,True
 Bulgaria,BGR,2015,Local Elections (district mayor),Second Round,2,1688,1670,0.989,220790,True
@@ -640,8 +640,8 @@ Bulgaria,BGR,2015,Referendum,Remote electronic voting,,12175,11102,0.912,2587593
 Bulgaria,BGR,2016,Local Elections (district mayor),"By-election, First Round",1,126,126,1.0,48160,True
 Bulgaria,BGR,2016,Local Elections (district mayor),"By-election, Second Round",2,126,126,1.0,45467,True
 Bulgaria,BGR,2016,Local Elections (mayor),"By-election, First Round",1,25,25,1.0,6129,True
-Bulgaria,BGR,2016,Local Elections (municipal council),New election,,45,33,0.733,10022,True
-Bulgaria,BGR,2016,Local Elections (village mayor),"By-election, First Round",1,33,30,0.909,7108,True
+Bulgaria,BGR,2016,Local Elections (municipal council),New election,,45,45,1.0,10022,True
+Bulgaria,BGR,2016,Local Elections (village mayor),"By-election, First Round",1,33,32,0.97,7108,True
 Bulgaria,BGR,2016,Local Elections (village mayor),"By-election, Second Round",2,5,5,1.0,1097,True
 Bulgaria,BGR,2016,Local Elections (village mayor),"New election, First Round",1,30,24,0.8,7267,True
 Bulgaria,BGR,2016,Local Elections (village mayor),"New election, Second Round",2,12,10,0.833,3259,True
@@ -656,7 +656,7 @@ Bulgaria,BGR,2017,Legislative (unicameral),Abroad,,371,0,0.0,109916,True
 Bulgaria,BGR,2017,Legislative (unicameral),,,12070,11055,0.916,3310608,True
 Bulgaria,BGR,2017,Local Elections (mayor),"By-election, First Round",1,122,114,0.934,18625,True
 Bulgaria,BGR,2017,Local Elections (mayor),"By-election, Second Round",2,36,29,0.806,8901,True
-Bulgaria,BGR,2017,Local Elections (village mayor),"By-election, First Round",1,32,28,0.875,9138,True
+Bulgaria,BGR,2017,Local Elections (village mayor),"By-election, First Round",1,32,31,0.969,9138,True
 Bulgaria,BGR,2017,Local Elections (village mayor),"By-election, Second Round",2,14,13,0.929,4141,True
 Bulgaria,BGR,2017,Referendum,"Local referendum, Provadia: keep and restore the Provadia hospital",,44,43,0.977,3652,True
 Bulgaria,BGR,2017,Referendum,"Local referendum, Provadia: restore the salt mineral baths for balneotherapy",,44,43,0.977,3651,True
@@ -689,7 +689,7 @@ Bulgaria,BGR,2021,Presidential,Abroad,1,750,0,0.0,220660,True
 Bulgaria,BGR,2021,Presidential,Abroad,2,749,0,0.0,127572,True
 Bulgaria,BGR,2021,Presidential,First Round,1,12488,12094,0.968,2394489,True
 Bulgaria,BGR,2021,Presidential,Second Round,2,12485,12094,0.969,2145869,True
-Bulgaria,BGR,2021,Referendum,"Local referendum, Nesebar: new Obzor municipality",,9,4,0.444,1597,True
+Bulgaria,BGR,2021,Referendum,"Local referendum, Nesebar: new Obzor municipality",,9,9,1.0,1597,True
 Bulgaria,BGR,2022,Legislative (unicameral),Abroad,,755,0,0.0,171455,True
 Bulgaria,BGR,2022,Legislative (unicameral),,,12177,11880,0.976,2333816,True
 Bulgaria,BGR,2022,Local Elections (mayor),"By-election, First Round",1,106,106,1.0,15513,True
@@ -709,11 +709,11 @@ Bulgaria,BGR,2024,Legislative (unicameral),Abroad,,1488,0,0.0,284426,True
 Bulgaria,BGR,2024,Legislative (unicameral),,,24274,23767,0.979,4299765,True
 Bulgaria,BGR,2024,Local Elections (district mayor),"By-election, First Round",1,199,199,1.0,16797,True
 Bulgaria,BGR,2024,Local Elections (district mayor),"By-election, Second Round",2,199,199,1.0,41580,True
-Bulgaria,BGR,2024,Local Elections (mayor),"New election, First Round",1,84,78,0.929,16555,True
+Bulgaria,BGR,2024,Local Elections (mayor),"New election, First Round",1,84,84,1.0,16555,True
 Bulgaria,BGR,2024,Local Elections (municipal council),New election,,164,160,0.976,29616,True
-Bulgaria,BGR,2024,Local Elections (village mayor),"By-election, First Round",1,54,47,0.87,9661,True
-Bulgaria,BGR,2024,Local Elections (village mayor),"By-election, Second Round",2,9,6,0.667,1644,True
-Bulgaria,BGR,2024,Local Elections (village mayor),"New election, First Round",1,22,19,0.864,4325,True
+Bulgaria,BGR,2024,Local Elections (village mayor),"By-election, First Round",1,54,50,0.926,9661,True
+Bulgaria,BGR,2024,Local Elections (village mayor),"By-election, Second Round",2,9,7,0.778,1644,True
+Bulgaria,BGR,2024,Local Elections (village mayor),"New election, First Round",1,22,20,0.909,4325,True
 Bulgaria,BGR,2024,Local Elections (village mayor),"New election, Second Round",2,7,7,1.0,1240,True
 Bulgaria,BGR,2025,Local Elections (district mayor),"By-election, First Round",1,216,216,1.0,20662,True
 Bulgaria,BGR,2025,Local Elections (district mayor),"By-election, Second Round",2,77,77,1.0,7194,True
@@ -914,7 +914,7 @@ Croatia,HRV,2014,Presidential,Second Round,2,6352,6208,0.977,2197381,True
 Croatia,HRV,2015,Legislative (unicameral),,,7013,6561,0.936,2176529,True
 Croatia,HRV,2016,Legislative (unicameral),,,7005,6562,0.937,1792732,True
 Croatia,HRV,2017,Local Elections (county assembly),,,6006,5677,0.945,1362747,True
-Croatia,HRV,2017,Local Elections (deputy mayor),Bosniak minority,,9,7,0.778,408,True
+Croatia,HRV,2017,Local Elections (deputy mayor),Bosniak minority,,9,9,1.0,408,True
 Croatia,HRV,2017,Local Elections (deputy mayor),Croat community,,84,79,0.94,4469,True
 Croatia,HRV,2017,Local Elections (deputy mayor),Czech minority,,28,27,0.964,867,True
 Croatia,HRV,2017,Local Elections (deputy mayor),Hungarian minority,,20,20,1.0,1291,True
@@ -956,9 +956,9 @@ Croatia,HRV,2021,Local Elections (municipal council),Supplementary election,,36,
 Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Bosniak seats,,3,3,1.0,457,True
 Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Croat seats,,14,13,0.929,192,True
 Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Hungarian seats,,7,7,1.0,176,True
-Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Italian seats,,3,1,0.333,226,True
+Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Italian seats,,3,3,1.0,226,True
 Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Roma seats,,9,9,1.0,146,True
-Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Serb seats,,159,142,0.893,4441,True
+Croatia,HRV,2021,Local Elections (municipal council),Supplementary election: Serb seats,,159,157,0.987,4441,True
 Croatia,HRV,2021,Local Elections (municipal council),,,6572,6497,0.989,1662420,True
 Croatia,HRV,2021,Local Elections (vice governor),Czech minority,,323,323,1.0,1443,True
 Croatia,HRV,2021,Local Elections (vice governor),Italian minority,,296,286,0.966,3495,True
@@ -966,7 +966,7 @@ Croatia,HRV,2021,Local Elections (vice governor),Serb minority,,2665,2638,0.99,2
 Croatia,HRV,2024,European Parliament,,,6751,6603,0.978,740722,True
 Croatia,HRV,2024,Legislative (unicameral),,,6988,6532,0.935,2084605,True
 Croatia,HRV,2024,Presidential,First Round,1,6755,6611,0.979,1606213,True
-Croatia,HRV,2025,Local Elections (county assembly),Supplementary election: Italian seats,,48,17,0.354,563,True
+Croatia,HRV,2025,Local Elections (county assembly),Supplementary election: Italian seats,,48,47,0.979,563,True
 Croatia,HRV,2025,Local Elections (county assembly),Supplementary election: Roma seats,,26,11,0.423,288,True
 Croatia,HRV,2025,Local Elections (county assembly),Supplementary election: Serb seats,,386,302,0.782,4921,True
 Croatia,HRV,2025,Local Elections (county assembly),,,5995,5910,0.986,1195380,True
@@ -989,7 +989,7 @@ Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Hun
 Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Italian seats,,8,8,1.0,301,True
 Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Roma seats,,6,6,1.0,375,True
 Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Rusyn seats,,2,2,1.0,22,True
-Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Serb seats,,106,95,0.896,1948,True
+Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Serb seats,,106,104,0.981,1948,True
 Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Slovak seats,,6,6,1.0,145,True
 Croatia,HRV,2025,Local Elections (municipal council),Supplementary election: Ukrainian seats,,2,2,1.0,19,True
 Croatia,HRV,2025,Local Elections (municipal council),,,6600,6515,0.987,1490692,True
@@ -1094,7 +1094,7 @@ Czechia,CZE,2012,Local Elections (municipal council),Repeat vote,,1,1,1.0,912,Tr
 Czechia,CZE,2012,Regional Elections (regional council),,,6309,6309,1.0,2637115,True
 Czechia,CZE,2013,Legislative (lower house),Abroad,,1,0,0.0,10529,True
 Czechia,CZE,2013,Legislative (lower house),,,6368,6366,1.0,4959455,True
-Czechia,CZE,2013,Local Elections (municipal council),By-election,,31,29,0.935,53129,True
+Czechia,CZE,2013,Local Elections (municipal council),By-election,,31,31,1.0,53129,True
 Czechia,CZE,2013,Presidential,Abroad,1,1,0,0.0,5558,True
 Czechia,CZE,2013,Presidential,Abroad,2,1,0,0.0,7684,True
 Czechia,CZE,2013,Presidential,First Round,1,6368,6366,1.0,5138408,True
@@ -1113,7 +1113,7 @@ Czechia,CZE,2015,Local Elections (municipal council),Repeat vote,,1,1,1.0,1058,T
 Czechia,CZE,2016,Legislative (upper house),First Round,1,2171,2166,0.998,881170,True
 Czechia,CZE,2016,Legislative (upper house),Second Round,2,2171,2166,0.998,424089,True
 Czechia,CZE,2016,Local Elections (city district council),By-election,,1,1,1.0,335,True
-Czechia,CZE,2016,Local Elections (municipal council),By-election,,32,26,0.812,26218,True
+Czechia,CZE,2016,Local Elections (municipal council),By-election,,32,32,1.0,26218,True
 Czechia,CZE,2016,Regional Elections (regional council),,,6331,6323,0.999,2532311,True
 Czechia,CZE,2017,Legislative (lower house),Abroad,,1,0,0.0,10494,True
 Czechia,CZE,2017,Legislative (lower house),,,6388,6380,0.999,5050251,True
@@ -1168,44 +1168,44 @@ Czechia,CZE,2025,Legislative (upper house),By-election: First Round,1,122,122,1.
 Czechia,CZE,2025,Local Elections (municipal council),By-election,,20,20,1.0,9630,True
 Democratic Republic of the Congo,COD,2023,Presidential,Abroad,,5,0,0.0,5330,True
 Democratic Republic of the Congo,COD,2023,Presidential,,,20104,20104,1.0,18039997,True
-Denmark,DNK,1979,European Parliament,,,1947,756,0.388,1744060,True
-Denmark,DNK,1979,Legislative (lower house),,,1944,737,0.379,3169121,True
-Denmark,DNK,1981,Legislative (lower house),,,1956,741,0.379,3121575,True
-Denmark,DNK,1984,European Parliament,,,1953,773,0.396,1988937,True
-Denmark,DNK,1984,Legislative (lower house),,,1953,752,0.385,3359876,True
-Denmark,DNK,1986,Referendum,EC package (Single European Act),,1958,774,0.395,2896335,False
-Denmark,DNK,1987,Legislative (lower house),,,1967,756,0.384,3360313,True
-Denmark,DNK,1988,Legislative (lower house),,,1968,756,0.384,3326932,True
-Denmark,DNK,1989,European Parliament,,,1947,781,0.401,1788159,False
-Denmark,DNK,1989,Local Elections (municipal council),,,275,0,0.0,2670812,False
-Denmark,DNK,1990,Legislative (lower house),,,1956,766,0.392,3236889,True
-Denmark,DNK,1992,Referendum,Maastricht Treaty,,1934,788,0.407,3256947,False
-Denmark,DNK,1993,Local Elections (municipal council),,,275,0,0.0,2853505,False
-Denmark,DNK,1993,Referendum,Maastricht Treaty with Edinburgh Agreement,,1926,788,0.409,3399393,False
-Denmark,DNK,1994,European Parliament,,,1915,788,0.411,2078085,True
-Denmark,DNK,1994,Legislative (lower house),,,1915,767,0.401,3324733,True
-Denmark,DNK,1997,Local Elections (municipal council),,,275,0,0.0,2849052,False
-Denmark,DNK,1998,Legislative (lower house),,,1917,768,0.401,3403164,True
-Denmark,DNK,1998,Referendum,Amsterdam Treaty,,1910,793,0.415,2987802,True
-Denmark,DNK,1999,European Parliament,,,1907,793,0.416,1968536,False
-Denmark,DNK,2000,Referendum,Euro adoption,,1896,800,0.422,3460228,False
-Denmark,DNK,2001,Legislative (lower house),,,1898,774,0.408,3446631,True
-Denmark,DNK,2001,Local Elections (municipal council),,,1703,726,0.426,3287325,True
-Denmark,DNK,2001,Regional Elections (county council),,,1100,505,0.459,1867496,True
-Denmark,DNK,2004,European Parliament,,,1858,807,0.434,1892640,False
-Denmark,DNK,2005,Legislative (lower house),,,1854,782,0.422,3354130,True
-Denmark,DNK,2005,Local Elections (municipal council),,,1416,588,0.415,2177561,True
-Denmark,DNK,2005,Regional Elections (regional council),,,1420,628,0.442,2106260,True
-Denmark,DNK,2007,Legislative (lower house),,,1644,1099,0.668,3456231,True
-Denmark,DNK,2009,European Parliament,,,1582,1138,0.719,2339699,False
-Denmark,DNK,2009,Local Elections (municipal council),,,1582,1144,0.723,2781851,False
-Denmark,DNK,2009,Referendum,Act of Succession amendment,,1582,1138,0.719,2162220,False
-Denmark,DNK,2009,Regional Elections (regional council),,,1223,871,0.712,2046832,False
+Denmark,DNK,1979,European Parliament,,,1947,1947,1.0,1744060,True
+Denmark,DNK,1979,Legislative (lower house),,,1944,1944,1.0,3169121,True
+Denmark,DNK,1981,Legislative (lower house),,,1956,1956,1.0,3121575,True
+Denmark,DNK,1984,European Parliament,,,1953,1953,1.0,1988937,True
+Denmark,DNK,1984,Legislative (lower house),,,1953,1953,1.0,3359876,True
+Denmark,DNK,1986,Referendum,EC package (Single European Act),,1958,1958,1.0,2896335,True
+Denmark,DNK,1987,Legislative (lower house),,,1967,1967,1.0,3360313,True
+Denmark,DNK,1988,Legislative (lower house),,,1968,1968,1.0,3326932,True
+Denmark,DNK,1989,European Parliament,,,1947,1947,1.0,1788159,True
+Denmark,DNK,1989,Local Elections (municipal council),,,275,275,1.0,2670812,True
+Denmark,DNK,1990,Legislative (lower house),,,1956,1956,1.0,3236889,True
+Denmark,DNK,1992,Referendum,Maastricht Treaty,,1934,1934,1.0,3256947,True
+Denmark,DNK,1993,Local Elections (municipal council),,,275,275,1.0,2853505,True
+Denmark,DNK,1993,Referendum,Maastricht Treaty with Edinburgh Agreement,,1926,1926,1.0,3399393,True
+Denmark,DNK,1994,European Parliament,,,1915,1915,1.0,2078085,True
+Denmark,DNK,1994,Legislative (lower house),,,1915,1915,1.0,3324733,True
+Denmark,DNK,1997,Local Elections (municipal council),,,275,275,1.0,2849052,True
+Denmark,DNK,1998,Legislative (lower house),,,1917,1917,1.0,3403164,True
+Denmark,DNK,1998,Referendum,Amsterdam Treaty,,1910,1910,1.0,2987802,True
+Denmark,DNK,1999,European Parliament,,,1907,1907,1.0,1968536,True
+Denmark,DNK,2000,Referendum,Euro adoption,,1896,1896,1.0,3460228,True
+Denmark,DNK,2001,Legislative (lower house),,,1898,1898,1.0,3446631,True
+Denmark,DNK,2001,Local Elections (municipal council),,,1703,1703,1.0,3287325,True
+Denmark,DNK,2001,Regional Elections (county council),,,1100,1100,1.0,1867496,True
+Denmark,DNK,2004,European Parliament,,,1858,1858,1.0,1892640,True
+Denmark,DNK,2005,Legislative (lower house),,,1854,1853,0.999,3354130,True
+Denmark,DNK,2005,Local Elections (municipal council),,,1416,1416,1.0,2177561,True
+Denmark,DNK,2005,Regional Elections (regional council),,,1420,1420,1.0,2106260,True
+Denmark,DNK,2007,Legislative (lower house),,,1644,1644,1.0,3456231,True
+Denmark,DNK,2009,European Parliament,,,1582,1582,1.0,2339699,True
+Denmark,DNK,2009,Local Elections (municipal council),,,1582,1582,1.0,2781851,True
+Denmark,DNK,2009,Referendum,Act of Succession amendment,,1582,1582,1.0,2162220,True
+Denmark,DNK,2009,Regional Elections (regional council),,,1223,1223,1.0,2046832,True
 Denmark,DNK,2011,Legislative (lower house),,,1449,1383,0.954,3542039,True
-Denmark,DNK,2013,Local Elections (municipal council),,,1407,1215,0.864,3082270,False
-Denmark,DNK,2013,Regional Elections (regional council),,,1067,907,0.85,2280496,False
-Denmark,DNK,2014,European Parliament,,,1392,1211,0.87,2271554,False
-Denmark,DNK,2014,Referendum,Unified Patent Court,,1393,1212,0.87,2216227,False
+Denmark,DNK,2013,Local Elections (municipal council),,,1407,1407,1.0,3082270,True
+Denmark,DNK,2013,Regional Elections (regional council),,,1067,1067,1.0,2280496,True
+Denmark,DNK,2014,European Parliament,,,1392,1392,1.0,2271554,True
+Denmark,DNK,2014,Referendum,Unified Patent Court,,1393,1393,1.0,2216227,True
 Denmark,DNK,2015,Legislative (lower house),,,1389,1323,0.952,3517988,True
 Denmark,DNK,2015,Referendum,EU justice opt-out to opt-in model,,1385,1379,0.996,2931427,True
 Denmark,DNK,2017,Local Elections (municipal council),,,1386,1380,0.996,3172520,True
@@ -1216,9 +1216,9 @@ Denmark,DNK,2021,Local Elections (municipal council),,,1383,1377,0.996,3088217,T
 Denmark,DNK,2021,Regional Elections (regional council),,,1383,1377,0.996,2997288,True
 Denmark,DNK,2022,Legislative (lower house),,,1347,1288,0.956,3533951,True
 Denmark,DNK,2022,Referendum,Abolish EU defence opt-out,,1355,1349,0.996,2761137,True
-Denmark,DNK,2024,European Parliament,,,1297,1276,0.984,2445240,False
-Denmark,DNK,2025,Local Elections (municipal council),,,1307,1261,0.965,3256111,True
-Denmark,DNK,2025,Regional Elections (regional council),,,1307,1261,0.965,3162655,True
+Denmark,DNK,2024,European Parliament,,,1297,1297,1.0,2445240,True
+Denmark,DNK,2025,Local Elections (municipal council),,,1307,1307,1.0,3256111,True
+Denmark,DNK,2025,Regional Elections (regional council),,,1307,1307,1.0,3162655,True
 Denmark,DNK,2026,Legislative (lower house),,,1314,1289,0.981,3567625,True
 Dominica,DMA,2014,Legislative (unicameral),,,250,235,0.94,41084,True
 Dominica,DMA,2014,Local Elections (village council),,,2,0,0.0,1729,True
@@ -1487,10 +1487,10 @@ France,FRA,2017,Regional Elections (regional council),First Round,1,360,360,1.0,
 France,FRA,2017,Regional Elections (regional council),Second Round,2,360,360,1.0,119219,True
 France,FRA,2018,Referendum,New Caledonia independence,,284,0,0.0,138933,False
 France,FRA,2019,European Parliament,,,69297,65669,0.948,22655174,True
-France,FRA,2020,Local Elections (metropolitan council),First Round,1,868,528,0.608,283109,True
-France,FRA,2020,Local Elections (metropolitan council),Second Round,2,868,528,0.608,248646,True
-France,FRA,2020,Local Elections (municipal council),First Round,1,68941,63755,0.925,62773601,True
-France,FRA,2020,Local Elections (municipal council),Second Round,2,19594,17038,0.87,8201140,True
+France,FRA,2020,Local Elections (metropolitan council),First Round,1,868,868,1.0,283109,True
+France,FRA,2020,Local Elections (metropolitan council),Second Round,2,868,868,1.0,248646,True
+France,FRA,2020,Local Elections (municipal council),First Round,1,68941,61750,0.896,62773601,True
+France,FRA,2020,Local Elections (municipal council),Second Round,2,19594,19353,0.988,8201140,True
 France,FRA,2020,Referendum,New Caledonia independence,,304,0,0.0,153036,True
 France,FRA,2021,Local Elections (departmental council),First Round,1,66016,62465,0.946,13703466,True
 France,FRA,2021,Local Elections (departmental council),Second Round,2,62063,58572,0.944,13277531,True
@@ -1587,12 +1587,12 @@ Greece,GRC,2012,Legislative (lower house),Snap Election,,20607,18679,0.906,12479
 Greece,GRC,2014,European Parliament,,,22612,20388,0.902,5715985,True
 Greece,GRC,2015,Legislative (lower house),Snap Election,,20936,18775,0.897,11614247,True
 Greece,GRC,2015,Referendum,Bailout referendum: accept the creditors' 25 June 2015 proposal,,19159,18085,0.944,5804232,True
-Greece,GRC,2019,European Parliament,,,22675,19627,0.866,5656122,True
+Greece,GRC,2019,European Parliament,,,22675,22589,0.996,5656122,True
 Greece,GRC,2019,Legislative (lower house),Snap Election,,21544,18948,0.88,5649327,True
-Greece,GRC,2019,Local Elections (governor),First Round,1,22589,19615,0.868,5415675,True
-Greece,GRC,2019,Local Elections (governor),Second Round,2,13432,11977,0.892,2292799,True
-Greece,GRC,2019,Local Elections (mayor),First Round,1,22589,19627,0.869,5587320,True
-Greece,GRC,2019,Local Elections (mayor),Second Round,2,17918,15555,0.868,3405184,True
+Greece,GRC,2019,Local Elections (governor),First Round,1,22589,22575,0.999,5415675,True
+Greece,GRC,2019,Local Elections (governor),Second Round,2,13432,13432,1.0,2292799,True
+Greece,GRC,2019,Local Elections (mayor),First Round,1,22589,22589,1.0,5587320,True
+Greece,GRC,2019,Local Elections (mayor),Second Round,2,17918,17918,1.0,3405184,True
 Greece,GRC,2023,Legislative (lower house),Snap Election,,23338,20967,0.898,11117970,True
 Greece,GRC,2023,Local Elections (governor),First Round,1,22722,20849,0.918,4810530,True
 Greece,GRC,2023,Local Elections (governor),Second Round,2,6929,6390,0.922,931105,True
@@ -1644,9 +1644,9 @@ Hong Kong,HKG,2019,Local Elections (district council),By-election (2019-03-24),,
 Hong Kong,HKG,2019,Local Elections (district council),By-election (2019-07-14),,2,2,1.0,1905,True
 Hong Kong,HKG,2019,Local Elections (district council),,,605,605,1.0,2931745,True
 Hong Kong,HKG,2021,Legislative (unicameral),,,656,656,1.0,1323185,True
-Hungary,HUN,2002,Legislative (unicameral),Individual Constituency,1,10842,0,0.0,5624583,True
-Hungary,HUN,2002,Legislative (unicameral),Individual Constituency,2,7993,0,0.0,4395458,True
-Hungary,HUN,2002,Legislative (unicameral),Regional List,,10842,0,0.0,5616750,True
+Hungary,HUN,2002,Legislative (unicameral),Individual Constituency,1,10842,10842,1.0,5624583,True
+Hungary,HUN,2002,Legislative (unicameral),Individual Constituency,2,7993,7993,1.0,4395458,True
+Hungary,HUN,2002,Legislative (unicameral),Regional List,,10842,10842,1.0,5616750,True
 Hungary,HUN,2002,Local Elections (Budapest assembly),,,1595,1533,0.961,739102,True
 Hungary,HUN,2002,Local Elections (county assembly),"Settlements over 10,000",,2133,1944,0.911,792692,True
 Hungary,HUN,2002,Local Elections (county assembly),"Settlements up to 10,000",,5353,4844,0.905,1716472,True
@@ -1679,19 +1679,19 @@ Hungary,HUN,2006,Local Elections (county assembly),"Settlements over 10,000",,21
 Hungary,HUN,2006,Local Elections (county assembly),"Settlements up to 10,000",,5372,5148,0.958,1778068,True
 Hungary,HUN,2006,Local Elections (mayor),Mayor of Budapest,,1598,1560,0.976,773071,True
 Hungary,HUN,2006,Local Elections (mayor),,,10934,10557,0.966,4243352,True
-Hungary,HUN,2006,Local Elections (minority self-government),Armenian (settlement),,31,0,0.0,5649,True
-Hungary,HUN,2006,Local Elections (minority self-government),Bulgarian (settlement),,38,1,0.026,3600,True
-Hungary,HUN,2006,Local Elections (minority self-government),Croatian (settlement),,115,40,0.348,30314,True
-Hungary,HUN,2006,Local Elections (minority self-government),German (settlement),,378,151,0.399,132139,True
-Hungary,HUN,2006,Local Elections (minority self-government),Greek (settlement),,34,1,0.029,5792,True
-Hungary,HUN,2006,Local Elections (minority self-government),Polish (settlement),,47,4,0.085,6464,True
-Hungary,HUN,2006,Local Elections (minority self-government),Roma (settlement),,1121,432,0.385,238224,True
-Hungary,HUN,2006,Local Elections (minority self-government),Romanian (settlement),,46,7,0.152,10180,True
-Hungary,HUN,2006,Local Elections (minority self-government),Rusyn (settlement),,52,9,0.173,5719,True
-Hungary,HUN,2006,Local Elections (minority self-government),Serbian (settlement),,40,2,0.05,4993,True
-Hungary,HUN,2006,Local Elections (minority self-government),Slovak (settlement),,117,38,0.325,35398,True
-Hungary,HUN,2006,Local Elections (minority self-government),Slovene (settlement),,11,6,0.545,2624,True
-Hungary,HUN,2006,Local Elections (minority self-government),Ukrainian (settlement),,19,0,0.0,1722,True
+Hungary,HUN,2006,Local Elections (minority self-government),Armenian (settlement),,31,31,1.0,5649,True
+Hungary,HUN,2006,Local Elections (minority self-government),Bulgarian (settlement),,38,38,1.0,3600,True
+Hungary,HUN,2006,Local Elections (minority self-government),Croatian (settlement),,115,115,1.0,30314,True
+Hungary,HUN,2006,Local Elections (minority self-government),German (settlement),,378,378,1.0,132139,True
+Hungary,HUN,2006,Local Elections (minority self-government),Greek (settlement),,34,34,1.0,5792,True
+Hungary,HUN,2006,Local Elections (minority self-government),Polish (settlement),,47,47,1.0,6464,True
+Hungary,HUN,2006,Local Elections (minority self-government),Roma (settlement),,1121,1121,1.0,238224,True
+Hungary,HUN,2006,Local Elections (minority self-government),Romanian (settlement),,46,46,1.0,10180,True
+Hungary,HUN,2006,Local Elections (minority self-government),Rusyn (settlement),,52,52,1.0,5719,True
+Hungary,HUN,2006,Local Elections (minority self-government),Serbian (settlement),,40,40,1.0,4993,True
+Hungary,HUN,2006,Local Elections (minority self-government),Slovak (settlement),,117,117,1.0,35398,True
+Hungary,HUN,2006,Local Elections (minority self-government),Slovene (settlement),,11,11,1.0,2624,True
+Hungary,HUN,2006,Local Elections (minority self-government),Ukrainian (settlement),,19,19,1.0,1722,True
 Hungary,HUN,2006,Local Elections (municipal council),Individual list,,5366,5142,0.958,12223170,True
 Hungary,HUN,2006,Local Elections (municipal council),Single-member district,,5558,5402,0.972,2405927,True
 Hungary,HUN,2008,Referendum,Question 1: hospital daily fee,,10953,10725,0.979,4029702,True
@@ -1705,19 +1705,19 @@ Hungary,HUN,2010,Local Elections (Budapest assembly),,,1540,1539,0.999,602920,Tr
 Hungary,HUN,2010,Local Elections (county assembly),,,7376,7319,0.992,2477939,True
 Hungary,HUN,2010,Local Elections (mayor),Mayor of Budapest,,1540,1539,0.999,603168,True
 Hungary,HUN,2010,Local Elections (mayor),,,10687,10623,0.994,3743435,True
-Hungary,HUN,2010,Local Elections (minority self-government),Armenian (settlement),,39,0,0.0,4548,True
-Hungary,HUN,2010,Local Elections (minority self-government),Bulgarian (settlement),,41,1,0.024,2643,True
-Hungary,HUN,2010,Local Elections (minority self-government),Croatian (settlement),,127,52,0.409,25157,True
-Hungary,HUN,2010,Local Elections (minority self-government),German (settlement),,424,178,0.42,110609,True
-Hungary,HUN,2010,Local Elections (minority self-government),Greek (settlement),,37,1,0.027,4184,True
-Hungary,HUN,2010,Local Elections (minority self-government),Polish (settlement),,49,3,0.061,5738,True
-Hungary,HUN,2010,Local Elections (minority self-government),Roma (settlement),,1242,553,0.445,258186,True
-Hungary,HUN,2010,Local Elections (minority self-government),Romanian (settlement),,72,12,0.167,10267,True
-Hungary,HUN,2010,Local Elections (minority self-government),Rusyn (settlement),,76,17,0.224,8085,True
-Hungary,HUN,2010,Local Elections (minority self-government),Serbian (settlement),,48,5,0.104,4434,True
-Hungary,HUN,2010,Local Elections (minority self-government),Slovak (settlement),,122,44,0.361,26440,True
-Hungary,HUN,2010,Local Elections (minority self-government),Slovene (settlement),,11,6,0.545,2042,True
-Hungary,HUN,2010,Local Elections (minority self-government),Ukrainian (settlement),,23,2,0.087,1891,True
+Hungary,HUN,2010,Local Elections (minority self-government),Armenian (settlement),,39,39,1.0,4548,True
+Hungary,HUN,2010,Local Elections (minority self-government),Bulgarian (settlement),,41,41,1.0,2643,True
+Hungary,HUN,2010,Local Elections (minority self-government),Croatian (settlement),,127,127,1.0,25157,True
+Hungary,HUN,2010,Local Elections (minority self-government),German (settlement),,424,424,1.0,110609,True
+Hungary,HUN,2010,Local Elections (minority self-government),Greek (settlement),,37,37,1.0,4184,True
+Hungary,HUN,2010,Local Elections (minority self-government),Polish (settlement),,49,49,1.0,5738,True
+Hungary,HUN,2010,Local Elections (minority self-government),Roma (settlement),,1242,1242,1.0,258186,True
+Hungary,HUN,2010,Local Elections (minority self-government),Romanian (settlement),,72,72,1.0,10267,True
+Hungary,HUN,2010,Local Elections (minority self-government),Rusyn (settlement),,76,76,1.0,8085,True
+Hungary,HUN,2010,Local Elections (minority self-government),Serbian (settlement),,48,48,1.0,4434,True
+Hungary,HUN,2010,Local Elections (minority self-government),Slovak (settlement),,122,122,1.0,26440,True
+Hungary,HUN,2010,Local Elections (minority self-government),Slovene (settlement),,11,11,1.0,2042,True
+Hungary,HUN,2010,Local Elections (minority self-government),Ukrainian (settlement),,23,23,1.0,1891,True
 Hungary,HUN,2010,Local Elections (municipal council),Individual list,,5265,5220,0.991,8641894,True
 Hungary,HUN,2010,Local Elections (municipal council),Single-member district,,5439,5415,0.996,1963894,True
 Hungary,HUN,2014,European Parliament,,,10387,10382,1.0,2319493,True
@@ -1726,44 +1726,44 @@ Hungary,HUN,2014,Legislative (unicameral),National List,,10387,10012,0.964,50278
 Hungary,HUN,2014,Local Elections (county assembly),,,7175,7165,0.999,2313835,True
 Hungary,HUN,2014,Local Elections (mayor),Mayor of Budapest,,1447,1447,1.0,592468,True
 Hungary,HUN,2014,Local Elections (mayor),,,10343,10333,0.999,3544459,True
-Hungary,HUN,2014,Local Elections (minority self-government),Armenian (national list),,52,0,0.0,1408,True
-Hungary,HUN,2014,Local Elections (minority self-government),Armenian (settlement),,32,0,0.0,3236,True
-Hungary,HUN,2014,Local Elections (minority self-government),Armenian (territorial list),,22,0,0.0,836,True
-Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (national list),,45,0,0.0,756,True
-Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (settlement),,33,0,0.0,1952,True
-Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (territorial list),,23,0,0.0,334,True
-Hungary,HUN,2014,Local Elections (minority self-government),Croatian (national list),,130,46,0.354,7282,True
-Hungary,HUN,2014,Local Elections (minority self-government),Croatian (settlement),,112,46,0.411,21298,True
-Hungary,HUN,2014,Local Elections (minority self-government),Croatian (territorial list),,111,46,0.414,6614,True
-Hungary,HUN,2014,Local Elections (minority self-government),German (national list),,425,169,0.398,25108,True
-Hungary,HUN,2014,Local Elections (minority self-government),German (settlement),,406,169,0.416,85853,True
-Hungary,HUN,2014,Local Elections (minority self-government),German (territorial list),,392,158,0.403,25625,True
-Hungary,HUN,2014,Local Elections (minority self-government),Greek (national list),,48,1,0.021,1268,True
-Hungary,HUN,2014,Local Elections (minority self-government),Greek (settlement),,35,1,0.029,3003,True
-Hungary,HUN,2014,Local Elections (minority self-government),Greek (territorial list),,22,0,0.0,712,True
-Hungary,HUN,2014,Local Elections (minority self-government),Polish (national list),,60,2,0.033,1564,True
-Hungary,HUN,2014,Local Elections (minority self-government),Polish (settlement),,41,2,0.049,3385,True
-Hungary,HUN,2014,Local Elections (minority self-government),Polish (territorial list),,16,0,0.0,530,True
-Hungary,HUN,2014,Local Elections (minority self-government),Roma (national list),,1217,509,0.418,85539,True
-Hungary,HUN,2014,Local Elections (minority self-government),Roma (settlement),,1198,509,0.425,261858,True
-Hungary,HUN,2014,Local Elections (minority self-government),Roma (territorial list),,1217,509,0.418,87033,True
-Hungary,HUN,2014,Local Elections (minority self-government),Romanian (national list),,81,6,0.074,3305,True
-Hungary,HUN,2014,Local Elections (minority self-government),Romanian (settlement),,62,6,0.097,10507,True
-Hungary,HUN,2014,Local Elections (minority self-government),Romanian (territorial list),,64,6,0.094,3146,True
-Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (national list),,63,13,0.206,2297,True
-Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (settlement),,44,13,0.295,5537,True
-Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (territorial list),,35,13,0.371,1663,True
-Hungary,HUN,2014,Local Elections (minority self-government),Serbian (national list),,59,3,0.051,987,True
-Hungary,HUN,2014,Local Elections (minority self-government),Serbian (settlement),,45,3,0.067,2838,True
-Hungary,HUN,2014,Local Elections (minority self-government),Serbian (territorial list),,32,1,0.031,601,True
-Hungary,HUN,2014,Local Elections (minority self-government),Slovak (national list),,130,43,0.331,8299,True
-Hungary,HUN,2014,Local Elections (minority self-government),Slovak (settlement),,112,43,0.384,26236,True
-Hungary,HUN,2014,Local Elections (minority self-government),Slovak (territorial list),,106,38,0.358,7120,True
-Hungary,HUN,2014,Local Elections (minority self-government),Slovene (national list),,18,6,0.333,437,True
-Hungary,HUN,2014,Local Elections (minority self-government),Slovene (settlement),,10,6,0.6,1270,True
-Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (national list),,35,0,0.0,410,True
-Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (settlement),,16,0,0.0,854,True
-Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (territorial list),,10,0,0.0,98,True
+Hungary,HUN,2014,Local Elections (minority self-government),Armenian (national list),,52,32,0.615,1408,True
+Hungary,HUN,2014,Local Elections (minority self-government),Armenian (settlement),,32,32,1.0,3236,True
+Hungary,HUN,2014,Local Elections (minority self-government),Armenian (territorial list),,22,21,0.955,836,True
+Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (national list),,45,33,0.733,756,True
+Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (settlement),,33,33,1.0,1952,True
+Hungary,HUN,2014,Local Elections (minority self-government),Bulgarian (territorial list),,23,22,0.957,334,True
+Hungary,HUN,2014,Local Elections (minority self-government),Croatian (national list),,130,112,0.862,7282,True
+Hungary,HUN,2014,Local Elections (minority self-government),Croatian (settlement),,112,112,1.0,21298,True
+Hungary,HUN,2014,Local Elections (minority self-government),Croatian (territorial list),,111,104,0.937,6614,True
+Hungary,HUN,2014,Local Elections (minority self-government),German (national list),,425,406,0.955,25108,True
+Hungary,HUN,2014,Local Elections (minority self-government),German (settlement),,406,406,1.0,85853,True
+Hungary,HUN,2014,Local Elections (minority self-government),German (territorial list),,392,380,0.969,25625,True
+Hungary,HUN,2014,Local Elections (minority self-government),Greek (national list),,48,35,0.729,1268,True
+Hungary,HUN,2014,Local Elections (minority self-government),Greek (settlement),,35,35,1.0,3003,True
+Hungary,HUN,2014,Local Elections (minority self-government),Greek (territorial list),,22,21,0.955,712,True
+Hungary,HUN,2014,Local Elections (minority self-government),Polish (national list),,60,41,0.683,1564,True
+Hungary,HUN,2014,Local Elections (minority self-government),Polish (settlement),,41,41,1.0,3385,True
+Hungary,HUN,2014,Local Elections (minority self-government),Polish (territorial list),,16,15,0.938,530,True
+Hungary,HUN,2014,Local Elections (minority self-government),Roma (national list),,1217,1198,0.984,85539,True
+Hungary,HUN,2014,Local Elections (minority self-government),Roma (settlement),,1198,1198,1.0,261858,True
+Hungary,HUN,2014,Local Elections (minority self-government),Roma (territorial list),,1217,1198,0.984,87033,True
+Hungary,HUN,2014,Local Elections (minority self-government),Romanian (national list),,81,62,0.765,3305,True
+Hungary,HUN,2014,Local Elections (minority self-government),Romanian (settlement),,62,62,1.0,10507,True
+Hungary,HUN,2014,Local Elections (minority self-government),Romanian (territorial list),,64,59,0.922,3146,True
+Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (national list),,63,44,0.698,2297,True
+Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (settlement),,44,44,1.0,5537,True
+Hungary,HUN,2014,Local Elections (minority self-government),Rusyn (territorial list),,35,33,0.943,1663,True
+Hungary,HUN,2014,Local Elections (minority self-government),Serbian (national list),,59,45,0.763,987,True
+Hungary,HUN,2014,Local Elections (minority self-government),Serbian (settlement),,45,45,1.0,2838,True
+Hungary,HUN,2014,Local Elections (minority self-government),Serbian (territorial list),,32,30,0.938,601,True
+Hungary,HUN,2014,Local Elections (minority self-government),Slovak (national list),,130,112,0.862,8299,True
+Hungary,HUN,2014,Local Elections (minority self-government),Slovak (settlement),,112,112,1.0,26236,True
+Hungary,HUN,2014,Local Elections (minority self-government),Slovak (territorial list),,106,100,0.943,7120,True
+Hungary,HUN,2014,Local Elections (minority self-government),Slovene (national list),,18,10,0.556,437,True
+Hungary,HUN,2014,Local Elections (minority self-government),Slovene (settlement),,10,10,1.0,1270,True
+Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (national list),,35,16,0.457,410,True
+Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (settlement),,16,16,1.0,854,True
+Hungary,HUN,2014,Local Elections (minority self-government),Ukrainian (territorial list),,10,9,0.9,98,True
 Hungary,HUN,2014,Local Elections (municipal council),Individual list,,5131,5122,0.998,7763560,True
 Hungary,HUN,2014,Local Elections (municipal council),Single-member district,,5218,5217,1.0,1896711,True
 Hungary,HUN,2016,Referendum,Question 1: EU-mandated relocation of non-citizens (migrant quota),,10332,10318,0.999,3410403,True
@@ -1773,19 +1773,19 @@ Hungary,HUN,2019,European Parliament,,,10277,10271,0.999,3395473,True
 Hungary,HUN,2019,Local Elections (county assembly),,,7145,7134,0.998,2383368,True
 Hungary,HUN,2019,Local Elections (mayor),Mayor of Budapest,,1408,1404,0.997,695218,True
 Hungary,HUN,2019,Local Elections (mayor),,,10276,10259,0.998,3793992,True
-Hungary,HUN,2019,Local Elections (minority self-government),Armenian (settlement),,31,0,0.0,4057,True
-Hungary,HUN,2019,Local Elections (minority self-government),Bulgarian (settlement),,34,0,0.0,1682,True
-Hungary,HUN,2019,Local Elections (minority self-government),Croatian (settlement),,114,46,0.404,25866,True
-Hungary,HUN,2019,Local Elections (minority self-government),German (settlement),,406,169,0.416,133684,True
-Hungary,HUN,2019,Local Elections (minority self-government),Greek (settlement),,30,1,0.033,3628,True
-Hungary,HUN,2019,Local Elections (minority self-government),Polish (settlement),,41,2,0.049,4330,True
-Hungary,HUN,2019,Local Elections (minority self-government),Roma (settlement),,1208,541,0.448,359316,True
-Hungary,HUN,2019,Local Elections (minority self-government),Romanian (settlement),,69,6,0.087,16313,True
-Hungary,HUN,2019,Local Elections (minority self-government),Rusyn (settlement),,40,13,0.325,6797,True
-Hungary,HUN,2019,Local Elections (minority self-government),Serbian (settlement),,45,3,0.067,4322,True
-Hungary,HUN,2019,Local Elections (minority self-government),Slovak (settlement),,112,41,0.366,28820,True
-Hungary,HUN,2019,Local Elections (minority self-government),Slovene (settlement),,10,6,0.6,2216,True
-Hungary,HUN,2019,Local Elections (minority self-government),Ukrainian (settlement),,32,0,0.0,2298,True
+Hungary,HUN,2019,Local Elections (minority self-government),Armenian (settlement),,31,31,1.0,4057,True
+Hungary,HUN,2019,Local Elections (minority self-government),Bulgarian (settlement),,34,34,1.0,1682,True
+Hungary,HUN,2019,Local Elections (minority self-government),Croatian (settlement),,114,114,1.0,25866,True
+Hungary,HUN,2019,Local Elections (minority self-government),German (settlement),,406,406,1.0,133684,True
+Hungary,HUN,2019,Local Elections (minority self-government),Greek (settlement),,30,30,1.0,3628,True
+Hungary,HUN,2019,Local Elections (minority self-government),Polish (settlement),,41,41,1.0,4330,True
+Hungary,HUN,2019,Local Elections (minority self-government),Roma (settlement),,1208,1208,1.0,359316,True
+Hungary,HUN,2019,Local Elections (minority self-government),Romanian (settlement),,69,69,1.0,16313,True
+Hungary,HUN,2019,Local Elections (minority self-government),Rusyn (settlement),,40,40,1.0,6797,True
+Hungary,HUN,2019,Local Elections (minority self-government),Serbian (settlement),,45,45,1.0,4322,True
+Hungary,HUN,2019,Local Elections (minority self-government),Slovak (settlement),,112,112,1.0,28820,True
+Hungary,HUN,2019,Local Elections (minority self-government),Slovene (settlement),,10,10,1.0,2216,True
+Hungary,HUN,2019,Local Elections (minority self-government),Ukrainian (settlement),,32,32,1.0,2298,True
 Hungary,HUN,2019,Local Elections (municipal council),Individual list,,5102,5093,0.998,7919904,True
 Hungary,HUN,2019,Local Elections (municipal council),Single-member district,,5172,5164,0.998,2142601,True
 Hungary,HUN,2022,Legislative (unicameral),Individual Constituency,,10243,9910,0.967,5375688,True
@@ -1799,34 +1799,34 @@ Hungary,HUN,2024,Local Elections (Budapest assembly),,,1354,1344,0.993,792292,Tr
 Hungary,HUN,2024,Local Elections (county assembly),,,7033,6980,0.992,2747264,True
 Hungary,HUN,2024,Local Elections (mayor),Mayor of Budapest,,1354,1344,0.993,781767,True
 Hungary,HUN,2024,Local Elections (mayor),,,10101,10028,0.993,4421209,True
-Hungary,HUN,2024,Local Elections (minority self-government),Armenian (settlement),,32,0,0.0,2914,True
-Hungary,HUN,2024,Local Elections (minority self-government),Bulgarian (settlement),,33,0,0.0,1564,True
-Hungary,HUN,2024,Local Elections (minority self-government),Croatian (settlement),,119,48,0.403,27230,True
-Hungary,HUN,2024,Local Elections (minority self-government),German (settlement),,403,165,0.409,135049,True
-Hungary,HUN,2024,Local Elections (minority self-government),Greek (settlement),,38,2,0.053,5342,True
-Hungary,HUN,2024,Local Elections (minority self-government),Polish (settlement),,41,0,0.0,3924,True
-Hungary,HUN,2024,Local Elections (minority self-government),Roma (settlement),,1129,474,0.42,353357,True
-Hungary,HUN,2024,Local Elections (minority self-government),Romanian (settlement),,77,12,0.156,20352,True
-Hungary,HUN,2024,Local Elections (minority self-government),Rusyn (settlement),,51,13,0.255,8587,True
-Hungary,HUN,2024,Local Elections (minority self-government),Serbian (settlement),,46,2,0.043,4685,True
-Hungary,HUN,2024,Local Elections (minority self-government),Slovak (settlement),,115,40,0.348,28652,True
-Hungary,HUN,2024,Local Elections (minority self-government),Slovene (settlement),,11,8,0.727,2298,True
-Hungary,HUN,2024,Local Elections (minority self-government),Ukrainian (settlement),,52,0,0.0,3357,True
+Hungary,HUN,2024,Local Elections (minority self-government),Armenian (settlement),,32,32,1.0,2914,True
+Hungary,HUN,2024,Local Elections (minority self-government),Bulgarian (settlement),,33,33,1.0,1564,True
+Hungary,HUN,2024,Local Elections (minority self-government),Croatian (settlement),,119,119,1.0,27230,True
+Hungary,HUN,2024,Local Elections (minority self-government),German (settlement),,403,403,1.0,135049,True
+Hungary,HUN,2024,Local Elections (minority self-government),Greek (settlement),,38,38,1.0,5342,True
+Hungary,HUN,2024,Local Elections (minority self-government),Polish (settlement),,41,41,1.0,3924,True
+Hungary,HUN,2024,Local Elections (minority self-government),Roma (settlement),,1129,1129,1.0,353357,True
+Hungary,HUN,2024,Local Elections (minority self-government),Romanian (settlement),,77,77,1.0,20352,True
+Hungary,HUN,2024,Local Elections (minority self-government),Rusyn (settlement),,51,51,1.0,8587,True
+Hungary,HUN,2024,Local Elections (minority self-government),Serbian (settlement),,46,46,1.0,4685,True
+Hungary,HUN,2024,Local Elections (minority self-government),Slovak (settlement),,115,115,1.0,28652,True
+Hungary,HUN,2024,Local Elections (minority self-government),Slovene (settlement),,11,11,1.0,2298,True
+Hungary,HUN,2024,Local Elections (minority self-government),Ukrainian (settlement),,52,52,1.0,3357,True
 Hungary,HUN,2024,Local Elections (municipal council),Individual list,,5114,5085,0.994,8807243,True
 Hungary,HUN,2024,Local Elections (municipal council),Single-member district,,4986,4942,0.991,2583027,True
 Hungary,HUN,2025,Local Elections (mayor),By-election,,10,10,1.0,3233,True
-Hungary,HUN,2025,Local Elections (minority self-government),By-election: Roma (settlement),,1,0,0.0,73,True
-Hungary,HUN,2025,Local Elections (minority self-government),By-election: Romanian (settlement),,1,0,0.0,85,True
+Hungary,HUN,2025,Local Elections (minority self-government),By-election: Roma (settlement),,1,1,1.0,73,True
+Hungary,HUN,2025,Local Elections (minority self-government),By-election: Romanian (settlement),,1,1,1.0,85,True
 Hungary,HUN,2025,Local Elections (municipal council),By-election: individual list,,9,9,1.0,14117,True
 Hungary,HUN,2025,Local Elections (municipal council),By-election: single-member district,,4,4,1.0,943,True
 Hungary,HUN,2026,Legislative (unicameral),Individual Constituency,,10022,9696,0.967,6032396,True
 Hungary,HUN,2026,Legislative (unicameral),National List,,10022,9696,0.967,5989267,True
-Hungary,HUN,2026,Local Elections (mayor),By-election,,129,126,0.977,39486,True
-Hungary,HUN,2026,Local Elections (minority self-government),By-election: German (settlement),,3,2,0.667,181,True
-Hungary,HUN,2026,Local Elections (minority self-government),By-election: Roma (settlement),,7,4,0.571,569,True
-Hungary,HUN,2026,Local Elections (minority self-government),By-election: Serbian (settlement),,1,0,0.0,38,True
-Hungary,HUN,2026,Local Elections (minority self-government),By-election: Ukrainian (settlement),,1,0,0.0,21,True
-Hungary,HUN,2026,Local Elections (municipal council),By-election: individual list,,63,62,0.984,86606,True
+Hungary,HUN,2026,Local Elections (mayor),By-election,,129,127,0.984,39486,True
+Hungary,HUN,2026,Local Elections (minority self-government),By-election: German (settlement),,3,3,1.0,181,True
+Hungary,HUN,2026,Local Elections (minority self-government),By-election: Roma (settlement),,7,7,1.0,569,True
+Hungary,HUN,2026,Local Elections (minority self-government),By-election: Serbian (settlement),,1,1,1.0,38,True
+Hungary,HUN,2026,Local Elections (minority self-government),By-election: Ukrainian (settlement),,1,1,1.0,21,True
+Hungary,HUN,2026,Local Elections (municipal council),By-election: individual list,,63,63,1.0,86606,True
 Hungary,HUN,2026,Local Elections (municipal council),By-election: single-member district,,50,50,1.0,13925,True
 Iceland,ISL,1952,Presidential,,,8,0,0.0,68224,False
 Iceland,ISL,1959,Legislative (unicameral),,,8,8,1.0,85095,True
@@ -1845,13 +1845,13 @@ Iceland,ISL,1991,Legislative (unicameral),,,8,8,1.0,157769,True
 Iceland,ISL,1995,Legislative (unicameral),,,8,8,1.0,165043,True
 Iceland,ISL,1996,Presidential,,,8,0,0.0,165233,False
 Iceland,ISL,1999,Legislative (unicameral),,,8,8,1.0,165727,True
-Iceland,ISL,2002,Local Elections (municipal council),,,59,0,0.0,162393,False
+Iceland,ISL,2002,Local Elections (municipal council),,,59,57,0.966,162393,True
 Iceland,ISL,2003,Legislative (unicameral),,,6,6,1.0,183172,True
 Iceland,ISL,2004,Presidential,,,6,6,1.0,105913,True
-Iceland,ISL,2006,Local Elections (municipal council),,,58,0,0.0,163967,False
+Iceland,ISL,2006,Local Elections (municipal council),,,58,57,0.983,163967,True
 Iceland,ISL,2007,Legislative (unicameral),,,6,6,1.0,182169,True
 Iceland,ISL,2009,Legislative (unicameral),,,6,6,1.0,187183,True
-Iceland,ISL,2010,Local Elections (municipal council),,,54,0,0.0,153062,True
+Iceland,ISL,2010,Local Elections (municipal council),,,54,53,0.981,153062,True
 Iceland,ISL,2010,Referendum,Icesave I (Act 1/2010),,6,6,1.0,136991,True
 Iceland,ISL,2011,Referendum,Icesave II (Act 13/2011),,6,6,1.0,172669,True
 Iceland,ISL,2012,Presidential,,,6,6,1.0,159207,True
@@ -1862,14 +1862,14 @@ Iceland,ISL,2012,Referendum,Question 4: more personal votes for individual candi
 Iceland,ISL,2012,Referendum,Question 5: equal weight of votes across the country,,6,6,1.0,100243,True
 Iceland,ISL,2012,Referendum,Question 6: referendums on demand of part of the electorate,,6,6,1.0,99073,True
 Iceland,ISL,2013,Legislative (unicameral),,,6,6,1.0,189023,True
-Iceland,ISL,2014,Local Elections (municipal council),,,53,0,0.0,150157,False
+Iceland,ISL,2014,Local Elections (municipal council),,,53,53,1.0,150157,True
 Iceland,ISL,2016,Legislative (unicameral),,,6,6,1.0,189648,True
 Iceland,ISL,2016,Presidential,,,6,6,1.0,182608,True
 Iceland,ISL,2017,Legislative (unicameral),,,6,6,1.0,196259,True
-Iceland,ISL,2018,Local Elections (municipal council),,,55,0,0.0,160739,False
+Iceland,ISL,2018,Local Elections (municipal council),,,55,54,0.982,160739,True
 Iceland,ISL,2020,Presidential,,,6,6,1.0,163710,True
 Iceland,ISL,2021,Legislative (unicameral),,,6,6,1.0,199730,True
-Iceland,ISL,2022,Local Elections (municipal council),,,49,0,0.0,167506,False
+Iceland,ISL,2022,Local Elections (municipal council),,,49,49,1.0,167506,True
 Iceland,ISL,2024,Presidential,,,6,6,1.0,214320,True
 India,IND,2019,Legislative (lower house),,,1020771,658611,0.645,590763995,True
 India,IND,2019,Regional Parliament,,,34283,19651,0.573,21235611,True
@@ -1932,50 +1932,50 @@ Israel,ISR,2021,Legislative (unicameral),Double Envelope Voting,,799,0,0.0,42161
 Israel,ISR,2021,Legislative (unicameral),,,12127,11970,0.987,3988433,True
 Israel,ISR,2022,Legislative (unicameral),Double Envelope Voting,,838,0,0.0,458714,True
 Israel,ISR,2022,Legislative (unicameral),,,11707,9999,0.854,4306028,True
-Italy,ITA,1948,Legislative (lower house),Proportional,,7658,0,0.0,26184159,False
-Italy,ITA,1948,Legislative (upper house),,,7400,0,0.0,22228781,False
-Italy,ITA,1953,Legislative (lower house),Proportional,,7849,0,0.0,27091326,False
-Italy,ITA,1953,Legislative (upper house),,,7882,0,0.0,24233614,False
-Italy,ITA,1958,Legislative (lower house),Proportional,,7983,0,0.0,29558300,False
-Italy,ITA,1958,Legislative (upper house),,,7994,0,0.0,26150489,False
-Italy,ITA,1963,Legislative (lower house),Proportional,,8037,0,0.0,30751940,False
-Italy,ITA,1963,Legislative (upper house),,,8043,0,0.0,27469175,False
-Italy,ITA,1964,Local Elections (municipal council),,,6738,0,0.0,23756234,False
-Italy,ITA,1968,Legislative (lower house),Proportional,,8055,0,0.0,31800100,False
-Italy,ITA,1968,Legislative (upper house),,,8059,0,0.0,28590608,False
-Italy,ITA,1970,Local Elections (municipal council),,,6631,0,0.0,24320585,False
-Italy,ITA,1970,Regional Elections (regional council),,,6683,0,0.0,27231084,False
-Italy,ITA,1972,Legislative (lower house),Proportional,,8055,0,0.0,33404397,False
-Italy,ITA,1972,Legislative (upper house),,,8052,0,0.0,30108447,False
-Italy,ITA,1974,Referendum,Question 1: repeal of the divorce law,,8059,0,0.0,32296041,False
-Italy,ITA,1975,Local Elections (municipal council),,,6341,0,0.0,25954531,False
-Italy,ITA,1975,Regional Elections (regional council),,,6691,0,0.0,30335233,False
-Italy,ITA,1976,Legislative (lower house),Proportional,,8065,0,0.0,36717719,False
-Italy,ITA,1976,Legislative (upper house),,,8065,0,0.0,31433636,False
-Italy,ITA,1978,Referendum,Question 1: repeal of the Reale public-order law,,8072,0,0.0,31426979,False
-Italy,ITA,1978,Referendum,Question 2: repeal of public funding of parties,,8073,0,0.0,31402937,False
-Italy,ITA,1979,European Parliament,,,8073,0,0.0,34858850,False
-Italy,ITA,1979,Legislative (lower house),Proportional,,8080,0,0.0,36666712,False
-Italy,ITA,1979,Legislative (upper house),,,8074,0,0.0,31322430,False
-Italy,ITA,1980,Local Elections (municipal council),,,6575,0,0.0,26076554,False
-Italy,ITA,1980,Regional Elections (regional council),,,6699,0,0.0,30335350,False
-Italy,ITA,1981,Referendum,Question 1: repeal of the Cossiga public-order law,,8085,0,0.0,31161986,False
-Italy,ITA,1981,Referendum,Question 2: abolition of life imprisonment,,8085,0,0.0,31442102,False
-Italy,ITA,1981,Referendum,Question 3: repeal of gun-licence rules,,8085,0,0.0,31439676,False
-Italy,ITA,1981,Referendum,"Question 4: abortion law, Radical Party proposal (liberalise)",,8085,0,0.0,30977180,False
-Italy,ITA,1981,Referendum,"Question 5: abortion law, Movement for Life proposal (restrict)",,8085,0,0.0,31646248,False
-Italy,ITA,1983,Legislative (lower house),Proportional,,8088,0,0.0,36902772,False
-Italy,ITA,1983,Legislative (upper house),,,8090,0,0.0,31100297,False
-Italy,ITA,1984,European Parliament,,,8088,0,0.0,34910868,False
-Italy,ITA,1985,Local Elections (municipal council),,,6558,0,0.0,29535429,False
-Italy,ITA,1985,Referendum,Question 1: repeal of the cut to wage indexation (scala mobile),,8090,0,0.0,33841192,False
-Italy,ITA,1985,Regional Elections (regional council),,,6700,0,0.0,32054569,False
-Italy,ITA,1987,Legislative (lower house),Proportional,,8093,0,0.0,38585251,False
-Italy,ITA,1987,Legislative (upper house),,,8094,0,0.0,32408390,False
-Italy,ITA,1989,European Parliament,,,8093,0,0.0,34626979,False
-Italy,ITA,1989,Local Elections (municipal council),,,255,0,0.0,3429071,False
-Italy,ITA,1990,Local Elections (municipal council),,,6357,0,0.0,26673297,False
-Italy,ITA,1990,Regional Elections (regional council),,,6700,0,0.0,31906052,False
+Italy,ITA,1948,Legislative (lower house),Proportional,,7658,7570,0.989,26184159,True
+Italy,ITA,1948,Legislative (upper house),,,7400,7332,0.991,22228781,True
+Italy,ITA,1953,Legislative (lower house),Proportional,,7849,7784,0.992,27091326,True
+Italy,ITA,1953,Legislative (upper house),,,7882,7781,0.987,24233614,True
+Italy,ITA,1958,Legislative (lower house),Proportional,,7983,7928,0.993,29558300,True
+Italy,ITA,1958,Legislative (upper house),,,7994,7937,0.993,26150489,True
+Italy,ITA,1963,Legislative (lower house),Proportional,,8037,7990,0.994,30751940,True
+Italy,ITA,1963,Legislative (upper house),,,8043,7994,0.994,27469175,True
+Italy,ITA,1964,Local Elections (municipal council),,,6738,6709,0.996,23756234,True
+Italy,ITA,1968,Legislative (lower house),Proportional,,8055,8013,0.995,31800100,True
+Italy,ITA,1968,Legislative (upper house),,,8059,8020,0.995,28590608,True
+Italy,ITA,1970,Local Elections (municipal council),,,6631,6606,0.996,24320585,True
+Italy,ITA,1970,Regional Elections (regional council),,,6683,6677,0.999,27231084,True
+Italy,ITA,1972,Legislative (lower house),Proportional,,8055,8027,0.997,33404397,True
+Italy,ITA,1972,Legislative (upper house),,,8052,8028,0.997,30108447,True
+Italy,ITA,1974,Referendum,Question 1: repeal of the divorce law,,8059,8033,0.997,32296041,True
+Italy,ITA,1975,Local Elections (municipal council),,,6341,6324,0.997,25954531,True
+Italy,ITA,1975,Regional Elections (regional council),,,6691,6686,0.999,30335233,True
+Italy,ITA,1976,Legislative (lower house),Proportional,,8065,8047,0.998,36717719,True
+Italy,ITA,1976,Legislative (upper house),,,8065,8048,0.998,31433636,True
+Italy,ITA,1978,Referendum,Question 1: repeal of the Reale public-order law,,8072,8057,0.998,31426979,True
+Italy,ITA,1978,Referendum,Question 2: repeal of public funding of parties,,8073,8058,0.998,31402937,True
+Italy,ITA,1979,European Parliament,,,8073,8062,0.999,34858850,True
+Italy,ITA,1979,Legislative (lower house),Proportional,,8080,8066,0.998,36666712,True
+Italy,ITA,1979,Legislative (upper house),,,8074,8061,0.998,31322430,True
+Italy,ITA,1980,Local Elections (municipal council),,,6575,6565,0.998,26076554,True
+Italy,ITA,1980,Regional Elections (regional council),,,6699,6695,0.999,30335350,True
+Italy,ITA,1981,Referendum,Question 1: repeal of the Cossiga public-order law,,8085,8071,0.998,31161986,True
+Italy,ITA,1981,Referendum,Question 2: abolition of life imprisonment,,8085,8071,0.998,31442102,True
+Italy,ITA,1981,Referendum,Question 3: repeal of gun-licence rules,,8085,8071,0.998,31439676,True
+Italy,ITA,1981,Referendum,"Question 4: abortion law, Radical Party proposal (liberalise)",,8085,8071,0.998,30977180,True
+Italy,ITA,1981,Referendum,"Question 5: abortion law, Movement for Life proposal (restrict)",,8085,8071,0.998,31646248,True
+Italy,ITA,1983,Legislative (lower house),Proportional,,8088,8076,0.999,36902772,True
+Italy,ITA,1983,Legislative (upper house),,,8090,8079,0.999,31100297,True
+Italy,ITA,1984,European Parliament,,,8088,8077,0.999,34910868,True
+Italy,ITA,1985,Local Elections (municipal council),,,6558,6552,0.999,29535429,True
+Italy,ITA,1985,Referendum,Question 1: repeal of the cut to wage indexation (scala mobile),,8090,8081,0.999,33841192,True
+Italy,ITA,1985,Regional Elections (regional council),,,6700,6696,0.999,32054569,True
+Italy,ITA,1987,Legislative (lower house),Proportional,,8093,8084,0.999,38585251,True
+Italy,ITA,1987,Legislative (upper house),,,8094,8086,0.999,32408390,True
+Italy,ITA,1989,European Parliament,,,8093,8090,1.0,34626979,True
+Italy,ITA,1989,Local Elections (municipal council),,,255,255,1.0,3429071,True
+Italy,ITA,1990,Local Elections (municipal council),,,6357,6352,0.999,26673297,True
+Italy,ITA,1990,Regional Elections (regional council),,,6700,6696,0.999,31906052,True
 Italy,ITA,1991,Local Elections (municipal council),,,139,139,1.0,706628,True
 Italy,ITA,1992,Legislative (lower house),Proportional,,8101,8096,0.999,39241378,True
 Italy,ITA,1992,Legislative (upper house),,,8104,0,0.0,33233188,True
@@ -1998,9 +1998,9 @@ Italy,ITA,1995,Regional Elections (regional council),,,6705,6691,0.998,26285772,
 Italy,ITA,1996,Legislative (lower house),First Past the Post,,8189,8166,0.997,37305013,True
 Italy,ITA,1996,Legislative (lower house),Proportional,,8117,8094,0.997,37494985,True
 Italy,ITA,1996,Legislative (upper house),First Past the Post,,8112,8090,0.997,32632894,True
-Italy,ITA,1996,Local Elections (mayor),First Round,1,281,125,0.445,1767034,True
-Italy,ITA,1996,Local Elections (mayor),Second Round,2,36,11,0.306,718995,True
-Italy,ITA,1996,Local Elections (municipal council),,,50,17,0.34,1048357,True
+Italy,ITA,1996,Local Elections (mayor),First Round,1,281,281,1.0,1767034,True
+Italy,ITA,1996,Local Elections (mayor),Second Round,2,36,36,1.0,718995,True
+Italy,ITA,1996,Local Elections (municipal council),,,50,50,1.0,1048357,True
 Italy,ITA,1997,Local Elections (mayor),First Round,1,1703,1700,0.998,13221291,True
 Italy,ITA,1997,Local Elections (mayor),Second Round,2,146,146,1.0,4064651,True
 Italy,ITA,1997,Local Elections (municipal council),,,360,360,1.0,8545034,True
@@ -2414,14 +2414,14 @@ Lithuania,LTU,2020,Legislative (unicameral),Constituency,2,1914,1862,0.973,88774
 Lithuania,LTU,2020,Legislative (unicameral),Proportional,,1989,1937,0.974,1133561,True
 Lithuania,LTU,2021,Local Elections (mayor),By-election: First Round,1,95,86,0.905,28392,True
 Lithuania,LTU,2021,Local Elections (mayor),By-election: Second Round,2,95,86,0.905,27655,True
-Lithuania,LTU,2023,Legislative (unicameral),By-election: First Round,1,60,0,0.0,9280,False
-Lithuania,LTU,2023,Legislative (unicameral),By-election: Second Round,2,60,0,0.0,8814,False
-Lithuania,LTU,2023,Local Elections (mayor),By-election: First Round,1,24,0,0.0,6628,False
-Lithuania,LTU,2023,Local Elections (mayor),By-election: Second Round,2,24,0,0.0,6554,False
-Lithuania,LTU,2023,Local Elections (mayor),First Round,1,1927,0,0.0,1144577,False
-Lithuania,LTU,2023,Local Elections (mayor),Second Round,2,1181,0,0.0,643313,False
-Lithuania,LTU,2023,Local Elections (mayor),Second Round (repeat vote),2,16,0,0.0,8059,False
-Lithuania,LTU,2023,Local Elections (municipal council),,,1927,0,0.0,1125658,False
+Lithuania,LTU,2023,Legislative (unicameral),By-election: First Round,1,60,60,1.0,9280,True
+Lithuania,LTU,2023,Legislative (unicameral),By-election: Second Round,2,60,60,1.0,8814,True
+Lithuania,LTU,2023,Local Elections (mayor),By-election: First Round,1,24,24,1.0,6628,True
+Lithuania,LTU,2023,Local Elections (mayor),By-election: Second Round,2,24,24,1.0,6554,True
+Lithuania,LTU,2023,Local Elections (mayor),First Round,1,1927,1924,0.998,1144577,True
+Lithuania,LTU,2023,Local Elections (mayor),Second Round,2,1181,1179,0.998,643313,True
+Lithuania,LTU,2023,Local Elections (mayor),Second Round (repeat vote),2,16,16,1.0,8059,True
+Lithuania,LTU,2023,Local Elections (municipal council),,,1927,1924,0.998,1125658,True
 Lithuania,LTU,2024,European Parliament,,,1947,1894,0.973,678319,True
 Lithuania,LTU,2024,Legislative (unicameral),Constituency,1,1947,1894,0.973,1197729,True
 Lithuania,LTU,2024,Legislative (unicameral),Constituency,2,1685,1632,0.969,846865,True
@@ -2506,24 +2506,24 @@ Malaysia,MYS,2022,Regional Parliament,Postponed poll (2022-12-07),,55,52,0.945,1
 Malaysia,MYS,2022,Regional Parliament,,,10745,10544,0.981,3729661,True
 Maldives,MDV,2024,Legislative (unicameral),Abroad,,125,0,0.0,361,True
 Maldives,MDV,2024,Legislative (unicameral),,,8811,8811,1.0,212618,True
-Malta,MLT,2003,Legislative (lower house),,,13,0,0.0,282213,False
-Malta,MLT,2003,Local Elections (municipal council),,,23,0,0.0,99781,False
-Malta,MLT,2004,Local Elections (municipal council),,,22,0,0.0,77979,False
-Malta,MLT,2005,Local Elections (municipal council),,,21,0,0.0,50232,False
-Malta,MLT,2006,Local Elections (municipal council),,,23,0,0.0,79299,False
-Malta,MLT,2007,Local Elections (municipal council),,,22,0,0.0,67282,False
-Malta,MLT,2008,Legislative (lower house),,,13,0,0.0,290799,False
-Malta,MLT,2008,Local Elections (municipal council),By-election,,1,0,0.0,975,False
-Malta,MLT,2008,Local Elections (municipal council),,,23,0,0.0,81397,False
-Malta,MLT,2009,Local Elections (municipal council),,,23,0,0.0,98140,False
-Malta,MLT,2012,Local Elections (municipal council),,,35,0,0.0,110917,False
-Malta,MLT,2013,Legislative (lower house),,,13,0,0.0,305556,False
-Malta,MLT,2013,Local Elections (municipal council),,,33,0,0.0,152824,False
-Malta,MLT,2015,Local Elections (municipal council),,,34,0,0.0,126350,False
+Malta,MLT,2003,Legislative (lower house),,,13,0,0.0,282213,True
+Malta,MLT,2003,Local Elections (municipal council),,,23,23,1.0,99781,True
+Malta,MLT,2004,Local Elections (municipal council),,,22,22,1.0,77979,True
+Malta,MLT,2005,Local Elections (municipal council),,,21,21,1.0,50232,True
+Malta,MLT,2006,Local Elections (municipal council),,,23,23,1.0,79299,True
+Malta,MLT,2007,Local Elections (municipal council),,,22,22,1.0,67282,True
+Malta,MLT,2008,Legislative (lower house),,,13,0,0.0,290799,True
+Malta,MLT,2008,Local Elections (municipal council),By-election,,1,1,1.0,975,True
+Malta,MLT,2008,Local Elections (municipal council),,,23,23,1.0,81397,True
+Malta,MLT,2009,Local Elections (municipal council),,,23,23,1.0,98140,True
+Malta,MLT,2012,Local Elections (municipal council),,,35,35,1.0,110917,True
+Malta,MLT,2013,Legislative (lower house),,,13,0,0.0,305556,True
+Malta,MLT,2013,Local Elections (municipal council),,,33,33,1.0,152824,True
+Malta,MLT,2015,Local Elections (municipal council),,,34,34,1.0,126350,True
 Malta,MLT,2017,Legislative (lower house),,,13,0,0.0,310665,False
-Malta,MLT,2019,Local Elections (municipal council),,,67,0,0.0,259651,False
+Malta,MLT,2019,Local Elections (municipal council),,,67,67,1.0,259651,True
 Malta,MLT,2022,Legislative (lower house),,,13,0,0.0,295248,False
-Malta,MLT,2024,Local Elections (municipal council),,,67,0,0.0,258615,False
+Malta,MLT,2024,Local Elections (municipal council),,,67,67,1.0,258615,True
 Malta,MLT,2026,Legislative (lower house),,,13,0,0.0,306036,False
 Mauritania,MRT,2024,Presidential,Abroad,,52,0,0.0,14217,True
 Mauritania,MRT,2024,Presidential,,,4451,4451,1.0,974612,True
@@ -2676,7 +2676,7 @@ Netherlands,NLD,2013,Local Elections (municipal council),By-election,,201,198,0.
 Netherlands,NLD,2014,European Parliament,,,9356,9095,0.972,4752226,True
 Netherlands,NLD,2014,Local Elections (municipal council),By-election,,297,270,0.909,178116,True
 Netherlands,NLD,2014,Local Elections (municipal council),,,9036,8824,0.977,6654214,True
-Netherlands,NLD,2015,Local Elections (municipal council),By-election,,50,30,0.6,32076,True
+Netherlands,NLD,2015,Local Elections (municipal council),By-election,,50,50,1.0,32076,True
 Netherlands,NLD,2015,Regional Elections (provincial council),,,9269,8972,0.968,6062758,True
 Netherlands,NLD,2015,Regional Elections (water board),,,8873,8578,0.967,5383340,True
 Netherlands,NLD,2016,Local Elections (municipal council),By-election,,43,42,0.977,25883,True
@@ -2689,9 +2689,9 @@ Netherlands,NLD,2018,Referendum,Question: Intelligence and Security Services Act
 Netherlands,NLD,2019,European Parliament,,,9278,9215,0.993,5496006,True
 Netherlands,NLD,2019,Regional Elections (provincial council),,,9331,9257,0.992,7277068,True
 Netherlands,NLD,2019,Regional Elections (water board),,,9361,9278,0.991,6954205,True
-Netherlands,NLD,2020,Local Elections (municipal council),By-election,,90,76,0.844,53179,True
+Netherlands,NLD,2020,Local Elections (municipal council),By-election,,90,86,0.956,53179,True
 Netherlands,NLD,2021,Legislative (lower house),,,13827,13403,0.969,10422851,True
-Netherlands,NLD,2021,Local Elections (municipal council),By-election,,241,207,0.859,105293,True
+Netherlands,NLD,2021,Local Elections (municipal council),By-election,,241,231,0.959,105293,True
 Netherlands,NLD,2022,Local Elections (municipal council),By-election,,36,36,1.0,23182,True
 Netherlands,NLD,2022,Local Elections (municipal council),,,12596,12298,0.976,6897079,True
 Netherlands,NLD,2023,Legislative (lower house),,,10048,10023,0.998,10432726,True
@@ -2741,7 +2741,7 @@ Nicaragua,NIC,2001,Presidential,,,9453,9453,1.0,2181518,True
 Nigeria,NGA,2019,Legislative (lower house),,,345,345,1.0,26112873,True
 Nigeria,NGA,2019,Regional Parliament,,,390,0,0.0,12286923,True
 North Macedonia,MKD,2016,Legislative (unicameral),,,3478,3475,0.999,1144221,True
-North Macedonia,MKD,2018,Referendum,Question: EU and NATO membership by accepting the Prespa agreement,,3480,0,0.0,645083,False
+North Macedonia,MKD,2018,Referendum,Question: EU and NATO membership by accepting the Prespa agreement,,3480,3480,1.0,645083,True
 North Macedonia,MKD,2020,Legislative (unicameral),,,3566,3348,0.939,912186,True
 North Macedonia,MKD,2021,Local Elections (mayor),First Round,1,3564,3383,0.949,1104717,True
 North Macedonia,MKD,2021,Local Elections (mayor),Second Round,2,2484,2425,0.976,731606,True
@@ -2754,8 +2754,8 @@ North Macedonia,MKD,2024,Presidential,Second Round,2,3587,3471,0.968,812882,True
 Norway,NOR,2001,Legislative (unicameral),,,435,435,1.0,2521820,True
 Norway,NOR,2005,Legislative (unicameral),,,433,433,1.0,2638263,True
 Norway,NOR,2009,Legislative (unicameral),,,655,650,0.992,2682903,True
-Norway,NOR,2011,Local Elections (county council),,,541,425,0.786,1933921,True
-Norway,NOR,2011,Local Elections (municipal council),,,653,425,0.651,2425289,True
+Norway,NOR,2011,Local Elections (county council),,,541,541,1.0,1933921,True
+Norway,NOR,2011,Local Elections (municipal council),,,653,653,1.0,2425289,True
 Norway,NOR,2013,Legislative (unicameral),,,648,642,0.991,2836029,True
 Norway,NOR,2013,Sami Parliament,,,7,0,0.0,9919,True
 Norway,NOR,2015,Local Elections (county council),,,1608,1409,0.876,1887779,True
@@ -5991,23 +5991,23 @@ Poland,POL,1993,Legislative (lower house),,,22482,22359,0.995,13796227,True
 Poland,POL,1993,Legislative (upper house),,,22482,22298,0.992,27263952,True
 Poland,POL,1995,Presidential,First Round,1,22750,22718,0.999,17872350,True
 Poland,POL,1995,Presidential,Second Round,2,22472,22466,1.0,18762615,True
-Poland,POL,1996,Referendum,State property: Question 1,,22459,0,0.0,8876924,False
-Poland,POL,1996,Referendum,State property: Question 2,,22459,0,0.0,8868294,False
-Poland,POL,1996,Referendum,State property: Question 3,,22459,0,0.0,8574126,False
-Poland,POL,1996,Referendum,State property: Question 4,,22459,0,0.0,8785258,False
-Poland,POL,1996,Referendum,Universal enfranchisement,,22459,0,0.0,8923326,False
+Poland,POL,1996,Referendum,State property: Question 1,,22459,20934,0.932,8876924,True
+Poland,POL,1996,Referendum,State property: Question 2,,22459,20934,0.932,8868294,True
+Poland,POL,1996,Referendum,State property: Question 3,,22459,20934,0.932,8574126,True
+Poland,POL,1996,Referendum,State property: Question 4,,22459,20934,0.932,8785258,True
+Poland,POL,1996,Referendum,Universal enfranchisement,,22459,20934,0.932,8923326,True
 Poland,POL,1997,Legislative (lower house),,,23074,22922,0.993,13088231,True
-Poland,POL,1997,Legislative (upper house),,,23074,22727,0.985,25935449,True
-Poland,POL,1997,Referendum,Constitution,,22792,0,0.0,11967134,True
-Poland,POL,1998,Local Elections (regional council),,,23756,0,0.0,11723207,False
+Poland,POL,1997,Legislative (upper house),,,23074,22876,0.991,25935449,True
+Poland,POL,1997,Referendum,Constitution,,22792,21011,0.922,11967134,True
+Poland,POL,1998,Local Elections (regional council),,,23756,23731,0.999,11723207,True
 Poland,POL,2000,Presidential,First Round,1,24681,24512,0.993,17598919,True
 Poland,POL,2001,Legislative (lower house),,,24827,24661,0.993,13017929,True
-Poland,POL,2001,Legislative (upper house),,,24827,24585,0.99,27040942,True
-Poland,POL,2002,Local Elections (mayor),First Round,1,24469,0,0.0,12731160,False
-Poland,POL,2002,Local Elections (mayor),Second Round,2,15883,0,0.0,7155822,False
-Poland,POL,2002,Local Elections (regional council),,,24469,0,0.0,11165501,False
-Poland,POL,2003,Referendum,EU accession,,25165,0,0.0,17452624,False
-Poland,POL,2004,European Parliament,,,2481,0,0.0,6091531,True
+Poland,POL,2001,Legislative (upper house),,,24827,24621,0.992,27040942,True
+Poland,POL,2002,Local Elections (mayor),First Round,1,24469,24464,1.0,12731160,True
+Poland,POL,2002,Local Elections (mayor),Second Round,2,15883,15878,1.0,7155822,True
+Poland,POL,2002,Local Elections (regional council),,,24469,24464,1.0,11165501,True
+Poland,POL,2003,Referendum,EU accession,,25165,24980,0.993,17452624,True
+Poland,POL,2004,European Parliament,,,2481,2456,0.99,6091531,True
 Poland,POL,2005,Legislative (lower house),,,25165,25002,0.994,11804676,True
 Poland,POL,2005,Presidential,First Round,1,25167,25003,0.993,14946689,True
 Poland,POL,2005,Presidential,Second Round,2,25166,25002,0.993,15279787,True
@@ -6015,17 +6015,17 @@ Poland,POL,2006,Local Elections (mayor),First Round,1,25151,24971,0.993,13601035
 Poland,POL,2006,Local Elections (mayor),Second Round,2,11566,11503,0.995,5809167,True
 Poland,POL,2006,Local Elections (regional council),,,25155,24975,0.993,12091871,True
 Poland,POL,2007,Legislative (lower house),,,25476,25269,0.992,16142202,True
-Poland,POL,2007,Legislative (upper house),,,25476,25203,0.989,32535656,True
-Poland,POL,2009,European Parliament,,,2498,0,0.0,7364763,True
-Poland,POL,2010,Local Elections (county council),,,18740,0,0.0,9457268,True
-Poland,POL,2010,Local Elections (mayor),First Round,1,25464,0,0.0,14242229,True
-Poland,POL,2010,Local Elections (mayor),Second Round,2,9758,0,0.0,4261934,True
+Poland,POL,2007,Legislative (upper house),,,25476,25210,0.99,32535656,True
+Poland,POL,2009,European Parliament,,,2498,2495,0.999,7364763,True
+Poland,POL,2010,Local Elections (county council),,,18740,18740,1.0,9457268,True
+Poland,POL,2010,Local Elections (mayor),First Round,1,25464,25464,1.0,14242229,True
+Poland,POL,2010,Local Elections (mayor),Second Round,2,9758,9758,1.0,4261934,True
 Poland,POL,2010,Local Elections (municipal council),,,6724,6699,0.996,4022079,True
-Poland,POL,2010,Local Elections (regional council),,,25464,0,0.0,12721376,True
+Poland,POL,2010,Local Elections (regional council),,,25464,25464,1.0,12721376,True
 Poland,POL,2010,Presidential,First Round,1,25774,25510,0.99,16806170,True
 Poland,POL,2010,Presidential,Second Round,2,25773,25509,0.99,16853021,True
 Poland,POL,2011,Legislative (lower house),,,25993,25724,0.99,14369503,True
-Poland,POL,2011,Legislative (upper house),,,25982,25628,0.986,14529289,True
+Poland,POL,2011,Legislative (upper house),,,25982,25631,0.986,14529289,True
 Poland,POL,2014,European Parliament,,,27664,27324,0.988,7069485,True
 Poland,POL,2014,Local Elections (municipal council),Warsaw district council,,886,867,0.979,599466,True
 Poland,POL,2014,Local Elections (municipal council),,,6774,6663,0.984,3751945,True
@@ -6044,7 +6044,7 @@ Poland,POL,2018,Local Elections (municipal council),,,26336,26245,0.997,15617257
 Poland,POL,2018,Local Elections (regional council),,,26983,26888,0.996,15433536,True
 Poland,POL,2019,European Parliament,,,27285,27053,0.991,13647311,True
 Poland,POL,2019,Legislative (lower house),,,27415,27095,0.988,18469909,True
-Poland,POL,2019,Legislative (upper house),,,27409,27011,0.985,18200552,True
+Poland,POL,2019,Legislative (upper house),,,27409,27016,0.986,18200552,True
 Poland,POL,2020,Presidential,First Round,1,27225,27059,0.994,19425034,True
 Poland,POL,2020,Presidential,Second Round,2,27227,27058,0.994,20458480,True
 Poland,POL,2023,Legislative (lower house),,,31497,31077,0.987,21596382,True
@@ -6166,14 +6166,14 @@ Portugal,PRT,2026,Presidential,First Round,1,3259,3259,1.0,5570922,True
 Portugal,PRT,2026,Presidential,Second Round,2,3259,3259,1.0,5161381,True
 Romania,ROU,2014,Presidential,First Round,1,18847,18469,0.98,9485340,True
 Romania,ROU,2014,Presidential,Second Round,2,18847,18469,0.98,11553152,True
-Romania,ROU,2016,Legislative (lower house),,,19043,0,0.0,6963696,False
-Romania,ROU,2016,Legislative (upper house),,,19043,0,0.0,7048914,False
-Romania,ROU,2016,Local Elections (county council),,,17364,0,0.0,7690221,False
-Romania,ROU,2016,Local Elections (mayor),General Mayor,,1252,0,0.0,573775,False
-Romania,ROU,2016,Local Elections (mayor),Second Round,2,2,0,0.0,2700,False
-Romania,ROU,2016,Local Elections (mayor),,,4432,0,0.0,8525136,False
-Romania,ROU,2016,Local Elections (municipal council),General Council,,1252,0,0.0,566390,False
-Romania,ROU,2016,Local Elections (municipal council),,,4432,0,0.0,8369531,False
+Romania,ROU,2016,Legislative (lower house),,,19043,18626,0.978,6963696,True
+Romania,ROU,2016,Legislative (upper house),,,19043,18626,0.978,7048914,True
+Romania,ROU,2016,Local Elections (county council),,,17364,17364,1.0,7690221,True
+Romania,ROU,2016,Local Elections (mayor),General Mayor,,1252,1252,1.0,573775,True
+Romania,ROU,2016,Local Elections (mayor),Second Round,2,2,2,1.0,2700,True
+Romania,ROU,2016,Local Elections (mayor),,,4432,4432,1.0,8525136,True
+Romania,ROU,2016,Local Elections (municipal council),General Council,,1252,1252,1.0,566390,True
+Romania,ROU,2016,Local Elections (municipal council),,,4432,4432,1.0,8369531,True
 Romania,ROU,2018,Referendum,Constitutional revision: marriage between a man and a woman,,19040,17546,0.922,3781144,True
 Romania,ROU,2019,European Parliament,,,19171,18388,0.959,9069822,True
 Romania,ROU,2019,Presidential,First Round,1,19583,18122,0.925,9193341,True
@@ -6264,27 +6264,27 @@ Saint Lucia,LCA,2021,Legislative,,,110,110,1.0,87035,True
 Saint Lucia,LCA,2025,Legislative,,,110,110,1.0,87602,True
 Samoa,WSM,2025,Legislative,,,50,50,1.0,89890,True
 Senegal,SEN,2024,Legislative (unicameral),,,10951,9436,0.862,3513031,True
-Serbia,SRB,2000,Legislative (unicameral),,,8170,0,0.0,3660849,False
-Serbia,SRB,2002,Presidential,First Round,1,17245,0,0.0,6426284,False
-Serbia,SRB,2002,Presidential,Second Round,2,8615,0,0.0,2913041,False
-Serbia,SRB,2003,Legislative (unicameral),,,8589,0,0.0,3774802,False
-Serbia,SRB,2003,Presidential,,,8577,0,0.0,2437711,False
-Serbia,SRB,2004,Presidential,First Round,1,8584,0,0.0,3081040,False
-Serbia,SRB,2004,Presidential,Second Round,2,8586,0,0.0,3115596,False
-Serbia,SRB,2007,Legislative (unicameral),,,8464,0,0.0,3967335,False
-Serbia,SRB,2008,Legislative (unicameral),,,8529,0,0.0,4051236,False
-Serbia,SRB,2008,Presidential,First Round,1,8573,0,0.0,4038373,False
-Serbia,SRB,2008,Presidential,Second Round,2,8573,0,0.0,4501622,False
-Serbia,SRB,2012,Legislative (unicameral),,,8391,0,0.0,3739317,False
-Serbia,SRB,2012,Presidential,First Round,1,8391,0,0.0,3733992,False
-Serbia,SRB,2012,Presidential,Second Round,2,8391,0,0.0,3034015,False
-Serbia,SRB,2014,Legislative (unicameral),,,8387,0,0.0,3476716,False
-Serbia,SRB,2016,Legislative (unicameral),,,8364,0,0.0,3667915,False
+Serbia,SRB,2000,Legislative (unicameral),,,8170,7945,0.972,3660849,True
+Serbia,SRB,2002,Presidential,First Round,1,17245,16360,0.949,6426284,True
+Serbia,SRB,2002,Presidential,Second Round,2,8615,7991,0.928,2913041,True
+Serbia,SRB,2003,Legislative (unicameral),,,8589,8339,0.971,3774802,True
+Serbia,SRB,2003,Presidential,,,8577,8329,0.971,2437711,True
+Serbia,SRB,2004,Presidential,First Round,1,8584,8295,0.966,3081040,True
+Serbia,SRB,2004,Presidential,Second Round,2,8586,8297,0.966,3115596,True
+Serbia,SRB,2007,Legislative (unicameral),,,8464,8195,0.968,3967335,True
+Serbia,SRB,2008,Legislative (unicameral),,,8529,8246,0.967,4051236,True
+Serbia,SRB,2008,Presidential,First Round,1,8573,8204,0.957,4038373,True
+Serbia,SRB,2008,Presidential,Second Round,2,8573,8204,0.957,4501622,True
+Serbia,SRB,2012,Legislative (unicameral),,,8391,8234,0.981,3739317,True
+Serbia,SRB,2012,Presidential,First Round,1,8391,8234,0.981,3733992,True
+Serbia,SRB,2012,Presidential,Second Round,2,8391,8234,0.981,3034015,True
+Serbia,SRB,2014,Legislative (unicameral),,,8387,8233,0.982,3476716,True
+Serbia,SRB,2016,Legislative (unicameral),,,8364,8208,0.981,3667915,True
 Serbia,SRB,2017,Presidential,,,8396,8024,0.956,3593636,True
-Serbia,SRB,2020,Legislative (unicameral),,,8433,0,0.0,3100608,False
-Serbia,SRB,2022,Legislative (unicameral),,,8267,0,0.0,3693328,False
-Serbia,SRB,2022,Presidential,,,8267,0,0.0,3707679,False
-Serbia,SRB,2022,Referendum,Confirm the constitutional amendments (judiciary),,8189,0,0.0,1974623,False
+Serbia,SRB,2020,Legislative (unicameral),,,8433,8224,0.975,3100608,True
+Serbia,SRB,2022,Legislative (unicameral),,,8267,8115,0.982,3693328,True
+Serbia,SRB,2022,Presidential,,,8267,8115,0.982,3707679,True
+Serbia,SRB,2022,Referendum,Confirm the constitutional amendments (judiciary),,8189,8150,0.995,1974623,True
 Seychelles,SYC,2020,Legislative (lower house),,,26,25,0.962,64194,True
 Seychelles,SYC,2020,Presidential,,,26,25,0.962,64761,True
 Seychelles,SYC,2025,Legislative (lower house),,,26,25,0.962,62837,True
@@ -6455,33 +6455,33 @@ South Korea,KOR,2012,Legislative (unicameral),Abroad,,251,0,0.0,56102,True
 South Korea,KOR,2012,Legislative (unicameral),Absentee Voting,,811,0,0.0,1542567,True
 South Korea,KOR,2012,Legislative (unicameral),,,23254,23220,0.999,41279101,True
 South Korea,KOR,2012,Local Elections (education superintendent),By-election (2012-04-11),,38,0,0.0,45700,True
-South Korea,KOR,2012,Local Elections (education superintendent),By-election (2012-12-19),,2258,0,0.0,5369955,True
+South Korea,KOR,2012,Local Elections (education superintendent),By-election (2012-12-19),,2258,2163,0.958,5369955,True
 South Korea,KOR,2012,Local Elections (governor),By-election (2012-04-11),,38,0,0.0,46452,True
 South Korea,KOR,2012,Local Elections (governor),By-election (2012-12-19),,904,0,0.0,1894593,True
 South Korea,KOR,2012,Local Elections (mayor),By-election (2012-04-11),,213,0,0.0,260430,True
 South Korea,KOR,2012,Local Elections (mayor),By-election (2012-12-19),,147,0,0.0,266636,True
 South Korea,KOR,2012,Local Elections (municipal council),By-election (2012-04-11),,239,0,0.0,345679,True
-South Korea,KOR,2012,Local Elections (municipal council),By-election (2012-12-19),,261,0,0.0,424041,True
-South Korea,KOR,2012,Local Elections (provincial council),By-election (2012-04-11),,719,0,0.0,1160054,True
+South Korea,KOR,2012,Local Elections (municipal council),By-election (2012-12-19),,261,228,0.874,424041,True
+South Korea,KOR,2012,Local Elections (provincial council),By-election (2012-04-11),,719,636,0.885,1160054,True
 South Korea,KOR,2012,Local Elections (provincial council),By-election (2012-12-19),,41,0,0.0,81285,True
 South Korea,KOR,2012,Presidential,Abroad,,251,0,0.0,157291,True
 South Korea,KOR,2012,Presidential,Absentee Voting,,251,0,0.0,985916,True
 South Korea,KOR,2012,Presidential,,,13542,13520,0.998,29450834,True
-South Korea,KOR,2013,Legislative (unicameral),By-election (2013-04-24),,140,0,0.0,152193,True
+South Korea,KOR,2013,Legislative (unicameral),By-election (2013-04-24),,140,122,0.871,152193,True
 South Korea,KOR,2013,Legislative (unicameral),By-election (2013-10-30),,151,0,0.0,133341,True
 South Korea,KOR,2013,Local Elections (mayor),By-election (2013-04-24),,55,0,0.0,47895,True
 South Korea,KOR,2013,Local Elections (municipal council),By-election (2013-04-24),,54,0,0.0,23462,True
 South Korea,KOR,2013,Local Elections (provincial council),By-election (2013-04-24),,81,0,0.0,46194,True
 South Korea,KOR,2014,Legislative (unicameral),By-election (2014-07-30),,1066,0,0.0,942140,True
 South Korea,KOR,2014,Local Elections (education council),,,78,0,0.0,235439,True
-South Korea,KOR,2014,Local Elections (education superintendent),,,7690,0,0.0,22226675,True
-South Korea,KOR,2014,Local Elections (governor),,,7712,0,0.0,22894001,True
-South Korea,KOR,2014,Local Elections (mayor),,,7492,0,0.0,22431871,True
+South Korea,KOR,2014,Local Elections (education superintendent),,,7690,3051,0.397,22226675,True
+South Korea,KOR,2014,Local Elections (governor),,,7712,3051,0.396,22894001,True
+South Korea,KOR,2014,Local Elections (mayor),,,7492,2967,0.396,22431871,True
 South Korea,KOR,2014,Local Elections (municipal council),By-election (2014-07-30),,20,0,0.0,19207,True
 South Korea,KOR,2014,Local Elections (municipal council),By-election (2014-10-29),,19,0,0.0,12205,True
-South Korea,KOR,2014,Local Elections (municipal council),Proportional,,5991,0,0.0,19591331,True
-South Korea,KOR,2014,Local Elections (municipal council),,,7396,0,0.0,21716630,True
-South Korea,KOR,2014,Local Elections (provincial council),Proportional,,7700,0,0.0,22825155,True
+South Korea,KOR,2014,Local Elections (municipal council),Proportional,,5991,2371,0.396,19591331,True
+South Korea,KOR,2014,Local Elections (municipal council),,,7396,2918,0.395,21716630,True
+South Korea,KOR,2014,Local Elections (provincial council),Proportional,,7700,3051,0.396,22825155,True
 South Korea,KOR,2014,Local Elections (provincial council),,,7062,0,0.0,21553863,True
 South Korea,KOR,2015,Legislative (unicameral),By-election (2015-04-29),,218,0,0.0,254780,False
 South Korea,KOR,2015,Local Elections (mayor),By-election (2015-10-28),,26,0,0.0,23891,False
@@ -6493,27 +6493,27 @@ South Korea,KOR,2016,Legislative (unicameral),Abroad,,669,0,0.0,238046,True
 South Korea,KOR,2016,Legislative (unicameral),Absentee Voting,,326,0,0.0,52224,True
 South Korea,KOR,2016,Legislative (unicameral),Advance Voting,,5423,0,0.0,10067077,True
 South Korea,KOR,2016,Legislative (unicameral),,,21457,21426,0.999,37404037,True
-South Korea,KOR,2016,Local Elections (mayor),By-election (2016-04-13),,632,0,0.0,917252,True
-South Korea,KOR,2016,Local Elections (municipal council),By-election (2016-04-13),,494,0,0.0,708069,True
-South Korea,KOR,2016,Local Elections (provincial council),By-election (2016-04-13),,433,0,0.0,780673,True
+South Korea,KOR,2016,Local Elections (mayor),By-election (2016-04-13),,632,452,0.715,917252,True
+South Korea,KOR,2016,Local Elections (municipal council),By-election (2016-04-13),,494,368,0.745,708069,True
+South Korea,KOR,2016,Local Elections (provincial council),By-election (2016-04-13),,433,348,0.804,780673,True
 South Korea,KOR,2017,Legislative (unicameral),By-election (2017-04-12),,186,0,0.0,96831,True
-South Korea,KOR,2017,Local Elections (mayor),By-election (2017-04-12),,173,0,0.0,119046,True
+South Korea,KOR,2017,Local Elections (mayor),By-election (2017-04-12),,173,114,0.659,119046,True
 South Korea,KOR,2017,Local Elections (municipal council),By-election (2017-04-12),,301,0,0.0,128102,True
 South Korea,KOR,2017,Local Elections (municipal council),By-election (2017-05-09),,55,0,0.0,116635,True
 South Korea,KOR,2017,Local Elections (provincial council),By-election (2017-04-12),,204,0,0.0,98390,True
-South Korea,KOR,2017,Local Elections (provincial council),By-election (2017-05-09),,37,0,0.0,93382,True
+South Korea,KOR,2017,Local Elections (provincial council),By-election (2017-05-09),,37,33,0.892,93382,True
 South Korea,KOR,2017,Presidential,Abroad,,500,0,0.0,314998,True
 South Korea,KOR,2017,Presidential,Advance Voting,,250,0,0.0,3613790,True
 South Korea,KOR,2017,Presidential,Early Voting,,3491,0,0.0,7406142,True
 South Korea,KOR,2017,Presidential,,,13964,13960,1.0,21336919,True
 South Korea,KOR,2018,Legislative (unicameral),By-election (2018-06-13),,368,0,0.0,1109164,True
 South Korea,KOR,2018,Local Elections (education council),,,21,0,0.0,90244,True
-South Korea,KOR,2018,Local Elections (education superintendent),,,7731,0,0.0,24858224,True
-South Korea,KOR,2018,Local Elections (governor),,,7740,0,0.0,25336595,True
-South Korea,KOR,2018,Local Elections (mayor),,,7609,0,0.0,24849335,True
-South Korea,KOR,2018,Local Elections (municipal council),Proportional,,6980,0,0.0,23437620,True
-South Korea,KOR,2018,Local Elections (municipal council),,,7518,0,0.0,24135983,True
-South Korea,KOR,2018,Local Elections (provincial council),Proportional,,7722,0,0.0,25277166,True
+South Korea,KOR,2018,Local Elections (education superintendent),,,7731,3039,0.393,24858224,True
+South Korea,KOR,2018,Local Elections (governor),,,7740,3039,0.393,25336595,True
+South Korea,KOR,2018,Local Elections (mayor),,,7609,2991,0.393,24849335,True
+South Korea,KOR,2018,Local Elections (municipal council),Proportional,,6980,2755,0.395,23437620,True
+South Korea,KOR,2018,Local Elections (municipal council),,,7518,2948,0.392,24135983,True
+South Korea,KOR,2018,Local Elections (provincial council),Proportional,,7722,3039,0.394,25277166,True
 South Korea,KOR,2018,Local Elections (provincial council),,,7518,0,0.0,24486301,True
 South Korea,KOR,2019,Legislative (unicameral),By-election (2019-04-03),,170,0,0.0,172400,False
 South Korea,KOR,2019,Local Elections (municipal council),By-election (2019-04-03),,31,0,0.0,22633,False
@@ -6521,31 +6521,31 @@ South Korea,KOR,2020,Legislative (unicameral),Abroad,,787,0,0.0,216474,True
 South Korea,KOR,2020,Legislative (unicameral),Absentee Voting,,866,0,0.0,5304744,True
 South Korea,KOR,2020,Legislative (unicameral),Advance Voting,,6387,0,0.0,17624657,True
 South Korea,KOR,2020,Legislative (unicameral),,,26147,26131,0.999,33490476,True
-South Korea,KOR,2020,Local Elections (mayor),By-election (2020-04-15),,541,0,0.0,581911,True
-South Korea,KOR,2020,Local Elections (municipal council),By-election (2020-04-15),,523,0,0.0,837094,True
+South Korea,KOR,2020,Local Elections (mayor),By-election (2020-04-15),,541,372,0.688,581911,True
+South Korea,KOR,2020,Local Elections (municipal council),By-election (2020-04-15),,523,386,0.738,837094,True
 South Korea,KOR,2020,Local Elections (provincial council),By-election (2020-04-15),,371,0,0.0,567492,True
 South Korea,KOR,2021,Local Elections (governor),By-election (2021-04-07),,3906,0,0.0,6401771,True
 South Korea,KOR,2021,Local Elections (mayor),By-election (2021-04-07),,117,0,0.0,125887,True
-South Korea,KOR,2021,Local Elections (municipal council),By-election (2021-04-07),,154,0,0.0,133807,True
+South Korea,KOR,2021,Local Elections (municipal council),By-election (2021-04-07),,154,96,0.623,133807,True
 South Korea,KOR,2021,Local Elections (provincial council),By-election (2021-04-07),,219,0,0.0,150051,True
-South Korea,KOR,2022,Legislative (unicameral),By-election (2022-03-09),,360,0,0.0,585468,True
+South Korea,KOR,2022,Legislative (unicameral),By-election (2022-03-09),,360,259,0.719,585468,True
 South Korea,KOR,2022,Legislative (unicameral),By-election (2022-06-01),,215,0,0.0,648257,True
 South Korea,KOR,2022,Local Elections (education council),,,74,0,0.0,207331,True
-South Korea,KOR,2022,Local Elections (education superintendent),,,7734,0,0.0,21658250,True
-South Korea,KOR,2022,Local Elections (governor),,,7769,0,0.0,22213466,True
-South Korea,KOR,2022,Local Elections (mayor),,,7419,0,0.0,21310754,True
-South Korea,KOR,2022,Local Elections (municipal council),Proportional,,5936,0,0.0,18420529,True
-South Korea,KOR,2022,Local Elections (municipal council),,,6869,0,0.0,17899279,True
-South Korea,KOR,2022,Local Elections (provincial council),Proportional,,7752,0,0.0,22148428,True
-South Korea,KOR,2022,Local Elections (provincial council),,,6464,0,0.0,19655258,True
+South Korea,KOR,2022,Local Elections (education superintendent),,,7734,3091,0.4,21658250,True
+South Korea,KOR,2022,Local Elections (governor),,,7769,3091,0.398,22213466,True
+South Korea,KOR,2022,Local Elections (mayor),,,7419,2956,0.398,21310754,True
+South Korea,KOR,2022,Local Elections (municipal council),Proportional,,5936,2372,0.4,18420529,True
+South Korea,KOR,2022,Local Elections (municipal council),,,6869,2681,0.39,17899279,True
+South Korea,KOR,2022,Local Elections (provincial council),Proportional,,7752,3091,0.399,22148428,True
+South Korea,KOR,2022,Local Elections (provincial council),,,6464,2538,0.393,19655258,True
 South Korea,KOR,2022,Presidential,Abroad,,501,0,0.0,235043,True
 South Korea,KOR,2022,Presidential,Advance Voting,,250,0,0.0,3859395,True
 South Korea,KOR,2022,Presidential,Early Voting,,3510,0,0.0,12358565,True
 South Korea,KOR,2022,Presidential,,,14464,14458,1.0,17306663,True
 South Korea,KOR,2023,Legislative (unicameral),By-election (2023-04-05),,60,0,0.0,44486,True
 South Korea,KOR,2023,Local Elections (education superintendent),By-election (2023-04-05),,347,0,0.0,247215,True
-South Korea,KOR,2023,Local Elections (mayor),By-election (2023-04-05),,36,0,0.0,29853,True
-South Korea,KOR,2023,Local Elections (mayor),By-election (2023-10-11),,153,0,0.0,242508,True
+South Korea,KOR,2023,Local Elections (mayor),By-election (2023-04-05),,36,18,0.5,29853,True
+South Korea,KOR,2023,Local Elections (mayor),By-election (2023-10-11),,153,126,0.824,242508,True
 South Korea,KOR,2023,Local Elections (municipal council),By-election (2023-04-05),,84,0,0.0,38563,True
 South Korea,KOR,2023,Local Elections (provincial council),By-election (2023-04-05),,28,0,0.0,21996,True
 South Korea,KOR,2024,Legislative (unicameral),Abroad,,653,0,0.0,228285,True
@@ -6553,59 +6553,59 @@ South Korea,KOR,2024,Legislative (unicameral),Absentee Voting,,330,0,0.0,80125,T
 South Korea,KOR,2024,Legislative (unicameral),Advance Voting,,3951,0,0.0,27034904,True
 South Korea,KOR,2024,Legislative (unicameral),,,14259,14005,0.982,30233252,True
 South Korea,KOR,2024,Local Elections (education superintendent),By-election (2024-10-16),,2735,0,0.0,1918252,True
-South Korea,KOR,2024,Local Elections (mayor),By-election (2024-04-10),,144,0,0.0,184716,True
+South Korea,KOR,2024,Local Elections (mayor),By-election (2024-04-10),,144,104,0.722,184716,True
 South Korea,KOR,2024,Local Elections (mayor),By-election (2024-10-16),,214,0,0.0,173251,True
-South Korea,KOR,2024,Local Elections (municipal council),By-election (2024-04-10),,422,0,0.0,632618,True
+South Korea,KOR,2024,Local Elections (municipal council),By-election (2024-04-10),,422,298,0.706,632618,True
 South Korea,KOR,2024,Local Elections (provincial council),By-election (2024-04-10),,354,0,0.0,520365,True
 South Korea,KOR,2025,Local Elections (education superintendent),By-election (2025-04-02),,1152,0,0.0,651404,True
-South Korea,KOR,2025,Local Elections (mayor),By-election (2025-04-02),,424,0,0.0,374653,True
+South Korea,KOR,2025,Local Elections (mayor),By-election (2025-04-02),,424,304,0.717,374653,True
 South Korea,KOR,2025,Local Elections (municipal council),By-election (2025-04-02),,129,0,0.0,74824,True
 South Korea,KOR,2025,Local Elections (provincial council),By-election (2025-04-02),,203,0,0.0,120658,True
 South Korea,KOR,2025,Presidential,Abroad,,506,0,0.0,282453,True
 South Korea,KOR,2025,Presidential,Advance Voting,,3807,0,0.0,15309291,True
 South Korea,KOR,2025,Presidential,,,14295,14039,0.982,19388602,True
-Spain,ESP,1982,Legislative (lower house),,,40813,0,0.0,21139940,False
-Spain,ESP,1983,Local Elections (municipal council),,,7771,0,0.0,17819551,False
-Spain,ESP,1983,Local Elections (provincial assembly),,,2200,0,0.0,990701,False
-Spain,ESP,1983,Regional Parliament,,,22705,0,0.0,10174981,False
-Spain,ESP,1986,Legislative (lower house),Abroad,,52,0,0.0,50798,False
-Spain,ESP,1986,Legislative (lower house),,,42739,0,0.0,20040014,False
-Spain,ESP,1986,Legislative (upper house),,,42529,0,0.0,55054526,False
-Spain,ESP,1986,Referendum,NATO membership,,41913,0,0.0,15932856,False
-Spain,ESP,1987,European Parliament,,,43085,0,0.0,19214043,False
-Spain,ESP,1987,Local Elections (island council),,,1481,0,0.0,667464,False
-Spain,ESP,1987,Local Elections (municipal council),,,42912,0,0.0,19254964,False
-Spain,ESP,1987,Local Elections (provincial assembly),,,2289,0,0.0,1068223,False
-Spain,ESP,1987,Regional Parliament,,,23712,0,0.0,10682885,False
-Spain,ESP,1989,European Parliament,,,43659,0,0.0,15671195,False
-Spain,ESP,1989,Legislative (lower house),Abroad,,52,0,0.0,56488,False
-Spain,ESP,1989,Legislative (lower house),,,44282,0,0.0,20308668,False
-Spain,ESP,1989,Legislative (upper house),,,44250,0,0.0,54948047,False
-Spain,ESP,1991,Local Elections (island council),,,1687,0,0.0,691234,False
-Spain,ESP,1991,Local Elections (municipal council),,,46165,0,0.0,18613425,False
-Spain,ESP,1991,Local Elections (provincial assembly),,,2314,0,0.0,984048,False
-Spain,ESP,1991,Regional Parliament,,,26617,0,0.0,10447983,False
-Spain,ESP,1993,Legislative (lower house),Abroad,,52,0,0.0,133882,False
-Spain,ESP,1993,Legislative (lower house),,,46709,0,0.0,23246385,False
-Spain,ESP,1993,Legislative (upper house),,,46662,0,0.0,64485701,False
-Spain,ESP,1994,European Parliament,,,47806,0,0.0,18362195,False
-Spain,ESP,1995,Local Elections (island council),,,1922,0,0.0,787478,False
-Spain,ESP,1995,Local Elections (municipal council),,,49527,0,0.0,21836473,False
-Spain,ESP,1995,Local Elections (provincial assembly),,,2464,0,0.0,1091846,False
-Spain,ESP,1995,Regional Parliament,,,28279,0,0.0,12300655,False
-Spain,ESP,1996,Legislative (lower house),Abroad,,52,0,0.0,177920,False
-Spain,ESP,1996,Legislative (lower house),,,49217,0,0.0,24623019,False
-Spain,ESP,1996,Legislative (upper house),,,49156,0,0.0,67667717,False
-Spain,ESP,1999,European Parliament,,,52715,0,0.0,20808681,False
-Spain,ESP,1999,Local Elections (island council),,,2114,0,0.0,813911,False
-Spain,ESP,1999,Local Elections (municipal council),,,52529,0,0.0,20883070,False
-Spain,ESP,1999,Local Elections (provincial assembly),,,2566,0,0.0,1140332,False
-Spain,ESP,1999,Regional Parliament,,,24473,0,0.0,9089799,False
-Spain,ESP,2000,Legislative (lower house),Abroad,,52,0,0.0,210631,False
-Spain,ESP,2000,Legislative (lower house),,,53644,0,0.0,22603359,False
-Spain,ESP,2000,Legislative (upper house),,,53613,0,0.0,60809462,False
+Spain,ESP,1982,Legislative (lower house),,,40813,40764,0.999,21139940,True
+Spain,ESP,1983,Local Elections (municipal council),,,7771,7756,0.998,17819551,True
+Spain,ESP,1983,Local Elections (provincial assembly),,,2200,2200,1.0,990701,True
+Spain,ESP,1983,Regional Parliament,,,22705,22668,0.998,10174981,True
+Spain,ESP,1986,Legislative (lower house),Abroad,,52,0,0.0,50798,True
+Spain,ESP,1986,Legislative (lower house),,,42739,42717,0.999,20040014,True
+Spain,ESP,1986,Legislative (upper house),,,42529,42507,0.999,55054526,True
+Spain,ESP,1986,Referendum,NATO membership,,41913,41844,0.998,15932856,True
+Spain,ESP,1987,European Parliament,,,43085,43014,0.998,19214043,True
+Spain,ESP,1987,Local Elections (island council),,,1481,1481,1.0,667464,True
+Spain,ESP,1987,Local Elections (municipal council),,,42912,42893,1.0,19254964,True
+Spain,ESP,1987,Local Elections (provincial assembly),,,2289,2289,1.0,1068223,True
+Spain,ESP,1987,Regional Parliament,,,23712,23653,0.998,10682885,True
+Spain,ESP,1989,European Parliament,,,43659,43590,0.998,15671195,True
+Spain,ESP,1989,Legislative (lower house),Abroad,,52,0,0.0,56488,True
+Spain,ESP,1989,Legislative (lower house),,,44282,44265,1.0,20308668,True
+Spain,ESP,1989,Legislative (upper house),,,44250,44233,1.0,54948047,True
+Spain,ESP,1991,Local Elections (island council),,,1687,1687,1.0,691234,True
+Spain,ESP,1991,Local Elections (municipal council),,,46165,46149,1.0,18613425,True
+Spain,ESP,1991,Local Elections (provincial assembly),,,2314,2314,1.0,984048,True
+Spain,ESP,1991,Regional Parliament,,,26617,26557,0.998,10447983,True
+Spain,ESP,1993,Legislative (lower house),Abroad,,52,0,0.0,133882,True
+Spain,ESP,1993,Legislative (lower house),,,46709,46694,1.0,23246385,True
+Spain,ESP,1993,Legislative (upper house),,,46662,46647,1.0,64485701,True
+Spain,ESP,1994,European Parliament,,,47806,47739,0.999,18362195,True
+Spain,ESP,1995,Local Elections (island council),,,1922,1922,1.0,787478,True
+Spain,ESP,1995,Local Elections (municipal council),,,49527,49510,1.0,21836473,True
+Spain,ESP,1995,Local Elections (provincial assembly),,,2464,2464,1.0,1091846,True
+Spain,ESP,1995,Regional Parliament,,,28279,28218,0.998,12300655,True
+Spain,ESP,1996,Legislative (lower house),Abroad,,52,0,0.0,177920,True
+Spain,ESP,1996,Legislative (lower house),,,49217,49201,1.0,24623019,True
+Spain,ESP,1996,Legislative (upper house),,,49156,49140,1.0,67667717,True
+Spain,ESP,1999,European Parliament,,,52715,52643,0.999,20808681,True
+Spain,ESP,1999,Local Elections (island council),,,2114,2114,1.0,813911,True
+Spain,ESP,1999,Local Elections (municipal council),,,52529,52509,1.0,20883070,True
+Spain,ESP,1999,Local Elections (provincial assembly),,,2566,2566,1.0,1140332,True
+Spain,ESP,1999,Regional Parliament,,,24473,24436,0.998,9089799,True
+Spain,ESP,2000,Legislative (lower house),Abroad,,52,0,0.0,210631,True
+Spain,ESP,2000,Legislative (lower house),,,53644,53624,1.0,22603359,True
+Spain,ESP,2000,Legislative (upper house),,,53613,53593,1.0,60809462,True
 Spain,ESP,2003,Local Elections (island council),,,2457,2435,0.991,902133,True
-Spain,ESP,2003,Local Elections (municipal council),,,56010,0,0.0,22560003,True
+Spain,ESP,2003,Local Elections (municipal council),,,56010,54870,0.98,22560003,True
 Spain,ESP,2003,Local Elections (provincial assembly),,,2673,2644,0.989,1112584,True
 Spain,ESP,2003,Regional Parliament,,,31860,30736,0.965,12696833,True
 Spain,ESP,2004,European Parliament,,,56977,56743,0.996,15417268,True
@@ -6648,6 +6648,8 @@ Spain,ESP,2023,Legislative (lower house),,,60314,60230,0.999,24284335,True
 Spain,ESP,2023,Legislative (upper house),,,60342,60199,0.998,67766203,True
 Spain,ESP,2023,Local Elections (island council),,,2943,2943,1.0,897529,True
 Spain,ESP,2023,Local Elections (municipal council),,,60493,60409,0.999,22073626,True
+Spain,ESP,2026,Legislative (lower house),,,8131,8131,1.0,27931307,True
+Spain,ESP,2026,Legislative (upper house),,,8103,8103,1.0,76203812,True
 Sri Lanka,LKA,2020,Legislative (unicameral),Displaced,,1,0,0.0,5061,True
 Sri Lanka,LKA,2020,Legislative (unicameral),Postal,,22,0,0.0,653807,True
 Sri Lanka,LKA,2020,Legislative (unicameral),,,160,154,0.962,10940140,True
@@ -6656,15 +6658,15 @@ Sri Lanka,LKA,2024,Legislative (unicameral),,,160,154,0.962,10442023,True
 Sri Lanka,LKA,2024,Presidential,Postal,,22,0,0.0,687613,True
 Sri Lanka,LKA,2024,Presidential,,,160,154,0.962,12632003,True
 Suriname,SUR,2025,Legislative,,,673,673,1.0,272918,True
-Sweden,SWE,2002,Legislative (lower house),,,6266,0,0.0,5303212,False
-Sweden,SWE,2002,Local Elections (municipal council),,,6266,0,0.0,5313271,False
-Sweden,SWE,2002,Regional Elections (regional council),,,6226,0,0.0,5227376,False
-Sweden,SWE,2003,Referendum,Euro adoption,,6372,0,0.0,5840313,False
-Sweden,SWE,2004,European Parliament,,,6270,0,0.0,2512069,False
+Sweden,SWE,2002,Legislative (lower house),,,6266,6266,1.0,5303212,True
+Sweden,SWE,2002,Local Elections (municipal council),,,6266,6266,1.0,5313271,True
+Sweden,SWE,2002,Regional Elections (regional council),,,6226,6226,1.0,5227376,True
+Sweden,SWE,2003,Referendum,Euro adoption,,6372,6372,1.0,5840313,True
+Sweden,SWE,2004,European Parliament,,,6270,6270,1.0,2512069,True
 Sweden,SWE,2006,Legislative (lower house),,,6177,5783,0.936,5551278,True
 Sweden,SWE,2006,Local Elections (municipal council),,,6177,5783,0.936,5521566,True
 Sweden,SWE,2006,Regional Elections (regional council),,,6135,5744,0.936,5415740,True
-Sweden,SWE,2009,European Parliament,,,6060,0,0.0,3168546,False
+Sweden,SWE,2009,European Parliament,,,6060,6060,1.0,3168546,True
 Sweden,SWE,2010,Legislative (lower house),,,6063,5668,0.935,5960408,True
 Sweden,SWE,2010,Local Elections (municipal council),,,6063,5668,0.935,5926706,True
 Sweden,SWE,2010,Regional Elections (regional council),,,6021,5629,0.935,5819751,True

@@ -10,7 +10,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Komisioni Qendror i Zgjedhjeve"
+   "Komisioni Qendror i Zgjedhjeve",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Argentina": {
@@ -42,7 +43,8 @@
   "election_types": "European Parliament, Legislative, Popular initiative, Presidential, Referendum",
   "sources": [
    "Statistik Austria",
-   "Bundesministerium für Inneres"
+   "Bundesministerium für Inneres",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Bangladesh": {
@@ -102,7 +104,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Središnje izborno povjerenstvo Bosne i Hercegovine"
+   "Središnje izborno povjerenstvo Bosne i Hercegovine",
+   "GADM 4.1 (municipality boundaries)"
   ],
   "notes": [
    "Results are the House of Representatives of the Parliamentary Assembly of Bosnia and Herzegovina (Federation and Republika Srpska parts) and the three members of the Presidency, distinguished by special_type. NAME1 is the entity. Postal, absentee, and mobile-team ballots are counted centrally and are not included. Thiessen polygons are generated per contest over the territory that votes in it."
@@ -134,7 +137,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Central Election Commission"
+   "Central Election Commission",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Party vote totals in 2014 differ from Wikipedia aggregates by a notable margin."
@@ -189,7 +193,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Državno izborno povjerenstvo"
+   "Državno izborno povjerenstvo",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Party coalitions in the \"party\" column follow the same ordering as in the original data (\"party_b\"), leading to duplicate coalitions of different party orderings.",
@@ -208,7 +213,8 @@
   "unit": "Election Precinct (okrsek)",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Český statistický úřad"
+   "Český statistický úřad",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Democratic Republic of the Congo": {
@@ -220,7 +226,8 @@
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "KMD",
-   "Danmarks Statistik (Statistics Denmark)"
+   "Danmarks Statistik (Statistics Denmark)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "The _p suffix on geometry columns refers to latitude-longitude geocodings on individual polling stations, whereas geometry is provided at a higher level in the supplementary shapefiles."
@@ -289,7 +296,8 @@
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Ministère de l’Intérieur",
-   "INSEE"
+   "INSEE",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Missing several overseas commune boundaries (partially addressed for 2017, but not 2012 or before).",
@@ -332,7 +340,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
-   "Υπουργείο Εσωτερικών και Διοικητικής Ανασυγκρότησης της Ελλάδας (Hellenic Ministry of the Interior and Administrative Reorganization)"
+   "Υπουργείο Εσωτερικών και Διοικητικής Ανασυγκρότησης της Ελλάδας (Hellenic Ministry of the Interior and Administrative Reorganization)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Greenland": {
@@ -387,7 +396,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
-   "Nemzeti Választási Iroda"
+   "Nemzeti Választási Iroda",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Iceland": {
@@ -395,7 +405,8 @@
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Hagstofa Íslands",
-   "Landmælingar Íslands"
+   "Landmælingar Íslands",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "India": {
@@ -477,7 +488,8 @@
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Ministero dell'Interno",
-   "ISTAT"
+   "ISTAT",
+   "ISTAT (1991 census boundaries and SITUAS territorial history)"
   ],
   "notes": [
    "Some of the party name translations for earlier Italian electoral alliances required a degree of guesswork, so it is recommended that one defer to the untranslated original names as reported in the election results."
@@ -578,7 +590,8 @@
   "unit": "Precinct (apylinkės)",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Central Electoral Commission"
+   "Central Electoral Commission",
+   "VRK (Central Electoral Commission of Lithuania): 2023 polling-district points"
   ]
  },
  "Luxembourg": {
@@ -627,12 +640,13 @@
   "unit": "Electoral Division",
   "election_types": "Legislative",
   "sources": [
-   "Electoral Commission of Malta"
+   "Electoral Commission of Malta",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Votes are first-count (first-preference) votes under the Single Transferable Vote, summed from candidates to parties. Later-count transfers are not recorded.",
    "The 13 electoral divisions are the finest published grain. Ballot boxes are mixed within each division before counting, so no locality or polling-station results exist.",
-   "Geometry is Missing for all years. Division boundaries are redrawn before each election and are published only as street-level descriptions, not as maps or polygons.",
+   "Parliamentary rows have no geometry: division boundaries are redrawn before each election and are published only as street-level descriptions, not as maps or polygons. The local council elections (2003-2024) are located on locality polygons (Eurostat GISCO communes and LAU of the election's vintage).",
    "total_votes is the division's published valid vote, and turnout_reg is valid votes over the revised electoral register, so it runs a few points below the official turnout, which counts all ballots cast."
   ]
  },
@@ -730,7 +744,8 @@
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
    "Kiesraad",
-   "WaarIsMijnStemlokaal, Open State Foundation (coordinates)"
+   "WaarIsMijnStemlokaal, Open State Foundation (coordinates)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Election results at the municipality level for 2017 due to incomplete polling station results."
@@ -761,7 +776,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
-   "Државна Изборна Комисија (State Election Commission)"
+   "Државна Изборна Комисија (State Election Commission)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Norway": {
@@ -769,7 +785,8 @@
   "election_types": "Legislative, Sami Parliament",
   "sources": [
    "Valgdirektoratet",
-   "Kartverket, Geonorge (boundaries)"
+   "Kartverket, Geonorge (boundaries)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ],
   "notes": [
    "Spatial units in Norway before 2021 are a combination of formal municipality boundaries, where the municipality and the voting district are synonymous, and within-municipality Thiessen polygons based on geocodings of unit names."
@@ -841,7 +858,9 @@
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Państwowa Komisja Wyborcza",
-   "Główny Urząd Geodezji i Kartografii (Head Office of Geodesy and Cartography) (boundaries)"
+   "Główny Urząd Geodezji i Kartografii (Head Office of Geodesy and Cartography) (boundaries)",
+   "Eurostat GISCO (communes and LAU boundaries)",
+   "GUGiK (PRG administrative boundaries)"
   ],
   "notes": [
    "Thiessen polygons are generated at the address level, with multiple precincts per address.",
@@ -864,7 +883,8 @@
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
    "Autoritatea Electorală Permanentă",
-   "Biroul Electoral Central (Central Electoral Bureau)"
+   "Biroul Electoral Central (Central Electoral Bureau)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Russia": {
@@ -909,7 +929,8 @@
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
    "Републички завод за статистику Србије (Statistical Office of the Republic of Serbia)",
-   "Републичка изборна комисија (Republic Electoral Commission)"
+   "Републичка изборна комисија (Republic Electoral Commission)",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Seychelles": {
@@ -973,7 +994,13 @@
   "sources": [
    "Ministerio del Interior",
    "Instituto Nacional de Estadística",
-   "Pérez et al. (2021)"
+   "Pérez et al. (2021)",
+   "Eurostat GISCO (communes and LAU boundaries)",
+   "INE (Instituto Nacional de Estadística): municipal alterations and census-section maps",
+   "Ministerio del Interior (provisional results, 29 November 2026)"
+  ],
+  "notes": [
+   "The 29 November 2026 general election (Congreso and Senado) is the Interior Ministry's provisional count, at municipality level (one row per municipality and candidacy or candidate), without the abroad (CERA) votes, which are counted in the general scrutiny. It will be rebuilt at the polling-table (mesa) level with the CERA votes once the Ministry publishes the mesa files. Geometry: municipality polygons dissolved from INE's census sections of 1 January 2026."
   ]
  },
  "Sri Lanka": {
@@ -991,7 +1018,8 @@
   "unit": "Electoral District",
   "election_types": "European Parliament, Legislative, Referendum",
   "sources": [
-   "Valmyndigheten"
+   "Valmyndigheten",
+   "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
  "Switzerland": {

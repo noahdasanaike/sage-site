@@ -678,6 +678,35 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
 
     <div class="version-section">
         <div class="version-header">
+            <h3 class="version-title">Release V2.0.1</h3>
+            <span class="version-date">December 4, 2026</span>
+        </div>
+        <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v201')">changelog headlines</button>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v201-december-4th-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
+                href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>]</p>
+        <div id="changelog-v201" class="abstract-content">
+            <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
+                <li>Located on municipality polygons the elections that had no geometry in sixteen European countries
+                    (Romania, Sweden, Hungary, Malta, Poland, Lithuania, Denmark, Greece, Serbia, Bosnia and
+                    Herzegovina, Spain, Austria, Albania, North Macedonia, Italy, and Iceland). About 2.47 billion
+                    votes that had no location are now located</li>
+                <li>Placed each election at a single geometry level. An election keeps its polling-station geometry
+                    only if that geometry covers at least 90% of the votes cast in ordinary units; otherwise the whole
+                    election moves to the municipality polygons</li>
+                <li>Added the Spanish general election of November 29th, 2026, from the Interior Ministry's
+                    <strong>provisional</strong> count at the <strong>municipality level</strong>, without the votes
+                    cast abroad. It will be rebuilt at the polling-table level once the polling-table files are
+                    published</li>
+                <li>Set to Missing the rows of the first round of the 2020 French municipal elections that were on
+                    commune polygons, so that the election is at the polling-station level only</li>
+                <li>Fixed the coverage table, which counted a unit as located only if it had a point</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="version-section">
+        <div class="version-header">
             <h3 class="version-title">Release V2.0</h3>
             <span class="version-date">December 1, 2026</span>
         </div>
