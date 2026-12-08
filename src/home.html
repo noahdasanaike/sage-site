@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Small-Area Global Elections (SAGE) Dataset - Noah Dasanaike</title>
     <meta name="description"
-        content="SAGE: small-area, mostly polling-station-level election results with polygon geometry for 134 countries." />
+        content="SAGE: small-area, mostly polling-station-level election results with polygon geometry for 154 countries." />
 
     <!-- schema.org/Dataset markup -> Google Dataset Search indexing.
          TODO: confirm the "license" URL matches the license set on the Dataverse deposit. -->
@@ -16,7 +16,7 @@
       "@type": "Dataset",
       "name": "The Small-Area Global Elections (SAGE) Dataset",
       "alternateName": "SAGE",
-      "description": "Lower-house, presidential, regional, local, and referendum election returns for 134 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain more than 32 billion votes in more than 21 million polling units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
+      "description": "Lower-house, presidential, regional, local, and referendum election returns for 154 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain more than 32 billion votes in more than 21 million polling units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
       "url": "https://noahdasanaike.github.io/sage.html",
       "sameAs": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L",
       "identifier": "https://doi.org/10.7910/DVN/YGJR1L",
@@ -30,7 +30,7 @@
       },
       "includedInDataCatalog": { "@type": "DataCatalog", "name": "Harvard Dataverse" },
       "temporalCoverage": "1948/2026",
-      "spatialCoverage": "Global (134 countries and territories)",
+      "spatialCoverage": "Global (154 countries and territories)",
       "distribution": [
         { "@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://storage.googleapis.com/sage-archive/parquet/" },
         { "@type": "DataDownload", "encodingFormat": "application/zip", "contentUrl": "https://storage.googleapis.com/sage-archive/zip/" }
@@ -575,7 +575,7 @@
         })();
     </script>
 
-    <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now many other elections!)</span> for 134 countries at the
+    <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now many other elections!)</span> for 154 countries at the
         smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer
         than a thousand voters. I scraped, compiled, geocoded, and harmonized the data over the span of 2022-2026. In
         total, the data contain more than 32 billion votes, cast in more than 21 million polling units across all
@@ -666,6 +666,35 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             <thead id="coverage-head"></thead>
             <tbody id="coverage-body"></tbody>
         </table>
+    </div>
+
+    <div class="version-section">
+        <div class="version-header">
+            <h3 class="version-title">Release V2.0.2</h3>
+            <span class="version-date">December 8, 2026</span>
+        </div>
+        <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v202')">changelog headlines</button>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v202-december-8th-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
+                href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>]</p>
+        <div id="changelog-v202" class="abstract-content">
+            <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
+                <li>Located the elections that had no geometry, or that fell below the 90% rule, in 47 more countries: 15 in Latin America, 14 in Asia, Russia and the Middle East, and 18 in
+                    the Anglosphere, Africa, the Caribbean and Europe (older elections in Albania, Iceland,
+                    Montenegro and Switzerland). About 5.0 billion votes that had no location are now located</li>
+                <li>Added 20 countries and territories: Åland Islands, Andorra, Angola, Belarus, Burkina Faso,
+                    Cameroon, Chad, Faroe Islands, French Polynesia, Gibraltar, Guernsey, Guinea, Jersey, Kazakhstan,
+                    Libya, Monaco, New Caledonia, Puerto Rico, San Marino, and São Tomé and Príncipe</li>
+                <li>Added 22 Canadian provincial and territorial general elections (Quebec, British Columbia,
+                    Saskatchewan, Manitoba, Ontario, Yukon, Northwest Territories, Nunavut) and the 1993 federal
+                    election</li>
+                <li>Moved whole elections to the coarser level where the finer level covered less than 90% of
+                    ordinary votes, for example India's 2019 Lok Sabha election (to assembly constituencies) and
+                    Indonesia's 2019 elections (to kabupaten)</li>
+                <li>Relabelled Uganda's 2011 polygons as parishes, and corrected three constituency codes in Kenya's
+                    2022 constituency layer</li>
+            </ul>
+        </div>
     </div>
 
     <div class="version-section">
