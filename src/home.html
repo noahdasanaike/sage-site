@@ -601,8 +601,8 @@
         <h3>Formats &amp; access</h3>
         <p>The <strong>tabular data (Parquet)</strong> are partitioned by country and year and include coordinates
             (about 7&nbsp;GB). Most analyses require only the tabular data. The <strong>polygons
-            (GeoParquet)</strong> are stored in one file per country, for choropleth mapping. Using the R and Python
-            packages, you can load the data for one country and year with a single line of code:</p>
+                (GeoParquet)</strong> are stored in a single file per country. The data can be loaded
+            using a single line of R or Python code:</p>
         <pre>R:      install.packages("sage")
         sage_load("Germany", years = 2021)
 
@@ -615,8 +615,8 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         </p>
     </div>
 
-    <p style="color:#555; font-size:0.95em; margin-top:1.5em; margin-bottom:0.6em;">I release new versions as I add
-        countries and election years and make corrections. To receive an announcement of each new version, sign
+    <p style="color:#555; font-size:0.95em; margin-top:1.5em; margin-bottom:0.6em;">To receive an announcement of each
+        new version, sign
         up below:</p>
     <form action="https://buttondown.com/api/emails/embed-subscribe/dasanaike" method="post" target="_blank"
         style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:2em;">
@@ -627,40 +627,32 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
     </form>
 
     <h2 id="download">Download</h2>
-    <p><strong>Single file download:</strong> The full tabular dataset, with the votes and coordinates for all
-        countries and years, is available as a single Parquet file, <a
-            href="https://storage.googleapis.com/sage-archive/sage.parquet" download
-            data-gc="full-parquet">sage.parquet</a> (~3.1&nbsp;GB), which can be read with Arrow, DuckDB, GeoPandas,
-        pandas, or R&nbsp;<code>arrow</code>. Polygon boundaries are not included in this file. For geometry, use the
-        per-country bundles below or the <code>polygons/</code> tree.
+    <p><strong>Single file:</strong> The votes and coordinates for all countries and years are available as a single
+        Parquet file, <a href="https://storage.googleapis.com/sage-archive/sage.parquet" download
+            data-gc="full-parquet">sage.parquet</a> (~3.1&nbsp;GB), which can be read with Arrow, DuckDB, pandas, or
+        R&nbsp;<code>arrow</code>. The file does not include boundaries, which are provided separately in the
+        per-country bundles below
+        and the <code>polygons/</code> tree.</p>
+    <p><strong>By country:</strong> Open a country in the table below to download
+        files for all years or for individual elections, in <strong>csv</strong> (a ZIP archive with one CSV file per
+        year),
+        <strong>gpkg</strong> (the boundaries as a GeoPackage), <strong>parquet</strong> (the votes, plus GeoParquet
+        boundaries for all years), <strong>rds</strong> (all years only; an R <code>sf</code> object with the polygons
+        joined to the votes). There is also a <strong>codebook</strong> (the sources and notes for the country). The
+        citable copy
+        of the full dataset is the <a id="dataverse-inline" href="#" target="_blank" rel="noopener">Harvard Dataverse
+            deposit</a>.
     </p>
-    <p><strong>By country:</strong> To download the files for a country, either for all years or for a single
-        election, open the country in the <a href="#countries">Countries</a> table below. The <strong>csv</strong>
-        download is a ZIP archive with one CSV file per election year, which can be opened in Excel, Stata, R, or
-        Python. The <strong>gpkg</strong> download contains the unit boundaries as a GeoPackage for use in QGIS,
-        ArcGIS, R, or Python. The <strong>parquet</strong> download contains the vote rows as Parquet. For all years,
-        the parquet download is a ZIP archive that also contains the GeoParquet boundaries. The <strong>rds</strong>
-        download, which is available for all years only, is the native R <code>sf</code> object, with the polygons
-        joined to the vote rows. The <strong>codebook</strong> download is the section of the codebook for that
-        country, with the sources and notes for the country. The citable copy of the full dataset is the <a id="dataverse-inline"
-            href="#" target="_blank" rel="noopener">Harvard Dataverse deposit</a>.</p>
-    <p><strong>By administrative area:</strong> I also added up the results within standard administrative areas.
-        These areas are the GADM 4.1 divisions (such as provinces, districts, and communes), the Eurostat NUTS regions
-        for European countries, and U.S. counties. For each country, there is one CSV file per level. The files are
-        listed under <em>By area</em> when you open the country in the Countries table, as well as on the page of the
-        country. On the map, any level can be displayed under <em>Aggregate to</em>. A polling unit with a drawn
-        boundary is assigned to the area that contains most of the unit. A polling unit that is placed by its point
-        is assigned to the area that contains the point. I describe the assignment rules in the <a
-            href="https://storage.googleapis.com/sage-archive/admin/README.md">method note</a>. In <a
-            href="https://storage.googleapis.com/sage-archive/admin/coverage.parquet">coverage.parquet</a>, I report
-        the share of the votes in each contest that was placed in an area.</p>
+    <p><strong>By administrative area:</strong> The results are also provided aggregated to GADM 4.1 divisions, Eurostat
+        NUTS regions, and U.S. counties, with one CSV file per level. Each unit is assigned to the area that contains
+        most of its boundary or, where there is no boundary, its point (see the <a
+            href="https://storage.googleapis.com/sage-archive/admin/README.md">method note</a>).</p>
 
     <h2 id="countries"><span id="coverage"></span>Countries</h2>
     <p>Click the row of a country to open the downloads for that country and its elections by year, with the
-        election type, the round (where there is one), and the number of units. The name of the country and the
-        <strong>page</strong> button link to the page of the country, which contains the sources and notes. Units are
-        the smallest units in the data. Located units are the units that have coordinates. Click a column header to
-        sort the table by that column. The table of elections is also available as a
+        election type, the round (where there is one), and the number of units. Units are
+        the smallest units in the data. Located units are the units that have coordinates. The table of elections is
+        also available as a
         <a href="data/sage_coverage.csv" download data-gc="coverage-csv">CSV file</a>.
     </p>
     <div class="coverage-controls">
