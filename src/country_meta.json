@@ -6,6 +6,17 @@
    "Independent Election Commission of Afghanistan (scraped by Colin Cookman)"
   ]
  },
+ "Aland Islands": {
+  "unit": "Municipality",
+  "election_types": "Legislative",
+  "sources": [
+   "ÅSUB, Statistics and Research Åland (Lagting election tables)",
+   "Tilastokeskus (Statistics Finland) (municipal boundaries)"
+  ],
+  "notes": [
+   "Åland's Lagting (30 seats, one constituency) is reported by municipality in ÅSUB's official election statistics. Early votes of Geta and Sottunga are counted with another municipality (2023: Saltvik and Föglö; 2019: Brändö and Vårdö), as the law prescribes, so those pairs are not separable. In 2019 ÅSUB's municipal split of early votes is preliminary and differs from the final totals by at most 3 votes per party."
+  ]
+ },
  "Albania": {
   "unit": "Polling Station",
   "election_types": "Legislative",
@@ -14,11 +25,34 @@
    "Eurostat GISCO (communes and LAU boundaries)"
   ]
  },
+ "Andorra": {
+  "unit": "Parish",
+  "election_types": "Legislative",
+  "sources": [
+   "Govern d'Andorra, eleccions.ad (official results reports)",
+   "geoBoundaries (parish boundaries)"
+  ],
+  "notes": [
+   "Andorra's General Council is elected in two parallel contests: a national list (14 seats, PR) and parish lists (2 seats per parish, majority). Both are reported by parish, the finest level published by the electoral office (eleccions.ad); special_type separates them."
+  ]
+ },
+ "Angola": {
+  "unit": "Province",
+  "election_types": "Legislative (national constituency; elects the President)",
+  "sources": [
+   "Comissão Nacional Eleitoral (2022 results portal, via the Wayback Machine)",
+   "geoBoundaries (province boundaries; U.S. Census Bureau)"
+  ],
+  "notes": [
+   "Angola 2022: the national-constituency vote by province, from the National Electoral Commission's results portal (archived on the Wayback Machine). The head of the winning national list becomes President, so this is also the presidential result. Provinces are the 18 in force in 2022 (before the 2024 reform). Votes cast at consulates abroad keep Missing geometry."
+  ]
+ },
  "Argentina": {
   "unit": "Polling Station",
   "election_types": "Legislative, Mercosur Parliament, Presidential, Primary",
   "sources": [
-   "Dirección Nacional Electoral"
+   "Dirección Nacional Electoral",
+   "IGN, Instituto Geográfico Nacional (departamento boundaries)"
   ]
  },
  "Armenia": {
@@ -51,12 +85,24 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Bangladesh Election Commission"
+   "Bangladesh Election Commission",
+   "OCHA common operational datasets (district boundaries; Bangladesh Bureau of Statistics)"
   ]
  },
  "Barbados": {
   "unit": "Polling Division (2022), Constituency (2026)",
   "election_types": "Legislative"
+ },
+ "Belarus": {
+  "unit": "Region",
+  "election_types": "Presidential",
+  "sources": [
+   "Центральная избирательная комиссия Республики Беларусь (Central Election Commission of Belarus)",
+   "geoBoundaries (oblast boundaries; CIESIN)"
+  ],
+  "notes": [
+   "Belarus covers only the 1994 presidential election (both rounds), the one competitive election in independent Belarus; later elections are excluded as non-competitive. Results are by oblast (plus Minsk City), the finest level the Central Election Commission published. Votes cast abroad (the Foreign Ministry unit) are kept with Missing geometry."
+  ]
  },
  "Belgium": {
   "unit": "Municipality (gemeente)",
@@ -78,7 +124,8 @@
   "unit": "Constituency",
   "election_types": "Legislative, Referendum",
   "sources": [
-   "Elections and Boundaries Department"
+   "Elections and Boundaries Department",
+   "GADM 4.1 (district boundaries)"
   ]
  },
  "Benin": {
@@ -89,7 +136,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Election Commission of Bhutan"
+   "Election Commission of Bhutan",
+   "OCHA common operational datasets (dzongkhag boundaries; National Statistics Bureau)"
   ]
  },
  "Bolivia": {
@@ -97,7 +145,8 @@
   "election_types": "Legislative, Presidential",
   "sources": [
    "Órgano Electoral Plurinacional",
-   "datosbolivia (copies of Órgano Electoral Plurinacional results)"
+   "datosbolivia (copies of Órgano Electoral Plurinacional results)",
+   "OCHA common operational datasets (municipality boundaries; Ministerio de Desarrollo Rural y Tierras)"
   ]
  },
  "Bosnia and Herzegovina": {
@@ -116,7 +165,8 @@
   "election_types": "Legislative",
   "sources": [
    "Independent Electoral Commission",
-   "Brian Engelsma (constituency boundaries)"
+   "Brian Engelsma (constituency boundaries)",
+   "OCHA common operational datasets (census district boundaries; Statistics Botswana)"
   ],
   "notes": [
    "2014 party vote totals differ from Wikipedia aggregates by a notable margin."
@@ -127,7 +177,8 @@
   "election_types": "Legislative, Presidential",
   "sources": [
    "Tribunal Superior Eleitoral",
-   "F. Daniel Hidalgo, geocoded Brazilian polling stations (coordinates)"
+   "F. Daniel Hidalgo, geocoded Brazilian polling stations (coordinates)",
+   "IBGE, Instituto Brasileiro de Geografia e Estatística (malha municipal 2005 and 2024 municipality boundaries)"
   ],
   "notes": [
    "Municipality names are in Latin-ASCII format. To merge with accented data in R, apply: stringi::stri_trans_general(., id = \"Latin-ASCII\")."
@@ -144,6 +195,17 @@
    "Party vote totals in 2014 differ from Wikipedia aggregates by a notable margin."
   ]
  },
+ "Burkina Faso": {
+  "unit": "Commune",
+  "election_types": "Legislative, Presidential",
+  "sources": [
+   "Commission Électorale Nationale Indépendante (commune compilation sheets, via the Wayback Machine)",
+   "Institut Géographique du Burkina, via OCHA common operational datasets (commune boundaries)"
+  ],
+  "notes": [
+   "Burkina Faso 2020: presidential first round and legislative election by commune (Ouagadougou and Bobo-Dioulasso by arrondissement), from the CENI commune compilation sheets archived on the Wayback Machine (ceni.bf is offline). Commune polygons from the Institut Géographique du Burkina (HDX COD-AB). About 20 communes could not vote for security reasons and have no rows. Votes cast abroad (presidential) keep Missing geometry."
+  ]
+ },
  "Cabo Verde": {
   "unit": "Polling Station",
   "election_types": "Presidential",
@@ -155,21 +217,62 @@
   "unit": "Commune",
   "election_types": "Legislative"
  },
+ "Cameroon": {
+  "unit": "Department",
+  "election_types": "Presidential",
+  "sources": [
+   "Elections Cameroon, ELECAM (2018 presidential general report)",
+   "geoBoundaries (department boundaries; Open Africa)"
+  ],
+  "notes": [
+   "Cameroon: 2018 presidential election by department (58), from the department table in ELECAM's official general report on the election; national totals equal the Constitutional Council's proclaimed result. Votes cast abroad (37 posts) keep Missing geometry."
+  ]
+ },
  "Canada": {
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Elections Canada"
+   "Elections Canada",
+   "Élections Québec (provincial results, 2018-2026)",
+   "Élections Québec (section de vote boundaries)",
+   "Elections BC (provincial results, 2005-2024)",
+   "Elections BC (voting area and electoral district boundaries)",
+   "Elections Saskatchewan (provincial results, 2011-2024)",
+   "Elections Saskatchewan (polling division and constituency boundaries)",
+   "Elections Manitoba (provincial results, 2019 and 2023)",
+   "Elections Manitoba (voting area boundaries)",
+   "Elections Ontario (provincial results, 2022 and 2025)",
+   "Elections Ontario (electoral district boundaries)",
+   "Elections Yukon (territorial results, 2011-2021)",
+   "GeoYukon (2015 electoral district and 2021 polling division boundaries)",
+   "Elections NWT (2023 official voting results)",
+   "GNWT Centre for Geomatics (electoral district boundaries)",
+   "Elections Nunavut (2021 official results)",
+   "Statistics Canada (2021 cartographic province/territory boundaries)",
+   "Taylor, Lucas, Kirby and Macdonald Hewitt (2023), Borealis (1987 Representation Order riding boundaries, from Statistics Canada)"
   ],
   "notes": [
-   "There is an \"unaffiliated\" party type."
+   "There is an \"unaffiliated\" party type.",
+   "Federal general elections 1993-2025 by poll (Elections Canada). 1993 (from v2.0.2): poll-by-poll results from Elections Canada's recapitulation files, mapped to the 1987 Representation Order ridings (Statistics Canada boundary file, via Taylor et al. 2023). Provincial and territorial general elections (from v2.0.2, election type Regional Parliament): Quebec 2018, 2022, 2026 by section de vote (Élections Québec); British Columbia 2009-2024 by voting area or voting place (Elections BC); Saskatchewan 2016-2024 by poll (Elections Saskatchewan); Manitoba 2019, 2023 by voting area (Elections Manitoba); Ontario 2022, 2025 by poll on riding polygons (Elections Ontario's poll maps are not licensed for redistribution); Yukon 2011-2021 by poll; Northwest Territories 2023 by poll on riding polygons. British Columbia 2005, Saskatchewan 2011 and Nunavut 2021 have no riding or poll boundary file of their vintage, so every unit of those contests is on the province or territory polygon (Statistics Canada 2021). Advance, mobile and special-ballot units keep Missing geometry."
+  ]
+ },
+ "Chad": {
+  "unit": "Constituency",
+  "election_types": "Legislative",
+  "sources": [
+   "Agence Nationale de Gestion des Élections, ANGE (provisional 2024 legislative results, via the Wayback Machine)",
+   "geoBoundaries (province boundaries; UNHCR)"
+  ],
+  "notes": [
+   "Chad: 29 December 2024 legislative election by constituency, from the electoral agency ANGE's provisional result sheets (scanned; read with open-weight OCR and verified arithmetically). Constituencies take the polygon of their province, since no boundary layer matches the 2024 constituency structure. Main opposition parties boycotted. Diaspora zones keep Missing geometry."
   ]
  },
  "Chile": {
   "unit": "Polling Station",
   "election_types": "Constituent Assembly, Legislative, Presidential, Primary, Referendum",
   "sources": [
-   "Servicio Electoral de Chile"
+   "Servicio Electoral de Chile",
+   "Biblioteca del Congreso Nacional de Chile (División comunal boundaries)"
   ],
   "notes": [
    "The _p suffix on geometry columns refers to latitude-longitude geocodings on individual polling stations, whereas geometry is provided at a higher level in the supplementary shapefiles."
@@ -186,7 +289,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Tribunal Supremo de Elecciones, República de Costa Rica"
+   "Tribunal Supremo de Elecciones, República de Costa Rica",
+   "OCHA common operational datasets (district boundaries; Instituto Nacional de Estadística y Censos)"
   ]
  },
  "Croatia": {
@@ -244,7 +348,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Junta Central Electoral"
+   "Junta Central Electoral",
+   "OCHA common operational datasets (province, municipality and municipal-district boundaries; Oficina Nacional de Estadística)"
   ]
  },
  "Ecuador": {
@@ -262,7 +367,8 @@
   "unit": "Polling Station",
   "election_types": "Central American Parliament, Legislative, Presidential",
   "sources": [
-   "Tribunal Supremo Electoral"
+   "Tribunal Supremo Electoral",
+   "GADM 4.1 (municipality boundaries)"
   ]
  },
  "Estonia": {
@@ -270,6 +376,17 @@
   "election_types": "European Parliament, Legislative",
   "sources": [
    "Valimised Eestis"
+  ]
+ },
+ "Faroe Islands": {
+  "unit": "National",
+  "election_types": "Legislative",
+  "sources": [
+   "Løgting (official final count)",
+   "geoBoundaries (territory outline)"
+  ],
+  "notes": [
+   "The Faroe Islands have elected the Løgting in a single national constituency since 2008; the official count is published only for the whole territory, so each election is one unit with the territory polygon."
   ]
  },
  "Fiji": {
@@ -305,6 +422,17 @@
    "Supplementary shapefiles for France (<= 2012) are provided at the NAME3_b (commune) level."
   ]
  },
+ "French Polynesia": {
+  "unit": "Polling Station",
+  "election_types": "Legislative",
+  "sources": [
+   "Haut-commissariat de la République en Polynésie française (final results)",
+   "Institut de la statistique de la Polynésie française (commune boundaries)"
+  ],
+  "notes": [
+   "French Polynesia: elections to the Assembly of French Polynesia (2023, both rounds) by polling station (bureau de vote) from the High Commission's final results. Bureaux have no published coordinates, so every bureau takes its commune polygon (ISPF official commune boundaries), applied uniformly; NAME1 is the electoral section, NAME2 the commune, NAME3 the bureau."
+  ]
+ },
  "Gambia": {
   "unit": "Constituency",
   "election_types": "Presidential"
@@ -336,6 +464,17 @@
    "Brian Engelsma (constituency boundaries)"
   ]
  },
+ "Gibraltar": {
+  "unit": "National",
+  "election_types": "Legislative",
+  "sources": [
+   "Gibraltar Parliament, Office of the Returning Officer",
+   "geoBoundaries (territory outline)"
+  ],
+  "notes": [
+   "Gibraltar elects 17 members in one territory-wide constituency (each voter has up to 10 votes); results are published by counting room, not by area, so the territory is the single unit. Votes are candidate votes; total_votes is votes cast for all candidates."
+  ]
+ },
  "Greece": {
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Referendum",
@@ -365,11 +504,34 @@
    "Voting centre coordinates may be slightly off owing to mismatch in variable names and coding numbers between the election results and the polling station address sheet."
   ]
  },
+ "Guernsey": {
+  "unit": "National",
+  "election_types": "Legislative",
+  "sources": [
+   "Central Returning Officer, Guernsey (2025 declaration of result)",
+   "GADM 4.1 (parish boundaries)"
+  ],
+  "notes": [
+   "Guernsey has elected all 38 People's Deputies island-wide since 2020 (each voter may cast up to 38 votes); the Central Returning Officer's declaration gives island-wide totals only, so the Bailiwick of Guernsey electoral area is the single unit. Votes are candidate votes."
+  ]
+ },
+ "Guinea": {
+  "unit": "Prefecture",
+  "election_types": "Presidential",
+  "sources": [
+   "Commission Électorale Nationale Indépendante (provisional 2010 results, via the Wayback Machine)",
+   "geoBoundaries (prefecture and Conakry commune boundaries; WFP/OCHA)"
+  ],
+  "notes": [
+   "Guinea: 2010 presidential first round by circonscription électorale (33 prefectures and the 5 communes of Conakry), from the CENI's provisional results. The Supreme Court's definitive national results differ (Diallo 43.69%, Condé 18.25% definitive vs 39.72% and 20.67% provisional) and were not published by unit. Votes cast abroad keep Missing geometry."
+  ]
+ },
  "Guyana": {
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Guyana Elections Commission"
+   "Guyana Elections Commission",
+   "GADM 4.1 (region boundaries)"
   ]
  },
  "Honduras": {
@@ -415,7 +577,8 @@
   "sources": [
    "Respective State and Union Territory Election Commissions",
    "Election Commission of India (Form 20)",
-   "Trivedi Centre for Political Data (candidate lists)"
+   "Trivedi Centre for Political Data (candidate lists)",
+   "DataMeet (assembly constituency boundaries, digitised from ECI maps)"
   ],
   "notes": [
    "Thiessen polygons are generated separately by region, given substantial variation in how results are reported, digitized, and geocoded across states and union territories.",
@@ -426,7 +589,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Komisi Pemilihan Umum Republik Indonesia"
+   "Komisi Pemilihan Umum Republik Indonesia",
+   "OCHA common operational datasets (kabupaten/kota boundaries; Badan Pusat Statistik)"
   ],
   "notes": [
    "Villages are matched to boundaries via a two-step process, whereby the name of the village is geocoded and the resulting latitude-longitude are matched to village boundaries.",
@@ -454,7 +618,9 @@
   "sources": [
    "Oireachtas",
    "Department of Housing, Local Government and Heritage",
-   "Ordnance Survey Ireland (boundaries)"
+   "Ordnance Survey Ireland (boundaries)",
+   "Central Statistics Office (Census 2011 constituency and electoral-division boundaries)",
+   "Electoral (Amendment) (No. 2) Act 1998 and Electoral (Amendment) Act 2005 (constituency schedules, for constituency-to-county assignment)"
   ],
   "notes": [
    "All votes reported are for first-preference."
@@ -507,7 +673,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Electoral Commission of Jamaica"
+   "Electoral Commission of Jamaica",
+   "OCHA common operational datasets (parish boundaries; Social Development Commission)"
   ]
  },
  "Japan": {
@@ -518,11 +685,34 @@
    "国土交通省 国土数値情報 (Ministry of Land, Infrastructure, Transport and Tourism, National Land Numerical Information) (boundaries)"
   ]
  },
+ "Jersey": {
+  "unit": "Constituency / Parish",
+  "election_types": "Legislative",
+  "sources": [
+   "States Greffe, vote.je (official results)",
+   "GADM 4.1 (parish boundaries)"
+  ],
+  "notes": [
+   "Jersey's States Assembly 2026: Senators (island-wide), Constables (one per parish) and Deputies (9 constituencies) are separate contests in special_type. Votes are candidate votes (multi-member contests give each voter several votes), so total_votes is votes cast, not voters. Party labels are not given in the official results and are recorded as 'Party not reported'. The three St Helier constituencies have no open boundary data and share the St Helier parish polygon."
+  ]
+ },
+ "Kazakhstan": {
+  "unit": "Region",
+  "election_types": "Presidential",
+  "sources": [
+   "Центральная избирательная комиссия Республики Казахстан (Central Election Commission of Kazakhstan)",
+   "geoBoundaries (region boundaries; OpenStreetMap)"
+  ],
+  "notes": [
+   "Kazakhstan: presidential elections of 2011 and 2015 by region (14 oblasts plus the cities of Astana and Almaty), from the Central Election Commission's published result decrees. Elections are weakly competitive. Later elections (2019, 2022, Mazhilis 2016-2026) are not included because the CEC's regional tables for them are no longer published or archived."
+  ]
+ },
  "Kenya": {
   "unit": "Polling Station",
   "election_types": "Presidential",
   "sources": [
-   "Independent Electoral and Boundaries Commission (scraped by Rod Alence)"
+   "Independent Electoral and Boundaries Commission (scraped by Rod Alence)",
+   "OCHA common operational datasets (constituency boundaries; IEBC 2012)"
   ]
  },
  "Kosovo": {
@@ -556,7 +746,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "موقع وزارة الداخلية والبلديات اللبنانية (Ministry of Interior and Municipalities)"
+   "موقع وزارة الداخلية والبلديات اللبنانية (Ministry of Interior and Municipalities)",
+   "OCHA common operational datasets (kaza boundaries)"
   ],
   "notes": [
    "\"Abroad\" special type inferred using place names in NAME3, some of which are locations definitively outside Lebanon. The 2022 election publishes no polling-station coordinates, so 2022 stations are located by two routes recorded in geometry_type_b: reuse of a 2018 station coordinate where the station recurs, and fresh geocoding of the building name otherwise. Of 6,860 in-country units, 4,937 reuse a 2018 station and 556 are freshly geocoded to the building (80.1% station level); the remaining 1,367 fall back to a locality centroid (1,154 from 2018, 213 geocoded) because the source names the venue only generically, e.g. \"the public school\". Every in-country 2022 unit has a location; rows still marked Missing are out-of-country (\"Abroad\") voting, which has no location in Lebanon by construction."
@@ -575,6 +766,17 @@
   "sources": [
    "National Elections Commission",
    "geoBoundaries (boundaries)"
+  ]
+ },
+ "Libya": {
+  "unit": "Polling Station",
+  "election_types": "Legislative",
+  "sources": [
+   "High National Elections Commission, HNEC (2014 results site, via the Wayback Machine and a 2025 scrape)",
+   "Libya sub-constituency boundaries (ArcGIS file, 2017; provenance undocumented)"
+  ],
+  "notes": [
+   "Libya: 2014 House of Representatives election by polling station, from the High National Elections Commission's results site (archived). Candidates ran as individuals. Each station takes the polygon of the sub-constituency (general-seat district) containing its centre; women's-seat contests overlay the general districts. Out-of-country, count-centre and displaced-persons-camp centres keep Missing geometry. Areas where voting did not take place in 2014 (e.g. Derna; the Amazigh boycott districts) have no rows."
   ]
  },
  "Liechtenstein": {
@@ -606,7 +808,8 @@
   "election_types": "Legislative, Presidential",
   "sources": [
    "Commission électorale nationale indépendante pour la transition",
-   "Commission Électorale Nationale Indépendante"
+   "Commission Électorale Nationale Indépendante",
+   "OCHA common operational datasets (district boundaries; BNGRC)"
   ],
   "notes": [
    "2018 election aggregate vote counts differ from official reports, but candidate rank order and second round results are the same."
@@ -675,6 +878,17 @@
    "Comisia Electorală Centrală a Republicii Moldova"
   ]
  },
+ "Monaco": {
+  "unit": "National",
+  "election_types": "Legislative",
+  "sources": [
+   "Journal de Monaco (official gazette)",
+   "geoBoundaries (country outline)"
+  ],
+  "notes": [
+   "Monaco elects the National Council (24 seats) in one national constituency (panachage; each voter may vote for up to 24 candidates). The official results (Journal de Monaco, 10 February 2023) are national only, so the country is the single unit; votes are candidate votes."
+  ]
+ },
  "Mongolia": {
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
@@ -686,7 +900,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "Državna izborna komisija - Crna Gora"
+   "Državna izborna komisija - Crna Gora",
+   "GADM 4.1 (municipality boundaries)"
   ]
  },
  "Morocco": {
@@ -726,7 +941,8 @@
   "election_types": "Legislative, Presidential",
   "sources": [
    "The Institute for Public Policy Research",
-   "Electoral Commission of Namibia"
+   "Electoral Commission of Namibia",
+   "OCHA common operational datasets (region boundaries; Namibia Statistics Agency)"
   ]
  },
  "Nepal": {
@@ -751,6 +967,17 @@
    "Election results at the municipality level for 2017 due to incomplete polling station results."
   ]
  },
+ "New Caledonia": {
+  "unit": "Polling Station",
+  "election_types": "Provincial",
+  "sources": [
+   "Haut-commissariat de la République en Nouvelle-Calédonie (final results)",
+   "GADM 4.1 (commune boundaries)"
+  ],
+  "notes": [
+   "New Caledonia: provincial elections of 28 June 2026 (the three provincial assemblies, whose members also form the Congress), by polling station (bureau de vote) from the High Commission's final results. election_type 'Regional Parliament', special_type = province. Bureaux take their commune polygon (GADM 4.1 communes; Poya is split between the North and South provinces), applied uniformly."
+  ]
+ },
  "New Zealand": {
   "unit": "Polling Station",
   "election_types": "Legislative, Referendum",
@@ -766,7 +993,8 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative",
   "sources": [
-   "Independent National Electoral Commission"
+   "Independent National Electoral Commission",
+   "OCHA common operational datasets (LGA boundaries; Office of the Surveyor General of the Federation)"
   ],
   "notes": [
    "OCR errors in election results lead to known (corrected) and potentially unknown (uncorrected) cases of incorrect party abbreviations."
@@ -796,7 +1024,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Election Commission of Pakistan (scraped by Colin Cookman)"
+   "Election Commission of Pakistan (scraped by Colin Cookman)",
+   "Aiwan-e-Jamhoor (2018 National Assembly delimitation layer on geoBoundaries districts)"
   ],
   "notes": [
    "Supplementary shapefiles for Pakistan are provided at the NAME2_b (constituency) level."
@@ -814,7 +1043,8 @@
   "unit": "Electoral Circuit",
   "election_types": "Legislative, Presidential, Referendum",
   "sources": [
-   "Electoral Tribunal of Panama"
+   "Electoral Tribunal of Panama",
+   "INEC, Instituto Nacional de Estadística y Censo (2010 census corregimiento boundaries)"
   ],
   "notes": [
    "Corregimientos are geolocated using ESRI, then matched to 2010 census boundaries."
@@ -843,7 +1073,8 @@
   "unit": "Polling Station",
   "election_types": "Andean Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Oficina Nacional de Procesos Electorales"
+   "Oficina Nacional de Procesos Electorales",
+   "INEI, Instituto Nacional de Estadística e Informática (2017 census district boundaries, via GeoGPS Perú)"
   ]
  },
  "Philippines": {
@@ -878,6 +1109,17 @@
    "Parish boundaries from 2001 are used for pre-2001 years."
   ]
  },
+ "Puerto Rico": {
+  "unit": "Electoral Unit (electoral unit rows; station cells for 9 House-district contests, precinct elsewhere)",
+  "election_types": "Legislative (Resident Commissioner), Regional (governor, legislature), Local, Referendum",
+  "sources": [
+   "Comisión Estatal de Elecciones (2024 general count)",
+   "U.S. Census Bureau TIGER 2020 voting districts (dissolved to precincts)"
+  ],
+  "notes": [
+   "Puerto Rico 2024: results by electoral unit (unidad electoral) from the State Elections Commission (CEE) results files. Geometry is set per contest: where the units with a located polling place (NCES school geocodes, or ESRI geocodes of the CEE's address list, checked against the address's barrio and the unit's precinct) hold at least 90% of the contest's ordinary-unit votes, each unit gets a Voronoi station cell drawn inside its precinct (9 House districts); otherwise every unit is mapped to its containing precinct polygon (Census 2020 voting districts dissolved by precinct; the municipio where the 2022 redistribution renumbered, split or moved precincts). Special units (mail, early/absentee, home, prison, manual count, added by hand) keep Missing geometry. The Resident Commissioner (Puerto Rico's seat in the U.S. House) is the national lower-house contest; the governor and the Puerto Rico legislature are labelled as regional contests, mayors and municipal legislatures as local. The non-binding presidential straw vote is not included."
+  ]
+ },
  "Romania": {
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
@@ -895,7 +1137,8 @@
    "GIS-Lab",
    "Центральная избирательная комиссия Российской Федерации (Central Election Commission of the Russian Federation, scraped by clockblocker/elections)",
    "Electoral Graphics",
-   "Shukshin"
+   "Shukshin",
+   "GADM 4.1 (federal subject and district boundaries)"
   ],
   "notes": [
    "Systematic missingness of polling station coordinates by region means that Thiessen polygons are generated separately by region by year. This is also necessary to address Russian annexation of Crimea and Sevastopol.",
@@ -914,11 +1157,34 @@
   "unit": "Constituency",
   "election_types": "Legislative"
  },
+ "San Marino": {
+  "unit": "Municipality (castello)",
+  "election_types": "Legislative",
+  "sources": [
+   "Segreteria di Stato per gli Affari Interni, elezioni.sm",
+   "geoBoundaries (castello boundaries)"
+  ],
+  "notes": [
+   "San Marino's Great and General Council (60 seats, single national PR constituency) is reported by castello (9 municipalities) plus three abroad sections (Estero Città, Estero Borgo Maggiore, Estero Serravalle) that are kept with Missing geometry. 'Coalition-only' options are ballots marked only for a coalition symbol, reported separately by the electoral office."
+  ]
+ },
+ "Sao Tome and Principe": {
+  "unit": "National",
+  "election_types": "Legislative",
+  "sources": [
+   "Tribunal Constitucional (edital of the general count)",
+   "geoBoundaries (country outline)"
+  ],
+  "notes": [
+   "São Tomé and Príncipe 2026 legislative election as one national unit: the Constitutional Court's general tally (edital) is the only official result published online; district results (7 constituencies) are not published online."
+  ]
+ },
  "Senegal": {
   "unit": "Polling Station",
   "election_types": "Legislative",
   "sources": [
-   "Conseil Constitutionnel"
+   "Conseil Constitutionnel",
+   "OCHA common operational datasets (département boundaries; ANAT)"
   ],
   "notes": [
    "Election data are incomplete; Thiessen polygons generated within department boundaries for completed reports."
@@ -985,7 +1251,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, Presidential",
   "sources": [
-   "중앙선거관리위원회 (National Election Commission)"
+   "중앙선거관리위원회 (National Election Commission)",
+   "admdongkor, vuski (eup/myeon/dong boundaries derived from Statistics Korea SGIS)"
   ]
  },
  "Spain": {
@@ -1037,7 +1304,8 @@
   "unit": "Polling Station",
   "election_types": "Legislative, National Assembly, Presidential, Referendum",
   "sources": [
-   "中央選舉委員會 (Central Election Commission, Taiwan)"
+   "中央選舉委員會 (Central Election Commission, Taiwan)",
+   "內政部統計處 SEGIS (Ministry of the Interior, Department of Statistics) (2009 and 2012 township boundaries, via ronnywang/twgeojson)"
   ],
   "notes": [
    "Due to extant issues with the data.gov.tw data downloading functionality, village boundaries from 2025 are used for the 2022 local elections.",
@@ -1060,7 +1328,8 @@
   "unit": "Parliamentary Constituency",
   "election_types": "Legislative",
   "sources": [
-   "Elections And Boundaries Commission"
+   "Elections And Boundaries Commission",
+   "GADM 4.1 (municipal corporation and Tobago boundaries)"
   ]
  },
  "Tunisia": {
@@ -1081,7 +1350,8 @@
   "unit": "Polling Station",
   "election_types": "Presidential",
   "sources": [
-   "Uganda Elections Data Portal"
+   "Uganda Elections Data Portal",
+   "OCHA common operational datasets (2020 district boundaries; Uganda Bureau of Statistics)"
   ]
  },
  "Ukraine": {
@@ -1120,7 +1390,8 @@
   "election_types": "Legislative, Presidential, Primary, Referendum",
   "sources": [
    "Corte Electoral",
-   "ale-uy (2019 results)"
+   "ale-uy (2019 results)",
+   "GADM 4.1 (department boundaries)"
   ],
   "notes": [
    "Results duplicated for \"Presidential\" and \"Legislative\" due to double simultaneous voting.",

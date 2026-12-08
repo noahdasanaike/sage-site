@@ -4,9 +4,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Polling station election results for 134 countries | SAGE</title>
-    <meta name="description"
-        content="Free, geocoded election results at the polling station or the smallest published unit for 134 countries from 1948 to 2026, with boundaries. The results can be downloaded as CSV, GeoPackage, Parquet, or R files, or loaded with the R and Python packages." />
+    <title>Polling station election results for 154 countries | SAGE</title>
+    <meta name="description" content="Free, geocoded election results at the polling station or the smallest published unit for 154 countries from 1948 to 2026, with boundaries. The results can be downloaded as CSV, GeoPackage, Parquet, or R files, or loaded with the R and Python packages." />
     <link rel="canonical" href="https://sage-elections.com/" />
 
     <!-- schema.org/Dataset markup -> Google Dataset Search indexing.
@@ -17,7 +16,7 @@
       "@type": "Dataset",
       "name": "The Small-Area Global Elections (SAGE) Dataset",
       "alternateName": "SAGE",
-      "description": "Lower-house, presidential, regional, local, and referendum election returns for 134 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain more than 32 billion votes in more than 21 million polling units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
+      "description": "Lower-house, presidential, regional, local, and referendum election returns for 154 countries and territories at the smallest unit that each electoral authority publishes, which for most countries is a polling station with fewer than a thousand voters. In SAGE, the units are geocoded, and party and candidate identifiers are harmonized across languages. The data contain more than 32 billion votes in more than 21 million polling units between 1948 and 2026. The data are distributed as partitioned Parquet, GeoParquet polygons, and native R sf objects, with companion R and Python packages.",
       "url": "https://sage-elections.com/",
       "sameAs": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L",
       "identifier": "https://doi.org/10.7910/DVN/YGJR1L",
@@ -31,7 +30,7 @@
       },
       "includedInDataCatalog": { "@type": "DataCatalog", "name": "Harvard Dataverse" },
       "temporalCoverage": "1948/2026",
-      "spatialCoverage": "Global (134 countries and territories)",
+      "spatialCoverage": "Global (154 countries and territories)",
       "distribution": [
         { "@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://storage.googleapis.com/sage-archive/parquet/" },
         { "@type": "DataDownload", "encodingFormat": "application/zip", "contentUrl": "https://storage.googleapis.com/sage-archive/zip/" }
@@ -268,20 +267,17 @@
         }
 
         @media (max-width: 600px) {
-
             /* phones: country, years and the page button; the numbers are in the opened row */
-            #coverage-head th:nth-child(3),
-            #coverage-head th:nth-child(4),
-            #coverage-head th:nth-child(5),
-            #coverage-head th:nth-child(6),
-            #coverage-body>tr:not(.cov-detail)>td:nth-child(3),
-            #coverage-body>tr:not(.cov-detail)>td:nth-child(4),
-            #coverage-body>tr:not(.cov-detail)>td:nth-child(5),
-            #coverage-body>tr:not(.cov-detail)>td:nth-child(6) {
+            #coverage-head th:nth-child(3), #coverage-head th:nth-child(4),
+            #coverage-head th:nth-child(5), #coverage-head th:nth-child(6),
+            #coverage-body > tr:not(.cov-detail) > td:nth-child(3),
+            #coverage-body > tr:not(.cov-detail) > td:nth-child(4),
+            #coverage-body > tr:not(.cov-detail) > td:nth-child(5),
+            #coverage-body > tr:not(.cov-detail) > td:nth-child(6) {
                 display: none;
             }
 
-            #coverage-body>tr.cov-country>td:first-child {
+            #coverage-body > tr.cov-country > td:first-child {
                 white-space: nowrap;
             }
 
@@ -290,19 +286,15 @@
             }
 
             /* opened country: keep year, type, units, located share and downloads */
-            .coverage-table table.cov-years th:nth-child(3),
-            .coverage-table table.cov-years td:nth-child(3),
-            .coverage-table table.cov-years th:nth-child(4),
-            .coverage-table table.cov-years td:nth-child(4),
-            .coverage-table table.cov-years th:nth-child(7),
-            .coverage-table table.cov-years td:nth-child(7),
-            .coverage-table table.cov-years th:nth-child(8),
-            .coverage-table table.cov-years td:nth-child(8) {
+            .coverage-table table.cov-years th:nth-child(3), .coverage-table table.cov-years td:nth-child(3),
+            .coverage-table table.cov-years th:nth-child(4), .coverage-table table.cov-years td:nth-child(4),
+            .coverage-table table.cov-years th:nth-child(7), .coverage-table table.cov-years td:nth-child(7),
+            .coverage-table table.cov-years th:nth-child(8), .coverage-table table.cov-years td:nth-child(8) {
                 display: none;
             }
 
             /* the opened table scrolls on its own and does not widen the main table */
-            #coverage-body>tr.cov-detail>td {
+            #coverage-body > tr.cov-detail > td {
                 max-width: 0;
                 padding-left: 8px;
             }
@@ -316,7 +308,7 @@
             text-align: left;
         }
 
-        .dl-table tr.cov-country>td:first-child {
+        .dl-table tr.cov-country > td:first-child {
             white-space: nowrap;
         }
 
@@ -491,21 +483,11 @@
     </header>
 
     <figure class="globe">
-        <canvas id="globe" width="240" height="240"
-            aria-label="A spinning globe with a sample of SAGE unit locations"></canvas>
+        <canvas id="globe" width="240" height="240" aria-label="A spinning globe with a sample of SAGE unit locations"></canvas>
     </figure>
     <style>
-        figure.globe {
-            margin: 0.5em auto 1.2em;
-            text-align: center;
-        }
-
-        figure.globe canvas {
-            width: 240px;
-            height: 240px;
-            cursor: grab;
-            touch-action: none;
-        }
+        figure.globe { margin: 0.5em auto 1.2em; text-align: center; }
+        figure.globe canvas { width: 240px; height: 240px; cursor: grab; touch-action: none; }
     </style>
     <script>
         (function () {
@@ -593,8 +575,7 @@
         })();
     </script>
 
-    <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now
-            many other elections!)</span> for 134 countries at the
+    <p>SAGE contains lower-house parliamentary and presidential election returns <span style="color:#750014;">(and now many other elections!)</span> for 154 countries at the
         smallest unit published by each electoral authority, which for most countries is at the polling station-level
         with fewer
         than a thousand voters each. In
@@ -685,1359 +666,202 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         <table class="coverage-table">
             <thead id="coverage-head"></thead>
             <tbody id="coverage-body">
-                <tr>
-                    <td><a class="cov-page" href="/afghanistan/">Afghanistan</a></td>
-                    <td>2018&ndash;2019</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/afghanistan/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/albania/">Albania</a></td>
-                    <td>2017&ndash;2025</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/albania/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/argentina/">Argentina</a></td>
-                    <td>2011&ndash;2025</td>
-                    <td class="num">8</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/argentina/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/armenia/">Armenia</a></td>
-                    <td>2012&ndash;2026</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/armenia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/australia/">Australia</a></td>
-                    <td>2004&ndash;2025</td>
-                    <td class="num">17</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/australia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/austria/">Austria</a></td>
-                    <td>1999&ndash;2024</td>
-                    <td class="num">18</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/austria/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/bangladesh/">Bangladesh</a></td>
-                    <td>2018&ndash;2026</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/bangladesh/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/barbados/">Barbados</a></td>
-                    <td>2022&ndash;2026</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/barbados/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/belgium/">Belgium</a></td>
-                    <td>2014&ndash;2024</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/belgium/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/belize/">Belize</a></td>
-                    <td>1984&ndash;2025</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/belize/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/benin/">Benin</a></td>
-                    <td>2023&ndash;2026</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/benin/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/bhutan/">Bhutan</a></td>
-                    <td>2018</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/bhutan/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/bolivia/">Bolivia</a></td>
-                    <td>2019&ndash;2025</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/bolivia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/bosnia-and-herzegovina/">Bosnia and Herzegovina</a></td>
-                    <td>2018&ndash;2022</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/bosnia-and-herzegovina/"><span
-                                class="pb-long">country </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/botswana/">Botswana</a></td>
-                    <td>2014&ndash;2019</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/botswana/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/brazil/">Brazil</a></td>
-                    <td>1998&ndash;2026</td>
-                    <td class="num">26</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/brazil/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/bulgaria/">Bulgaria</a></td>
-                    <td>2013&ndash;2026</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/bulgaria/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/cabo-verde/">Cabo Verde</a></td>
-                    <td>2021&ndash;2026</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/cabo-verde/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/cambodia/">Cambodia</a></td>
-                    <td>2013</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/cambodia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/canada/">Canada</a></td>
-                    <td>1997&ndash;2025</td>
-                    <td class="num">17</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/canada/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/chile/">Chile</a></td>
-                    <td>2013&ndash;2025</td>
-                    <td class="num">9</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/chile/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/colombia/">Colombia</a></td>
-                    <td>2018&ndash;2026</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/colombia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/costa-rica/">Costa Rica</a></td>
-                    <td>2018&ndash;2022</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/costa-rica/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/croatia/">Croatia</a></td>
-                    <td>2011&ndash;2025</td>
-                    <td class="num">12</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/croatia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/cyprus/">Cyprus</a></td>
-                    <td>2001&ndash;2026</td>
-                    <td class="num">17</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/cyprus/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/czechia/">Czechia</a></td>
-                    <td>2002&ndash;2025</td>
-                    <td class="num">24</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/czechia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/democratic-republic-of-the-congo/">Democratic Republic of the
-                            Congo</a></td>
-                    <td>2023</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/democratic-republic-of-the-congo/"><span
-                                class="pb-long">country </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/denmark/">Denmark</a></td>
-                    <td>1979&ndash;2026</td>
-                    <td class="num">31</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/denmark/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/dominica/">Dominica</a></td>
-                    <td>2014&ndash;2022</td>
-                    <td class="num">6</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/dominica/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/dominican-republic/">Dominican Republic</a></td>
-                    <td>2000&ndash;2024</td>
-                    <td class="num">10</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/dominican-republic/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/ecuador/">Ecuador</a></td>
-                    <td>2002&ndash;2025</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/ecuador/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/egypt/">Egypt</a></td>
-                    <td>2014&ndash;2018</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/egypt/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/el-salvador/">El Salvador</a></td>
-                    <td>2014&ndash;2021</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/el-salvador/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/estonia/">Estonia</a></td>
-                    <td>2011&ndash;2023</td>
-                    <td class="num">8</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/estonia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/fiji/">Fiji</a></td>
-                    <td>2022</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/fiji/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/finland/">Finland</a></td>
-                    <td>2003&ndash;2024</td>
-                    <td class="num">17</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/finland/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/france/">France</a></td>
-                    <td>2002&ndash;2024</td>
-                    <td class="num">20</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/france/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/gambia/">Gambia</a></td>
-                    <td>2021</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/gambia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/georgia/">Georgia</a></td>
-                    <td>2012&ndash;2024</td>
-                    <td class="num">13</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/georgia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/germany/">Germany</a></td>
-                    <td>1998&ndash;2025</td>
-                    <td class="num">11</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/germany/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/ghana/">Ghana</a></td>
-                    <td>2012&ndash;2024</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/ghana/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/greece/">Greece</a></td>
-                    <td>2012&ndash;2023</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/greece/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/greenland/">Greenland</a></td>
-                    <td>2005&ndash;2026</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/greenland/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/grenada/">Grenada</a></td>
-                    <td>2022</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/grenada/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/guatemala/">Guatemala</a></td>
-                    <td>2023</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/guatemala/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/guyana/">Guyana</a></td>
-                    <td>2015&ndash;2025</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/guyana/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/honduras/">Honduras</a></td>
-                    <td>2021</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/honduras/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/hong-kong/">Hong Kong</a></td>
-                    <td>2016&ndash;2021</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/hong-kong/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/hungary/">Hungary</a></td>
-                    <td>2002&ndash;2026</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/hungary/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/iceland/">Iceland</a></td>
-                    <td>1952&ndash;2024</td>
-                    <td class="num">35</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/iceland/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/india/">India</a></td>
-                    <td>2019&ndash;2024</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/india/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/indonesia/">Indonesia</a></td>
-                    <td>2019&ndash;2024</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/indonesia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/iran/">Iran</a></td>
-                    <td>2017</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/iran/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/iraq/">Iraq</a></td>
-                    <td>2021</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/iraq/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/ireland/">Ireland</a></td>
-                    <td>2002&ndash;2025</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/ireland/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/isle-of-man/">Isle of Man</a></td>
-                    <td>2016&ndash;2026</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/isle-of-man/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/israel/">Israel</a></td>
-                    <td>2006&ndash;2022</td>
-                    <td class="num">8</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/israel/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/italy/">Italy</a></td>
-                    <td>1948&ndash;2022</td>
-                    <td class="num">53</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/italy/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/ivory-coast/">Ivory Coast</a></td>
-                    <td>2025</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/ivory-coast/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/jamaica/">Jamaica</a></td>
-                    <td>2007&ndash;2025</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/jamaica/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/japan/">Japan</a></td>
-                    <td>2009&ndash;2026</td>
-                    <td class="num">13</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/japan/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/kenya/">Kenya</a></td>
-                    <td>2022</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/kenya/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/kosovo/">Kosovo</a></td>
-                    <td>2017&ndash;2026</td>
-                    <td class="num">7</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/kosovo/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/kyrgyzstan/">Kyrgyzstan</a></td>
-                    <td>2015&ndash;2025</td>
-                    <td class="num">11</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/kyrgyzstan/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/latvia/">Latvia</a></td>
-                    <td>2014&ndash;2026</td>
-                    <td class="num">10</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/latvia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/lebanon/">Lebanon</a></td>
-                    <td>2018&ndash;2022</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/lebanon/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/lesotho/">Lesotho</a></td>
-                    <td>2017&ndash;2022</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/lesotho/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/liberia/">Liberia</a></td>
-                    <td>2011&ndash;2023</td>
-                    <td class="num">9</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/liberia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/liechtenstein/">Liechtenstein</a></td>
-                    <td>2001&ndash;2025</td>
-                    <td class="num">24</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/liechtenstein/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/lithuania/">Lithuania</a></td>
-                    <td>2016&ndash;2024</td>
-                    <td class="num">8</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/lithuania/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/luxembourg/">Luxembourg</a></td>
-                    <td>2004&ndash;2023</td>
-                    <td class="num">11</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/luxembourg/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/madagascar/">Madagascar</a></td>
-                    <td>2018&ndash;2024</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/madagascar/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/malawi/">Malawi</a></td>
-                    <td>2019&ndash;2025</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/malawi/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/malaysia/">Malaysia</a></td>
-                    <td>2008&ndash;2022</td>
-                    <td class="num">6</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/malaysia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/maldives/">Maldives</a></td>
-                    <td>2024</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/maldives/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/malta/">Malta</a></td>
-                    <td>2003&ndash;2026</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/malta/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/mauritania/">Mauritania</a></td>
-                    <td>2024</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/mauritania/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/mexico/">Mexico</a></td>
-                    <td>1991&ndash;2024</td>
-                    <td class="num">17</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/mexico/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/moldova/">Moldova</a></td>
-                    <td>2014&ndash;2025</td>
-                    <td class="num">12</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/moldova/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/mongolia/">Mongolia</a></td>
-                    <td>2020&ndash;2021</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/mongolia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/montenegro/">Montenegro</a></td>
-                    <td>2020&ndash;2023</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/montenegro/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/morocco/">Morocco</a></td>
-                    <td>2016&ndash;2026</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/morocco/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/mozambique/">Mozambique</a></td>
-                    <td>1994&ndash;2009</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/mozambique/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/myanmar/">Myanmar</a></td>
-                    <td>2010&ndash;2015</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/myanmar/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/namibia/">Namibia</a></td>
-                    <td>2014&ndash;2024</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/namibia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/nepal/">Nepal</a></td>
-                    <td>2017&ndash;2026</td>
-                    <td class="num">3</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/nepal/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/netherlands/">Netherlands</a></td>
-                    <td>2010&ndash;2025</td>
-                    <td class="num">15</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/netherlands/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/new-zealand/">New Zealand</a></td>
-                    <td>1996&ndash;2023</td>
-                    <td class="num">10</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/new-zealand/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/nicaragua/">Nicaragua</a></td>
-                    <td>2001</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/nicaragua/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/nigeria/">Nigeria</a></td>
-                    <td>2019</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/nigeria/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/north-macedonia/">North Macedonia</a></td>
-                    <td>2016&ndash;2024</td>
-                    <td class="num">6</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/north-macedonia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/norway/">Norway</a></td>
-                    <td>2001&ndash;2025</td>
-                    <td class="num">11</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/norway/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/pakistan/">Pakistan</a></td>
-                    <td>2018</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/pakistan/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/palestine/">Palestine</a></td>
-                    <td>2006</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/palestine/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/panama/">Panama</a></td>
-                    <td>2004&ndash;2024</td>
-                    <td class="num">6</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/panama/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/papua-new-guinea/">Papua New Guinea</a></td>
-                    <td>1987&ndash;2017</td>
-                    <td class="num">7</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/papua-new-guinea/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/paraguay/">Paraguay</a></td>
-                    <td>2003&ndash;2018</td>
-                    <td class="num">7</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/paraguay/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/peru/">Peru</a></td>
-                    <td>2006&ndash;2026</td>
-                    <td class="num">21</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/peru/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/philippines/">Philippines</a></td>
-                    <td>2022&ndash;2025</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/philippines/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/poland/">Poland</a></td>
-                    <td>1990&ndash;2025</td>
-                    <td class="num">26</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/poland/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/portugal/">Portugal</a></td>
-                    <td>1976&ndash;2026</td>
-                    <td class="num">36</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/portugal/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/romania/">Romania</a></td>
-                    <td>2014&ndash;2025</td>
-                    <td class="num">9</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/romania/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/russia/">Russia</a></td>
-                    <td>2000&ndash;2024</td>
-                    <td class="num">16</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/russia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/saint-lucia/">Saint Lucia</a></td>
-                    <td>2021&ndash;2025</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/saint-lucia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/samoa/">Samoa</a></td>
-                    <td>2025</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/samoa/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/senegal/">Senegal</a></td>
-                    <td>2024</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/senegal/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/serbia/">Serbia</a></td>
-                    <td>2000&ndash;2022</td>
-                    <td class="num">12</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/serbia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/seychelles/">Seychelles</a></td>
-                    <td>2020&ndash;2025</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/seychelles/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/singapore/">Singapore</a></td>
-                    <td>2020&ndash;2025</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/singapore/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/slovakia/">Slovakia</a></td>
-                    <td>2002&ndash;2024</td>
-                    <td class="num">19</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/slovakia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/slovenia/">Slovenia</a></td>
-                    <td>2012&ndash;2026</td>
-                    <td class="num">8</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/slovenia/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/solomon-islands/">Solomon Islands</a></td>
-                    <td>2006&ndash;2019</td>
-                    <td class="num">10</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/solomon-islands/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/south-africa/">South Africa</a></td>
-                    <td>2004&ndash;2024</td>
-                    <td class="num">9</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/south-africa/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/south-korea/">South Korea</a></td>
-                    <td>2002&ndash;2025</td>
-                    <td class="num">21</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/south-korea/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/spain/">Spain</a></td>
-                    <td>1982&ndash;2026</td>
-                    <td class="num">26</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/spain/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/sri-lanka/">Sri Lanka</a></td>
-                    <td>2020&ndash;2024</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/sri-lanka/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/suriname/">Suriname</a></td>
-                    <td>2025</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/suriname/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/sweden/">Sweden</a></td>
-                    <td>2002&ndash;2026</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/sweden/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/switzerland/">Switzerland</a></td>
-                    <td>1971&ndash;2023</td>
-                    <td class="num">53</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/switzerland/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/taiwan/">Taiwan</a></td>
-                    <td>1995&ndash;2024</td>
-                    <td class="num">11</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/taiwan/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/thailand/">Thailand</a></td>
-                    <td>2023&ndash;2026</td>
-                    <td class="num">2</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/thailand/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/timor-leste/">Timor-Leste</a></td>
-                    <td>2018</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/timor-leste/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/trinidad-and-tobago/">Trinidad and Tobago</a></td>
-                    <td>2015&ndash;2025</td>
-                    <td class="num">7</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/trinidad-and-tobago/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/tunisia/">Tunisia</a></td>
-                    <td>2014</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/tunisia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/turkey/">Turkey</a></td>
-                    <td>2011&ndash;2023</td>
-                    <td class="num">7</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/turkey/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/uganda/">Uganda</a></td>
-                    <td>2006&ndash;2021</td>
-                    <td class="num">4</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/uganda/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/ukraine/">Ukraine</a></td>
-                    <td>2019</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/ukraine/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/united-kingdom/">United Kingdom</a></td>
-                    <td>2001&ndash;2024</td>
-                    <td class="num">13</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/united-kingdom/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/united-states-of-america/">United States of America</a></td>
-                    <td>1992&ndash;2024</td>
-                    <td class="num">14</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/united-states-of-america/"><span
-                                class="pb-long">country </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/uruguay/">Uruguay</a></td>
-                    <td>2014&ndash;2024</td>
-                    <td class="num">5</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/uruguay/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/vanuatu/">Vanuatu</a></td>
-                    <td>2002&ndash;2025</td>
-                    <td class="num">6</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/vanuatu/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/venezuela/">Venezuela</a></td>
-                    <td>2013</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/venezuela/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/zambia/">Zambia</a></td>
-                    <td>2021</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/zambia/"><span class="pb-long">country </span>page
-                            &rarr;</a></td>
-                </tr>
-                <tr>
-                    <td><a class="cov-page" href="/zimbabwe/">Zimbabwe</a></td>
-                    <td>2018</td>
-                    <td class="num">1</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
-                    <td class="page-cell"><a class="page-btn" href="/zimbabwe/"><span class="pb-long">country
-                            </span>page &rarr;</a></td>
-                </tr>
+                <tr><td><a class="cov-page" href="/afghanistan/">Afghanistan</a></td><td>2018&ndash;2019</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/afghanistan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/aland-islands/">Aland Islands</a></td><td>2019&ndash;2023</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/aland-islands/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/albania/">Albania</a></td><td>2017&ndash;2025</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/albania/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/andorra/">Andorra</a></td><td>2019&ndash;2023</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/andorra/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/angola/">Angola</a></td><td>2022</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/angola/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/argentina/">Argentina</a></td><td>2011&ndash;2025</td><td class="num">8</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/argentina/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/armenia/">Armenia</a></td><td>2012&ndash;2026</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/armenia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/australia/">Australia</a></td><td>2004&ndash;2025</td><td class="num">17</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/australia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/austria/">Austria</a></td><td>1999&ndash;2024</td><td class="num">18</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/austria/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/bangladesh/">Bangladesh</a></td><td>2018&ndash;2026</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/bangladesh/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/barbados/">Barbados</a></td><td>2022&ndash;2026</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/barbados/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/belarus/">Belarus</a></td><td>1994</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/belarus/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/belgium/">Belgium</a></td><td>2014&ndash;2024</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/belgium/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/belize/">Belize</a></td><td>1984&ndash;2025</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/belize/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/benin/">Benin</a></td><td>2023&ndash;2026</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/benin/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/bhutan/">Bhutan</a></td><td>2018</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/bhutan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/bolivia/">Bolivia</a></td><td>2019&ndash;2025</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/bolivia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/bosnia-and-herzegovina/">Bosnia and Herzegovina</a></td><td>2018&ndash;2022</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/bosnia-and-herzegovina/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/botswana/">Botswana</a></td><td>2014&ndash;2019</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/botswana/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/brazil/">Brazil</a></td><td>1998&ndash;2026</td><td class="num">26</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/brazil/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/bulgaria/">Bulgaria</a></td><td>2013&ndash;2026</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/bulgaria/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/burkina-faso/">Burkina Faso</a></td><td>2020</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/burkina-faso/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/cabo-verde/">Cabo Verde</a></td><td>2021&ndash;2026</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/cabo-verde/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/cambodia/">Cambodia</a></td><td>2013</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/cambodia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/cameroon/">Cameroon</a></td><td>2018</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/cameroon/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/canada/">Canada</a></td><td>1993&ndash;2026</td><td class="num">22</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/canada/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/chad/">Chad</a></td><td>2024</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/chad/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/chile/">Chile</a></td><td>2013&ndash;2025</td><td class="num">9</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/chile/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/colombia/">Colombia</a></td><td>2018&ndash;2026</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/colombia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/costa-rica/">Costa Rica</a></td><td>2018&ndash;2022</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/costa-rica/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/croatia/">Croatia</a></td><td>2011&ndash;2025</td><td class="num">12</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/croatia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/cyprus/">Cyprus</a></td><td>2001&ndash;2026</td><td class="num">17</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/cyprus/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/czechia/">Czechia</a></td><td>2002&ndash;2025</td><td class="num">24</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/czechia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/democratic-republic-of-the-congo/">Democratic Republic of the Congo</a></td><td>2023</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/democratic-republic-of-the-congo/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/denmark/">Denmark</a></td><td>1979&ndash;2026</td><td class="num">31</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/denmark/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/dominica/">Dominica</a></td><td>2014&ndash;2022</td><td class="num">6</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/dominica/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/dominican-republic/">Dominican Republic</a></td><td>2000&ndash;2024</td><td class="num">10</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/dominican-republic/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/ecuador/">Ecuador</a></td><td>2002&ndash;2025</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/ecuador/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/egypt/">Egypt</a></td><td>2014&ndash;2018</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/egypt/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/el-salvador/">El Salvador</a></td><td>2014&ndash;2021</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/el-salvador/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/estonia/">Estonia</a></td><td>2011&ndash;2023</td><td class="num">8</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/estonia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/faroe-islands/">Faroe Islands</a></td><td>2022</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/faroe-islands/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/fiji/">Fiji</a></td><td>2022</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/fiji/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/finland/">Finland</a></td><td>2003&ndash;2024</td><td class="num">17</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/finland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/france/">France</a></td><td>2002&ndash;2024</td><td class="num">20</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/france/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/french-polynesia/">French Polynesia</a></td><td>2023</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/french-polynesia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/gambia/">Gambia</a></td><td>2021</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/gambia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/georgia/">Georgia</a></td><td>2012&ndash;2024</td><td class="num">13</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/georgia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/germany/">Germany</a></td><td>1998&ndash;2025</td><td class="num">11</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/germany/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/ghana/">Ghana</a></td><td>2012&ndash;2024</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/ghana/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/gibraltar/">Gibraltar</a></td><td>2023</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/gibraltar/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/greece/">Greece</a></td><td>2012&ndash;2023</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/greece/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/greenland/">Greenland</a></td><td>2005&ndash;2026</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/greenland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/grenada/">Grenada</a></td><td>2022</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/grenada/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/guatemala/">Guatemala</a></td><td>2023</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/guatemala/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/guernsey/">Guernsey</a></td><td>2025</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/guernsey/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/guinea/">Guinea</a></td><td>2010</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/guinea/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/guyana/">Guyana</a></td><td>2015&ndash;2025</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/guyana/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/honduras/">Honduras</a></td><td>2021</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/honduras/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/hong-kong/">Hong Kong</a></td><td>2016&ndash;2021</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/hong-kong/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/hungary/">Hungary</a></td><td>2002&ndash;2026</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/hungary/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/iceland/">Iceland</a></td><td>1952&ndash;2024</td><td class="num">35</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/iceland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/india/">India</a></td><td>2019&ndash;2024</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/india/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/indonesia/">Indonesia</a></td><td>2019&ndash;2024</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/indonesia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/iran/">Iran</a></td><td>2017</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/iran/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/iraq/">Iraq</a></td><td>2021</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/iraq/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/ireland/">Ireland</a></td><td>2002&ndash;2025</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/ireland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/isle-of-man/">Isle of Man</a></td><td>2016&ndash;2026</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/isle-of-man/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/israel/">Israel</a></td><td>2006&ndash;2022</td><td class="num">8</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/israel/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/italy/">Italy</a></td><td>1948&ndash;2022</td><td class="num">53</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/italy/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/ivory-coast/">Ivory Coast</a></td><td>2025</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/ivory-coast/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/jamaica/">Jamaica</a></td><td>2007&ndash;2025</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/jamaica/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/japan/">Japan</a></td><td>2009&ndash;2026</td><td class="num">13</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/japan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/jersey/">Jersey</a></td><td>2026</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/jersey/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/kazakhstan/">Kazakhstan</a></td><td>2011&ndash;2015</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/kazakhstan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/kenya/">Kenya</a></td><td>2022</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/kenya/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/kosovo/">Kosovo</a></td><td>2017&ndash;2026</td><td class="num">7</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/kosovo/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/kyrgyzstan/">Kyrgyzstan</a></td><td>2015&ndash;2025</td><td class="num">11</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/kyrgyzstan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/latvia/">Latvia</a></td><td>2014&ndash;2026</td><td class="num">10</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/latvia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/lebanon/">Lebanon</a></td><td>2018&ndash;2022</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/lebanon/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/lesotho/">Lesotho</a></td><td>2017&ndash;2022</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/lesotho/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/liberia/">Liberia</a></td><td>2011&ndash;2023</td><td class="num">9</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/liberia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/libya/">Libya</a></td><td>2014</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/libya/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/liechtenstein/">Liechtenstein</a></td><td>2001&ndash;2025</td><td class="num">24</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/liechtenstein/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/lithuania/">Lithuania</a></td><td>2016&ndash;2024</td><td class="num">8</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/lithuania/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/luxembourg/">Luxembourg</a></td><td>2004&ndash;2023</td><td class="num">11</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/luxembourg/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/madagascar/">Madagascar</a></td><td>2018&ndash;2024</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/madagascar/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/malawi/">Malawi</a></td><td>2019&ndash;2025</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/malawi/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/malaysia/">Malaysia</a></td><td>2008&ndash;2022</td><td class="num">6</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/malaysia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/maldives/">Maldives</a></td><td>2024</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/maldives/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/malta/">Malta</a></td><td>2003&ndash;2026</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/malta/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/mauritania/">Mauritania</a></td><td>2024</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/mauritania/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/mexico/">Mexico</a></td><td>1991&ndash;2024</td><td class="num">17</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/mexico/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/moldova/">Moldova</a></td><td>2014&ndash;2025</td><td class="num">12</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/moldova/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/monaco/">Monaco</a></td><td>2023</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/monaco/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/mongolia/">Mongolia</a></td><td>2020&ndash;2021</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/mongolia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/montenegro/">Montenegro</a></td><td>2020&ndash;2023</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/montenegro/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/morocco/">Morocco</a></td><td>2016&ndash;2026</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/morocco/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/mozambique/">Mozambique</a></td><td>1994&ndash;2009</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/mozambique/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/myanmar/">Myanmar</a></td><td>2010&ndash;2015</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/myanmar/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/namibia/">Namibia</a></td><td>2014&ndash;2024</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/namibia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/nepal/">Nepal</a></td><td>2017&ndash;2026</td><td class="num">3</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/nepal/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/netherlands/">Netherlands</a></td><td>2010&ndash;2025</td><td class="num">15</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/netherlands/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/new-caledonia/">New Caledonia</a></td><td>2026</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/new-caledonia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/new-zealand/">New Zealand</a></td><td>1996&ndash;2023</td><td class="num">10</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/new-zealand/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/nicaragua/">Nicaragua</a></td><td>2001</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/nicaragua/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/nigeria/">Nigeria</a></td><td>2019</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/nigeria/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/north-macedonia/">North Macedonia</a></td><td>2016&ndash;2024</td><td class="num">6</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/north-macedonia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/norway/">Norway</a></td><td>2001&ndash;2025</td><td class="num">11</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/norway/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/pakistan/">Pakistan</a></td><td>2018</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/pakistan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/palestine/">Palestine</a></td><td>2006</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/palestine/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/panama/">Panama</a></td><td>2004&ndash;2024</td><td class="num">6</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/panama/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/papua-new-guinea/">Papua New Guinea</a></td><td>1987&ndash;2017</td><td class="num">7</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/papua-new-guinea/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/paraguay/">Paraguay</a></td><td>2003&ndash;2018</td><td class="num">7</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/paraguay/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/peru/">Peru</a></td><td>2006&ndash;2026</td><td class="num">21</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/peru/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/philippines/">Philippines</a></td><td>2022&ndash;2025</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/philippines/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/poland/">Poland</a></td><td>1990&ndash;2025</td><td class="num">26</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/poland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/portugal/">Portugal</a></td><td>1976&ndash;2026</td><td class="num">36</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/portugal/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/puerto-rico/">Puerto Rico</a></td><td>2024</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/puerto-rico/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/romania/">Romania</a></td><td>2014&ndash;2025</td><td class="num">9</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/romania/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/russia/">Russia</a></td><td>2000&ndash;2024</td><td class="num">16</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/russia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/saint-lucia/">Saint Lucia</a></td><td>2021&ndash;2025</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/saint-lucia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/samoa/">Samoa</a></td><td>2025</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/samoa/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/san-marino/">San Marino</a></td><td>2019&ndash;2024</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/san-marino/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/sao-tome-and-principe/">Sao Tome and Principe</a></td><td>2026</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/sao-tome-and-principe/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/senegal/">Senegal</a></td><td>2024</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/senegal/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/serbia/">Serbia</a></td><td>2000&ndash;2022</td><td class="num">12</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/serbia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/seychelles/">Seychelles</a></td><td>2020&ndash;2025</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/seychelles/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/singapore/">Singapore</a></td><td>2020&ndash;2025</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/singapore/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/slovakia/">Slovakia</a></td><td>2002&ndash;2024</td><td class="num">19</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/slovakia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/slovenia/">Slovenia</a></td><td>2012&ndash;2026</td><td class="num">8</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/slovenia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/solomon-islands/">Solomon Islands</a></td><td>2006&ndash;2019</td><td class="num">10</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/solomon-islands/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/south-africa/">South Africa</a></td><td>2004&ndash;2024</td><td class="num">9</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/south-africa/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/south-korea/">South Korea</a></td><td>2002&ndash;2025</td><td class="num">21</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/south-korea/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/spain/">Spain</a></td><td>1982&ndash;2026</td><td class="num">26</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/spain/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/sri-lanka/">Sri Lanka</a></td><td>2020&ndash;2024</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/sri-lanka/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/suriname/">Suriname</a></td><td>2025</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/suriname/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/sweden/">Sweden</a></td><td>2002&ndash;2026</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/sweden/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/switzerland/">Switzerland</a></td><td>1971&ndash;2023</td><td class="num">53</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/switzerland/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/taiwan/">Taiwan</a></td><td>1995&ndash;2024</td><td class="num">11</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/taiwan/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/thailand/">Thailand</a></td><td>2023&ndash;2026</td><td class="num">2</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/thailand/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/timor-leste/">Timor-Leste</a></td><td>2018</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/timor-leste/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/trinidad-and-tobago/">Trinidad and Tobago</a></td><td>2015&ndash;2025</td><td class="num">7</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/trinidad-and-tobago/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/tunisia/">Tunisia</a></td><td>2014</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/tunisia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/turkey/">Turkey</a></td><td>2011&ndash;2023</td><td class="num">7</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/turkey/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/uganda/">Uganda</a></td><td>2006&ndash;2021</td><td class="num">4</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/uganda/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/ukraine/">Ukraine</a></td><td>2019</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/ukraine/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/united-kingdom/">United Kingdom</a></td><td>2001&ndash;2024</td><td class="num">13</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/united-kingdom/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/united-states-of-america/">United States of America</a></td><td>1992&ndash;2024</td><td class="num">14</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/united-states-of-america/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/uruguay/">Uruguay</a></td><td>2014&ndash;2024</td><td class="num">5</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/uruguay/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/vanuatu/">Vanuatu</a></td><td>2002&ndash;2025</td><td class="num">6</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/vanuatu/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/venezuela/">Venezuela</a></td><td>2013</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/venezuela/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/zambia/">Zambia</a></td><td>2021</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/zambia/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
+                <tr><td><a class="cov-page" href="/zimbabwe/">Zimbabwe</a></td><td>2018</td><td class="num">1</td><td></td><td></td><td></td><td class="page-cell"><a class="page-btn" href="/zimbabwe/"><span class="pb-long">country </span>page &rarr;</a></td></tr>
             </tbody>
         </table>
     </div>
 
     <div class="version-section" id="changelog">
         <div class="version-header">
+            <h3 class="version-title">Release V2.0.2</h3>
+            <span class="version-date">December 8, 2026</span>
+        </div>
+        <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v202')">changelog headlines</button>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v202-december-8th-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
+                href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>]</p>
+        <div id="changelog-v202" class="abstract-content">
+            <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
+                <li>Located the elections that had no geometry, or that fell below the 90% rule, in 47 more countries: 15 in Latin America, 14 in Asia, Russia and the Middle East, and 18 in
+                    the Anglosphere, Africa, the Caribbean and Europe (older elections in Albania, Iceland,
+                    Montenegro and Switzerland). About 5.0 billion votes that had no location are now located</li>
+                <li>Added 20 countries and territories: Åland Islands, Andorra, Angola, Belarus, Burkina Faso,
+                    Cameroon, Chad, Faroe Islands, French Polynesia, Gibraltar, Guernsey, Guinea, Jersey, Kazakhstan,
+                    Libya, Monaco, New Caledonia, Puerto Rico (electoral unit rows; station cells for 9 House-district
+                    contests, precinct elsewhere), San Marino, and São Tomé and Príncipe</li>
+                <li>Added 22 Canadian provincial and territorial general elections (Quebec, British Columbia,
+                    Saskatchewan, Manitoba, Ontario, Yukon, Northwest Territories, Nunavut) and the 1993 federal
+                    election</li>
+                <li>Moved whole elections to the coarser level where the finer level covered less than 90% of
+                    ordinary votes, for example India's 2019 Lok Sabha election (to assembly constituencies) and
+                    Indonesia's 2019 elections (to kabupaten)</li>
+                <li>Relabelled Uganda's 2011 polygons as parishes, and corrected three constituency codes in Kenya's
+                    2022 constituency layer</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="version-section">
+        <div class="version-header">
             <h3 class="version-title">Release V2.0.1</h3>
             <span class="version-date">December 4, 2026</span>
         </div>
         <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v201')">changelog headlines</button>] [<a
-                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v201-december-4th-2026"
-                target="_blank" rel="noopener">full changelog</a>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v201-december-4th-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
                 href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>]</p>
         <div id="changelog-v201" class="abstract-content">
             <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
@@ -2051,8 +875,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                 <li>Added the Spanish general election of November 29th, 2026, from the Interior Ministry's
                     <strong>provisional</strong> count at the <strong>municipality level</strong>, without the votes
                     cast abroad. It will be rebuilt at the polling-table level once the polling-table files are
-                    published
-                </li>
+                    published</li>
                 <li>Set to Missing the rows of the first round of the 2020 French municipal elections that were on
                     commune polygons, so that the election is at the polling-station level only</li>
                 <li>Fixed the coverage table, which counted a unit as located only if it had a point</li>
@@ -2066,15 +889,14 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             <span class="version-date">December 1, 2026</span>
         </div>
         <p>[<button class="abstract-toggle" onclick="toggleAbstract('changelog-v20')">changelog headlines</button>] [<a
-                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v20-december-1st-2026"
-                target="_blank" rel="noopener">full changelog</a>] [<a
+                href="https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md#v20-december-1st-2026" target="_blank"
+                rel="noopener">full changelog</a>] [<a
                 href="https://storage.googleapis.com/sage-archive/codebook.pdf">codebook</a>] [<a
                 href="https://github.com/noahdasanaike/sage">country-level coverage</a>]</p>
         <p style="font-size:0.95em;"><strong>Note for users of earlier versions.</strong> A given country and year can
             now contain several contests. Unless you set <code>election_type</code>, <code>sage_load()</code>
             returns all of these contests. Code that adds up votes by country and year without filtering on
-            <code>election_type</code> will combine different elections.
-        </p>
+            <code>election_type</code> will combine different elections.</p>
         <div id="changelog-v20" class="abstract-content">
             <ul class="abstract-text" style="margin:0; padding-left:1.1em;">
                 <li>Added every other election that was held in a country and year covered by SAGE and that could be
@@ -2085,8 +907,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                     listed in the changelog on GitHub</li>
                 <li>Added a <code>polygon_id</code> column, which is the key to the polygon file of each country.
                     Because two elections can share names that refer to different areas, polygons should be joined on
-                    <code>polygon_id</code> instead of the name columns
-                </li>
+                    <code>polygon_id</code> instead of the name columns</li>
                 <li>Replaced each United States row with results that I collected from the records of each state and
                     reconciled to the certified totals, for nine presidential elections from 1992 to 2024. The 1992,
                     1996, 2000, and 2004 elections are new. The 2008 and 2012 elections, which had been withheld, are
@@ -2491,8 +1312,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
         <dl style="margin:0;">
             <dt style="font-weight:600; margin-top:0.9em;">Brazil (polling-station coordinates)</dt>
             <dd style="margin:0.2em 0 0 0;">Since release 1.2, the polling-station coordinates for 2014, 2018, and 2022
-                are drawn from <a href="https://github.com/fdhidalgo/geocode_br_polling_stations">F. Daniel
-                    Hidalgo&rsquo;s
+                are drawn from <a href="https://github.com/fdhidalgo/geocode_br_polling_stations">F. Daniel Hidalgo&rsquo;s
                     geocoded Brazilian polling stations</a> instead of the official TSE coordinates.
             </dd>
 
@@ -2607,8 +1427,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
                     precinct level</a> (Baltz et al. 2022)
             </dt>
             <dd style="margin:0.2em 0 0 0;">This collection contains nearly all available U.S. precinct results for
-                2016, 2018, and 2020, for each office from president down to ballot initiatives. The collection covers
-                many more offices than SAGE
+                2016, 2018, and 2020, for each office from president down to ballot initiatives. The collection covers many more offices than SAGE
                 does.</dd>
 
             <dt style="font-weight:600; margin-top:0.9em;">
@@ -2640,8 +1459,7 @@ Python: pip install "git+https://github.com/noahdasanaike/sage.git#subdirectory=
             <dd style="margin:0.2em 0 0 0;">This database contains precinct-level returns for Mexican
                 <em>municipal</em> elections from 1994 to 2019, with identifiers for the incumbent coalition,
                 registration, and turnout. Because SAGE contains only federal elections, users who study local Mexican
-                contests should use this database.
-            </dd>
+                contests should use this database.</dd>
         </dl>
     </div>
 

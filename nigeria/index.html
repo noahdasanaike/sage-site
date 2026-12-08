@@ -74,13 +74,13 @@
             &middot; NGA</p>
     </header>
 
-    <p>SAGE contains legislative and regional parliament election results for Nigeria from 2019. The smallest unit in the data is the parliamentary constituency. The 2019 election contains 390 parliamentary constituencies. Unit boundaries are available for each election.</p>
+    <p>SAGE contains legislative and regional parliament election results for Nigeria from 2019. The smallest unit in the data is the parliamentary constituency. The 2019 election contains 390 parliamentary constituencies. Of these parliamentary constituencies, 90% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Nigeria">explore on the map</a>]
         [<a href="#download">download</a>]
         [<a href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Nigeria_codebook.pdf" target="_blank" rel="noopener">codebook</a>]
-        [<a href="/">all 134 countries</a>]
+        [<a href="/">all 154 countries</a>]
     </p>
 
     <h2>Elections</h2>
@@ -96,7 +96,7 @@
             </thead>
             <tbody>
 <tr><td>2019</td><td>Legislative (lower house)</td><td class="num"></td><td class="num">345</td><td class="num">100%</td><td class="num">26,112,873</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Nigeria&amp;y=2019">[map]</a></td></tr>
-<tr><td></td><td>Regional Parliament</td><td class="num"></td><td class="num">390</td><td class="num">0%</td><td class="num">12,286,923</td><td>yes</td><td></td></tr>
+<tr><td></td><td>Regional Parliament</td><td class="num"></td><td class="num">390</td><td class="num">90%</td><td class="num">12,286,923</td><td>yes</td><td></td></tr>
             </tbody>
         </table>
     </div>
@@ -106,9 +106,9 @@
         download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
         download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
         <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
-    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nigeria/SAGE_Nigeria_all_years_csv.zip">[csv <span class="dl-size">161 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nigeria/SAGE_Nigeria_all_years_gpkg.zip">[gpkg <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Nigeria.zip">[parquet <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Nigeria.RDS">[rds <span class="dl-size">8.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Nigeria_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">127 KB</span>]</a></p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nigeria/SAGE_Nigeria_all_years_csv.zip">[csv <span class="dl-size">161 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nigeria/SAGE_Nigeria_all_years_gpkg.zip">[gpkg <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Nigeria.zip">[parquet <span class="dl-size">3.2 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Nigeria.RDS">[rds <span class="dl-size">9.5 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Nigeria_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">93 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
-<tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nigeria/SAGE_Nigeria_2019_csv.zip">[csv <span class="dl-size">161 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nigeria/SAGE_Nigeria_2019_gpkg.zip">[gpkg <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Nigeria/SAGE_Nigeria_2019.parquet">[parquet <span class="dl-size">167 KB</span>]</a></td></tr>
+<tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Nigeria/SAGE_Nigeria_2019_csv.zip">[csv <span class="dl-size">161 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Nigeria/SAGE_Nigeria_2019_gpkg.zip">[gpkg <span class="dl-size">1.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Nigeria/SAGE_Nigeria_2019.parquet">[parquet <span class="dl-size">177 KB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Nigeria/SAGE_Nigeria_gadm1_csv.zip">[state csv <span class="dl-size">25 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Nigeria/SAGE_Nigeria_gadm2_csv.zip">[local authority csv <span class="dl-size">93 KB</span>]</a></p>
     <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Nigeria&amp;a=gadm1">display these results on the map</a>.</p>
@@ -121,7 +121,7 @@ Python: import sage
         sage.sage_load("Nigeria", years=[2019])</pre>
 
     <h2>Sources</h2>
-<ul><li>Independent National Electoral Commission</li></ul>
+<ul><li>Independent National Electoral Commission</li><li>OCHA common operational datasets (LGA boundaries; Office of the Surveyor General of the Federation)</li></ul>
     <h2>Notes</h2>
 <ul><li>OCR errors in election results lead to known (corrected) and potentially unknown (uncorrected) cases of incorrect party abbreviations.</li></ul>
 

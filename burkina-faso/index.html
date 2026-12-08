@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burkina Faso election results by commune, 2020 | SAGE</title>
+    <meta name="description" content="Burkina Faso legislative and presidential election results by commune for 2020, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
+    <link rel="canonical" href="https://sage-elections.com/burkina-faso/" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "name": "Burkina Faso election results by commune, 2020 (SAGE)",
+ "description": "Burkina Faso legislative and presidential election results by commune for 2020, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "url": "https://sage-elections.com/burkina-faso/",
+ "keywords": [
+  "elections",
+  "election results",
+  "polling stations",
+  "Burkina Faso",
+  "Burkina Faso elections",
+  "geocoded"
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "creator": {
+  "@type": "Person",
+  "name": "Noah Dasanaike"
+ },
+ "isPartOf": {
+  "@type": "Dataset",
+  "name": "The Small-Area Global Elections (SAGE) Dataset",
+  "url": "https://sage-elections.com/",
+  "identifier": "https://doi.org/10.7910/DVN/YGJR1L"
+ },
+ "temporalCoverage": "2020/2020",
+ "spatialCoverage": {
+  "@type": "Place",
+  "name": "Burkina Faso"
+ },
+ "citation": "Dasanaike, Noah. \"The Small-Area Global Elections (SAGE) Dataset.\" Scientific Data (2026).",
+ "distribution": [
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "csv, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/csv/Burkina%20Faso/SAGE_Burkina%20Faso_all_years_csv.zip"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "gpkg, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/gpkg/Burkina%20Faso/SAGE_Burkina%20Faso_all_years_gpkg.zip"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "parquet, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/zip/Burkina%20Faso.zip"
+  }
+ ]
+}
+    </script>
+</head>
+
+<body>
+    <div class="crumbs"><a href="/">SAGE</a> &rsaquo; <a href="/#countries">Countries</a> &rsaquo; Burkina Faso</div>
+
+    <header>
+        <h1>Burkina Faso: election results by commune</h1>
+        <p class="facts">2020 &middot; 1 election
+            &middot; BFA</p>
+    </header>
+
+    <p>SAGE contains legislative and presidential election results for Burkina Faso from 2020. The smallest unit in the data is the commune. The 2020 election contains 378 communes. Of these communes, 92% have a location. Unit boundaries are available for each election.</p>
+
+    <p class="toplinks">
+        [<a href="https://noahdasanaike.github.io/explore/#c=Burkina Faso">explore on the map</a>]
+        [<a href="#download">download</a>]
+        [<a href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Burkina%20Faso_codebook.pdf" target="_blank" rel="noopener">codebook</a>]
+        [<a href="/">all 154 countries</a>]
+    </p>
+
+    <h2>Elections</h2>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
+    <div class="table-scroll">
+        <table class="plain">
+            <thead>
+                <tr><th>Year</th><th>Election type</th><th class="num">Round</th>
+                    <th class="num">Units</th><th class="num">% located</th><th class="num">Votes</th>
+                    <th>Polygons</th><th></th></tr>
+            </thead>
+            <tbody>
+<tr><td>2020</td><td>Legislative (unicameral)</td><td class="num"></td><td class="num">350</td><td class="num">100%</td><td class="num">2,845,631</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Burkina Faso&amp;y=2020">[map]</a></td></tr>
+<tr><td></td><td>Presidential</td><td class="num">1</td><td class="num">378</td><td class="num">92%</td><td class="num">2,859,784</td><td>yes</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 id="download">Download</h2>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Burkina%20Faso/SAGE_Burkina%20Faso_all_years_csv.zip">[csv <span class="dl-size">195 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Burkina%20Faso/SAGE_Burkina%20Faso_all_years_gpkg.zip">[gpkg <span class="dl-size">15 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Burkina%20Faso.zip">[parquet <span class="dl-size">19 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Burkina%20Faso.RDS">[rds <span class="dl-size">746 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Burkina%20Faso_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">128 KB</span>]</a></p>
+<div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
+<tr><td>2020</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Burkina%20Faso/SAGE_Burkina%20Faso_2020_csv.zip">[csv <span class="dl-size">195 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Burkina%20Faso/SAGE_Burkina%20Faso_2020_gpkg.zip">[gpkg <span class="dl-size">15 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Burkina%20Faso/SAGE_Burkina%20Faso_2020.parquet">[parquet <span class="dl-size">120 KB</span>]</a></td></tr>
+</tbody></table></div>
+
+    <p>To load the data in R or Python:</p>
+    <pre>R:      install.packages("sage")
+        sage::sage_load("Burkina Faso", years = 2020)
+
+Python: import sage
+        sage.sage_load("Burkina Faso", years=[2020])</pre>
+
+    <h2>Sources</h2>
+<ul><li>Commission Électorale Nationale Indépendante (commune compilation sheets, via the Wayback Machine)</li><li>Institut Géographique du Burkina, via OCHA common operational datasets (commune boundaries)</li></ul>
+    <h2>Notes</h2>
+<ul><li>Burkina Faso 2020: presidential first round and legislative election by commune (Ouagadougou and Bobo-Dioulasso by arrondissement), from the CENI commune compilation sheets archived on the Wayback Machine (ceni.bf is offline). Commune polygons from the Institut Géographique du Burkina (HDX COD-AB). About 20 communes could not vote for security reasons and have no rows. Votes cast abroad (presidential) keep Missing geometry.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>The changes to the Burkina Faso data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V2.0.2, December 8, 2026</span>Added 20 countries and territories: Åland Islands, Andorra, Angola, Belarus, Burkina Faso, Cameroon, Chad, Faroe Islands, French Polynesia, Gibraltar, Guernsey, Guinea, Jersey, Kazakhstan, Libya, Monaco, New Caledonia, Puerto Rico (electoral unit rows; station cells for 9 House-district contests, precinct elsewhere), San Marino, and São Tomé and Príncipe</li></ul>
+
+    <h2>Citation</h2>
+    <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
+    
+
+    <p class="crumbs" style="margin-top:2em;">
+        &larr; <a href="/bulgaria/">Bulgaria</a> &middot; <a href="/">All countries</a> &middot;
+        <a href="/cabo-verde/">Cabo Verde</a> &rarr;
+    </p>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>San Marino election results by municipality, 2019 to 2024 | SAGE</title>
+    <meta name="description" content="San Marino legislative election results by municipality for 2019 and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files." />
+    <link rel="canonical" href="https://sage-elections.com/san-marino/" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "name": "San Marino election results by municipality, 2019 to 2024 (SAGE)",
+ "description": "San Marino legislative election results by municipality for 2019 and 2024, geocoded and with boundaries. The results are free to download as CSV, GeoPackage, Parquet, or R files. Part of the Small-Area Global Elections (SAGE) Dataset.",
+ "url": "https://sage-elections.com/san-marino/",
+ "keywords": [
+  "elections",
+  "election results",
+  "polling stations",
+  "San Marino",
+  "San Marino elections",
+  "geocoded"
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "creator": {
+  "@type": "Person",
+  "name": "Noah Dasanaike"
+ },
+ "isPartOf": {
+  "@type": "Dataset",
+  "name": "The Small-Area Global Elections (SAGE) Dataset",
+  "url": "https://sage-elections.com/",
+  "identifier": "https://doi.org/10.7910/DVN/YGJR1L"
+ },
+ "temporalCoverage": "2019/2024",
+ "spatialCoverage": {
+  "@type": "Place",
+  "name": "San Marino"
+ },
+ "citation": "Dasanaike, Noah. \"The Small-Area Global Elections (SAGE) Dataset.\" Scientific Data (2026).",
+ "distribution": [
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "csv, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/csv/San%20Marino/SAGE_San%20Marino_all_years_csv.zip"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "gpkg, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/gpkg/San%20Marino/SAGE_San%20Marino_all_years_gpkg.zip"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/zip",
+   "name": "parquet, all years",
+   "contentUrl": "https://storage.googleapis.com/sage-archive/zip/San%20Marino.zip"
+  }
+ ]
+}
+    </script>
+</head>
+
+<body>
+    <div class="crumbs"><a href="/">SAGE</a> &rsaquo; <a href="/#countries">Countries</a> &rsaquo; San Marino</div>
+
+    <header>
+        <h1>San Marino: election results by municipality</h1>
+        <p class="facts">2019&ndash;2024 &middot; 2 elections
+            &middot; SMR</p>
+    </header>
+
+    <p>SAGE contains legislative election results for San Marino from 2 elections between 2019 and 2024. These elections were held in 2019 and 2024. The smallest unit in the data is the municipality. The 2024 election contains 12 municipalities. Of these municipalities, 75% have a location. Unit boundaries are available for each election.</p>
+
+    <p class="toplinks">
+        [<a href="https://noahdasanaike.github.io/explore/#c=San Marino">explore on the map</a>]
+        [<a href="#download">download</a>]
+        [<a href="https://storage.googleapis.com/sage-archive/codebook/SAGE_San%20Marino_codebook.pdf" target="_blank" rel="noopener">codebook</a>]
+        [<a href="/">all 154 countries</a>]
+    </p>
+
+    <h2>Elections</h2>
+    <p>Units are the smallest units in the data. Located units are the units that have coordinates.
+        A year with several rows contains several contests or votes. Before you add up the votes for such a year,
+        filter on the contest.</p>
+    <div class="table-scroll">
+        <table class="plain">
+            <thead>
+                <tr><th>Year</th><th>Election type</th><th class="num">Round</th>
+                    <th class="num">Units</th><th class="num">% located</th><th class="num">Votes</th>
+                    <th>Polygons</th><th></th></tr>
+            </thead>
+            <tbody>
+<tr><td>2024</td><td>Legislative (unicameral)</td><td class="num"></td><td class="num">12</td><td class="num">75%</td><td class="num">18,177</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=San Marino&amp;y=2024">[map]</a></td></tr>
+<tr><td>2019</td><td>Legislative (unicameral)</td><td class="num"></td><td class="num">12</td><td class="num">75%</td><td class="num">17,969</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=San Marino&amp;y=2019">[map]</a></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 id="download">Download</h2>
+    <p>The <strong>csv</strong> download can be opened in Excel, Stata, R, or Python. The <strong>gpkg</strong>
+        download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
+        download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
+        <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/San%20Marino/SAGE_San%20Marino_all_years_csv.zip">[csv <span class="dl-size">5 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/San%20Marino/SAGE_San%20Marino_all_years_gpkg.zip">[gpkg <span class="dl-size">39 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/San%20Marino.zip">[parquet <span class="dl-size">63 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/San%20Marino.RDS">[rds <span class="dl-size">56 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_San%20Marino_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">49 KB</span>]</a></p>
+<div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
+<tr><td>2024</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/San%20Marino/SAGE_San%20Marino_2024_csv.zip">[csv <span class="dl-size">3 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/San%20Marino/SAGE_San%20Marino_2024_gpkg.zip">[gpkg <span class="dl-size">27 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/San%20Marino/SAGE_San%20Marino_2024.parquet">[parquet <span class="dl-size">11 KB</span>]</a></td></tr>
+<tr><td>2019</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/San%20Marino/SAGE_San%20Marino_2019_csv.zip">[csv <span class="dl-size">3 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/San%20Marino/SAGE_San%20Marino_2019_gpkg.zip">[gpkg <span class="dl-size">27 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/San%20Marino/SAGE_San%20Marino_2019.parquet">[parquet <span class="dl-size">11 KB</span>]</a></td></tr>
+</tbody></table></div>
+
+    <p>To load the data in R or Python:</p>
+    <pre>R:      install.packages("sage")
+        sage::sage_load("San Marino", years = 2024)
+
+Python: import sage
+        sage.sage_load("San Marino", years=[2024])</pre>
+
+    <h2>Sources</h2>
+<ul><li>Segreteria di Stato per gli Affari Interni, elezioni.sm</li><li>geoBoundaries (castello boundaries)</li></ul>
+    <h2>Notes</h2>
+<ul><li>San Marino&#x27;s Great and General Council (60 seats, single national PR constituency) is reported by castello (9 municipalities) plus three abroad sections (Estero Città, Estero Borgo Maggiore, Estero Serravalle) that are kept with Missing geometry. &#x27;Coalition-only&#x27; options are ballots marked only for a coalition symbol, reported separately by the electoral office.</li></ul>
+
+    <h2 id="changelog">Changelog</h2>
+    <p>The changes to the San Marino data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
+    <ul class="changelog"><li><span class="cl-ver">V2.0.2, December 8, 2026</span>Added 20 countries and territories: Åland Islands, Andorra, Angola, Belarus, Burkina Faso, Cameroon, Chad, Faroe Islands, French Polynesia, Gibraltar, Guernsey, Guinea, Jersey, Kazakhstan, Libya, Monaco, New Caledonia, Puerto Rico (electoral unit rows; station cells for 9 House-district contests, precinct elsewhere), San Marino, and São Tomé and Príncipe</li></ul>
+
+    <h2>Citation</h2>
+    <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
+    
+
+    <p class="crumbs" style="margin-top:2em;">
+        &larr; <a href="/samoa/">Samoa</a> &middot; <a href="/">All countries</a> &middot;
+        <a href="/sao-tome-and-principe/">Sao Tome and Principe</a> &rarr;
+    </p>
+</body>
+
+</html>

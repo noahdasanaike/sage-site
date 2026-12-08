@@ -74,13 +74,13 @@
             &middot; KEN</p>
     </header>
 
-    <p>SAGE contains presidential election results for Kenya from 2022. The smallest unit in the data is the polling station. The 2022 election contains 46,194 polling stations. Of these polling stations, 85% have a location. Unit boundaries are available for each election.</p>
+    <p>SAGE contains presidential election results for Kenya from 2022. The smallest unit in the data is the polling station. The 2022 election contains 46,194 polling stations. Of these polling stations, 100% have a location. Unit boundaries are available for each election.</p>
 
     <p class="toplinks">
         [<a href="https://noahdasanaike.github.io/explore/#c=Kenya">explore on the map</a>]
         [<a href="#download">download</a>]
         [<a href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Kenya_codebook.pdf" target="_blank" rel="noopener">codebook</a>]
-        [<a href="/">all 134 countries</a>]
+        [<a href="/">all 154 countries</a>]
     </p>
 
     <h2>Elections</h2>
@@ -95,7 +95,7 @@
                     <th>Polygons</th><th></th></tr>
             </thead>
             <tbody>
-<tr><td>2022</td><td>Presidential</td><td class="num"></td><td class="num">46,194</td><td class="num">85%</td><td class="num">14,206,382</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Kenya&amp;y=2022">[map]</a></td></tr>
+<tr><td>2022</td><td>Presidential</td><td class="num"></td><td class="num">46,194</td><td class="num">100%</td><td class="num">14,206,382</td><td>yes</td><td><a href="https://noahdasanaike.github.io/explore/#c=Kenya&amp;y=2022">[map]</a></td></tr>
             </tbody>
         </table>
     </div>
@@ -105,9 +105,9 @@
         download contains the unit boundaries for use in QGIS, ArcGIS, R, or Python. The <strong>parquet</strong>
         download contains the vote rows as Parquet. The <strong>rds</strong> download is the native R
         <code>sf</code> object. Each ZIP archive contains a README with the definitions of the columns.</p>
-    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Kenya/SAGE_Kenya_all_years_csv.zip">[csv <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Kenya/SAGE_Kenya_all_years_gpkg.zip">[gpkg <span class="dl-size">2.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Kenya.zip">[parquet <span class="dl-size">3.6 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Kenya.RDS">[rds <span class="dl-size">3.2 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Kenya_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">1.4 MB</span>]</a></p>
+    <p><strong>All years:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Kenya/SAGE_Kenya_all_years_csv.zip">[csv <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Kenya/SAGE_Kenya_all_years_gpkg.zip">[gpkg <span class="dl-size">2.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/zip/Kenya.zip">[parquet <span class="dl-size">122 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/rds/Kenya.RDS">[rds <span class="dl-size">31 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/codebook/SAGE_Kenya_codebook.pdf" target="_blank" rel="noopener">[codebook <span class="dl-size">693 KB</span>]</a></p>
 <div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>
-<tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Kenya/SAGE_Kenya_2022_csv.zip">[csv <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Kenya/SAGE_Kenya_2022_gpkg.zip">[gpkg <span class="dl-size">2.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Kenya/SAGE_Kenya_2022.parquet">[parquet <span class="dl-size">1.9 MB</span>]</a></td></tr>
+<tr><td>2022</td><td><a class="dl" href="https://storage.googleapis.com/sage-archive/csv/Kenya/SAGE_Kenya_2022_csv.zip">[csv <span class="dl-size">1.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/gpkg/Kenya/SAGE_Kenya_2022_gpkg.zip">[gpkg <span class="dl-size">2.9 MB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/parquet_files/Kenya/SAGE_Kenya_2022.parquet">[parquet <span class="dl-size">1.3 MB</span>]</a></td></tr>
 </tbody></table></div>
     <p><strong>By area:</strong> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Kenya/SAGE_Kenya_gadm1_csv.zip">[county csv <span class="dl-size">8 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Kenya/SAGE_Kenya_gadm2_csv.zip">[constituency csv <span class="dl-size">40 KB</span>]</a> <a class="dl" href="https://storage.googleapis.com/sage-archive/admin_csv/Kenya/SAGE_Kenya_gadm3_csv.zip">[ward csv <span class="dl-size">177 KB</span>]</a></p>
     <p class="facts" style="font-size:0.9em;">These files contain the same results, added up within administrative areas (GADM 4.1), with all years in one file per level. You can also <a href="https://noahdasanaike.github.io/explore/#c=Kenya&amp;a=gadm1">display these results on the map</a>.</p>
@@ -120,19 +120,19 @@ Python: import sage
         sage.sage_load("Kenya", years=[2022])</pre>
 
     <h2>Sources</h2>
-<ul><li>Independent Electoral and Boundaries Commission (scraped by Rod Alence)</li></ul>
+<ul><li>Independent Electoral and Boundaries Commission (scraped by Rod Alence)</li><li>OCHA common operational datasets (constituency boundaries; IEBC 2012)</li></ul>
     
 
     <h2 id="changelog">Changelog</h2>
     <p>The changes to the Kenya data in each release are listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>
-    <ul class="changelog"><li><span class="cl-ver">V1.4, November 1, 2026</span>Stored place name columns as text in every file; official codes in Mexico, Kenya, Sweden, and Bosnia and Herzegovina have their leading zeros again</li></ul>
+    <ul class="changelog"><li><span class="cl-ver">V2.0.2, December 8, 2026</span>Relabelled Uganda's 2011 polygons as parishes, and corrected three constituency codes in Kenya's 2022 constituency layer</li><li><span class="cl-ver">V1.4, November 1, 2026</span>Stored place name columns as text in every file; official codes in Mexico, Kenya, Sweden, and Bosnia and Herzegovina have their leading zeros again</li></ul>
 
     <h2>Citation</h2>
     <p>Dasanaike, Noah. &ldquo;The Small-Area Global Elections (SAGE) Dataset.&rdquo; <em>Scientific Data</em> (2026). <a href="https://www.nature.com/articles/s41597-026-07869-x">Paper</a> &middot; <a href="https://doi.org/10.7910/DVN/YGJR1L">Harvard Dataverse</a></p>
     
 
     <p class="crumbs" style="margin-top:2em;">
-        &larr; <a href="/japan/">Japan</a> &middot; <a href="/">All countries</a> &middot;
+        &larr; <a href="/kazakhstan/">Kazakhstan</a> &middot; <a href="/">All countries</a> &middot;
         <a href="/kosovo/">Kosovo</a> &rarr;
     </p>
 </body>
