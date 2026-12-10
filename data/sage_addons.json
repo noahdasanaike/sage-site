@@ -1,0 +1,18 @@
+{
+ "Germany": [
+  {
+   "label": "Polling-district polygons",
+   "path": "addons/Germany/Germany_wahlbezirke.parquet",
+   "bytes": 30858462,
+   "readme": "addons/Germany/Germany_wahlbezirke_README.md",
+   "text": "Official polling-district (Wahlbezirk) boundaries for 17 cities in 2017, 2021 and 2025 (15,707 districts, including Hamburg, Köln, München, Frankfurt and Leipzig)."
+  },
+  {
+   "label": "Polling places, 2025",
+   "path": "addons/Germany/Germany_wahllokale.parquet",
+   "bytes": 29824151,
+   "readme": "addons/Germany/Germany_wahllokale_README.md",
+   "text": "For every urn polling district of the 2025 Bundestag election, the polling place (name, address and coordinate) where it could be found, and a district polygon where one exists. Points cover 46% of districts and polygons 20%."
+  }
+ ]
+}

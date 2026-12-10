@@ -102,6 +102,7 @@ for r in cov['rows']:
 meta = json.loads(rd('src/country_meta.json'))
 downloads = json.loads(rd('data/sage_downloads.json')) if os.path.exists(os.path.join(ROOT, 'data/sage_downloads.json')) else {}
 admin_dl = json.loads(rd('data/sage_admin_downloads.json')) if os.path.exists(os.path.join(ROOT, 'data/sage_admin_downloads.json')) else {}
+addons = json.loads(rd('data/sage_addons.json')) if os.path.exists(os.path.join(ROOT, 'data/sage_addons.json')) else {}
 countries = sorted(contests)
 N = len(countries)
 
@@ -351,6 +352,19 @@ def country_page(c):
                     f'within administrative areas ({year_list(area_sets)}), with all years in one file per level. '
                     f'You can also <a href="{EXPLORER}#c={E(c)}&amp;a={next(lv for lv in order if lv in a)}">display '
                     f'these results on the map</a>.</p>')
+    # optional add-on files (finer geography); they do not change the main data
+    ad = addons.get(c) or []
+    if ad:
+        items = ''.join(
+            f'<li><strong>{E(x["label"])}</strong>: {E(x["text"])} '
+            + dl_cell({'path': x['path'], 'bytes': x['bytes']}, 'parquet')
+            + f' <a href="{gcs_url(x["readme"])}" target="_blank" rel="noopener">readme</a></li>' for x in ad)
+        dl_html += (f'\n    <h3 id="addons">Polling-station geography (add-ons)</h3>\n'
+                    f'    <p>The main download places units as described above. These optional files add finer '
+                    f'geography for some units. They do not change the main data: each has the same NAME '
+                    f'columns as the main data, so you join it to the results yourself. The readme for each '
+                    f'file lists its coverage, columns and join keys.</p>\n'
+                    f'    <ul>{items}</ul>')
 
     sources = m.get('sources', [])
     notes = m.get('notes', [])
