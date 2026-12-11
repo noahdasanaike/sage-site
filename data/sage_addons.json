@@ -1,4 +1,84 @@
 {
+ "Bangladesh": [
+  {
+   "label": "Coarse areas (district), polygons",
+   "path": "addons/Bangladesh/Bangladesh_coarse_areas.parquet",
+   "bytes": 53659,
+   "readme": "addons/Bangladesh/Bangladesh_coarse_README.md",
+   "text": "Optional join. The district polygons that SAGE v2.0.2 used for the 2018 parliamentary election. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (district), unit links",
+   "path": "addons/Bangladesh/Bangladesh_coarse_units.parquet",
+   "bytes": 747749,
+   "readme": "addons/Bangladesh/Bangladesh_coarse_README.md",
+   "text": "Links each unit of those elections to its district (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Bosnia and Herzegovina": [
+  {
+   "label": "Coarse areas (municipality), polygons",
+   "path": "addons/Bosnia and Herzegovina/Bosnia and Herzegovina_coarse_areas.parquet",
+   "bytes": 339595,
+   "readme": "addons/Bosnia and Herzegovina/Bosnia and Herzegovina_coarse_README.md",
+   "text": "Optional join. The municipality polygons that SAGE v2.0.2 used for the 2018 and 2022 House of Representatives elections and the three Presidency member elections of both years. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (municipality), unit links",
+   "path": "addons/Bosnia and Herzegovina/Bosnia and Herzegovina_coarse_units.parquet",
+   "bytes": 247783,
+   "readme": "addons/Bosnia and Herzegovina/Bosnia and Herzegovina_coarse_README.md",
+   "text": "Links each unit of those elections to its municipality (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Brazil": [
+  {
+   "label": "Coarse areas (municipality), polygons",
+   "path": "addons/Brazil/Brazil_coarse_areas.parquet",
+   "bytes": 26117417,
+   "readme": "addons/Brazil/Brazil_coarse_README.md",
+   "text": "Optional join. The municipality polygons that SAGE v2.0.2 used for the 2004 mayoral (both rounds) and council elections and 18 mayoral, council and governor by-election events of 2005-2026. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (municipality), unit links",
+   "path": "addons/Brazil/Brazil_coarse_units.parquet",
+   "bytes": 4481398,
+   "readme": "addons/Brazil/Brazil_coarse_README.md",
+   "text": "Links each unit of those elections to its municipality (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Bulgaria": [
+  {
+   "label": "Coarse areas (municipality), polygons",
+   "path": "addons/Bulgaria/Bulgaria_coarse_areas.parquet",
+   "bytes": 233695,
+   "readme": "addons/Bulgaria/Bulgaria_coarse_README.md",
+   "text": "Optional join. The municipality polygons that SAGE v2.0.2 used for the 2013 and 2014 National Assembly elections. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (municipality), unit links",
+   "path": "addons/Bulgaria/Bulgaria_coarse_units.parquet",
+   "bytes": 131835,
+   "readme": "addons/Bulgaria/Bulgaria_coarse_README.md",
+   "text": "Links each unit of those elections to its municipality (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Denmark": [
+  {
+   "label": "Coarse areas (municipality), polygons",
+   "path": "addons/Denmark/Denmark_coarse_areas.parquet",
+   "bytes": 939893,
+   "readme": "addons/Denmark/Denmark_coarse_README.md",
+   "text": "Optional join. The municipality polygons that SAGE v2.0.2 used for the 2007 Folketing election. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (municipality), unit links",
+   "path": "addons/Denmark/Denmark_coarse_units.parquet",
+   "bytes": 25844,
+   "readme": "addons/Denmark/Denmark_coarse_README.md",
+   "text": "Links each unit of those elections to its municipality (join keys to area_id); join with the polygons file above."
+  }
+ ],
  "Germany": [
   {
    "label": "Polling-district polygons",
@@ -13,6 +93,102 @@
    "bytes": 29824151,
    "readme": "addons/Germany/Germany_wahllokale_README.md",
    "text": "For every urn polling district of the 2025 Bundestag election, the polling place (name, address and coordinate) where it could be found, and a district polygon where one exists. Points cover 46% of districts and polygons 20%."
+  }
+ ],
+ "India": [
+  {
+   "label": "Coarse areas (assembly constituency), polygons",
+   "path": "addons/India/India_coarse_areas.parquet",
+   "bytes": 3519379,
+   "readme": "addons/India/India_coarse_README.md",
+   "text": "Optional join. The assembly constituency polygons that SAGE v2.0.2 used for the 2019 Lok Sabha election. The main release now uses polling-booth points."
+  },
+  {
+   "label": "Coarse areas (assembly constituency), unit links",
+   "path": "addons/India/India_coarse_units.parquet",
+   "bytes": 7963346,
+   "readme": "addons/India/India_coarse_README.md",
+   "text": "Links each unit of those elections to its assembly constituency (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Kenya": [
+  {
+   "label": "Coarse areas (constituency), polygons",
+   "path": "addons/Kenya/Kenya_coarse_areas.parquet",
+   "bytes": 1463951,
+   "readme": "addons/Kenya/Kenya_coarse_README.md",
+   "text": "Optional join. The constituency polygons that SAGE v2.0.2 used for the 2022 presidential election. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (constituency), unit links",
+   "path": "addons/Kenya/Kenya_coarse_units.parquet",
+   "bytes": 506165,
+   "readme": "addons/Kenya/Kenya_coarse_README.md",
+   "text": "Links each unit of those elections to its constituency (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Lebanon": [
+  {
+   "label": "Coarse areas (district), polygons",
+   "path": "addons/Lebanon/Lebanon_coarse_areas.parquet",
+   "bytes": 29737,
+   "readme": "addons/Lebanon/Lebanon_coarse_README.md",
+   "text": "Optional join. The district polygons that SAGE v2.0.2 used for the 2018 and 2022 parliamentary elections. The main release now uses official cadastre."
+  },
+  {
+   "label": "Coarse areas (district), unit links",
+   "path": "addons/Lebanon/Lebanon_coarse_units.parquet",
+   "bytes": 114484,
+   "readme": "addons/Lebanon/Lebanon_coarse_README.md",
+   "text": "Links each unit of those elections to its district (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Namibia": [
+  {
+   "label": "Coarse areas (region), polygons",
+   "path": "addons/Namibia/Namibia_coarse_areas.parquet",
+   "bytes": 166183,
+   "readme": "addons/Namibia/Namibia_coarse_README.md",
+   "text": "Optional join. The region polygons that SAGE v2.0.2 used for the 2014, 2019 and 2024 National Assembly and presidential elections. The main release now uses official constituency polygons."
+  },
+  {
+   "label": "Coarse areas (region), unit links",
+   "path": "addons/Namibia/Namibia_coarse_units.parquet",
+   "bytes": 9048,
+   "readme": "addons/Namibia/Namibia_coarse_README.md",
+   "text": "Links each unit of those elections to its region (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "Peru": [
+  {
+   "label": "Coarse areas (district), polygons",
+   "path": "addons/Peru/Peru_coarse_areas.parquet",
+   "bytes": 6066671,
+   "readme": "addons/Peru/Peru_coarse_README.md",
+   "text": "Optional join. The district polygons that SAGE v2.0.2 used for both rounds of the 2026 presidential election. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (district), unit links",
+   "path": "addons/Peru/Peru_coarse_units.parquet",
+   "bytes": 965743,
+   "readme": "addons/Peru/Peru_coarse_README.md",
+   "text": "Links each unit of those elections to its district (join keys to area_id); join with the polygons file above."
+  }
+ ],
+ "South Korea": [
+  {
+   "label": "Coarse areas (eup / myeon / dong), polygons",
+   "path": "addons/South Korea/South Korea_coarse_areas.parquet",
+   "bytes": 17630215,
+   "readme": "addons/South Korea/South Korea_coarse_README.md",
+   "text": "Optional join. The eup / myeon / dong polygons that SAGE v2.0.2 used for 19 contests of the 2014, 2018 and 2022 local elections and 9 local and National Assembly by-elections of 2016-2025. The main release now uses polling-station Thiessen cells."
+  },
+  {
+   "label": "Coarse areas (eup / myeon / dong), unit links",
+   "path": "addons/South Korea/South Korea_coarse_units.parquet",
+   "bytes": 383760,
+   "readme": "addons/South Korea/South Korea_coarse_README.md",
+   "text": "Links each unit of those elections to its eup / myeon / dong (join keys to area_id); join with the polygons file above."
   }
  ]
 }

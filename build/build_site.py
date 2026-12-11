@@ -359,11 +359,12 @@ def country_page(c):
             f'<li><strong>{E(x["label"])}</strong>: {E(x["text"])} '
             + dl_cell({'path': x['path'], 'bytes': x['bytes']}, 'parquet')
             + f' <a href="{gcs_url(x["readme"])}" target="_blank" rel="noopener">readme</a></li>' for x in ad)
-        dl_html += (f'\n    <h3 id="addons">Polling-station geography (add-ons)</h3>\n'
-                    f'    <p>The main download places units as described above. These optional files add finer '
-                    f'geography for some units. They do not change the main data: each has the same NAME '
-                    f'columns as the main data, so you join it to the results yourself. The readme for each '
-                    f'file lists its coverage, columns and join keys.</p>\n'
+        dl_html += (f'\n    <h3 id="addons">Optional geography (add-ons)</h3>\n'
+                    f'    <p>The main download places units as described above. These optional files add other '
+                    f'geography for some units: finer polling-station geography, or the coarser areas an earlier '
+                    f'release used. They do not change the main data: each has the same NAME columns as the main '
+                    f'data, so you join it to the results yourself. The readme for each file lists its coverage, '
+                    f'columns and join keys.</p>\n'
                     f'    <ul>{items}</ul>')
 
     sources = m.get('sources', [])

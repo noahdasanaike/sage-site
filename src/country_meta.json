@@ -331,7 +331,8 @@
   "sources": [
    "KMD",
    "Danmarks Statistik (Statistics Denmark)",
-   "Eurostat GISCO (communes and LAU boundaries)"
+   "Eurostat GISCO (communes and LAU boundaries)",
+   "Klimadatastyrelsen, DAGI polling districts (afstemningsområder): August 2021 snapshot (dagirlite R package) and the layer in force on 24 March 2026"
   ],
   "notes": [
    "The _p suffix on geometry columns refers to latitude-longitude geocodings on individual polling stations, whereas geometry is provided at a higher level in the supplementary shapefiles."
@@ -582,7 +583,8 @@
   ],
   "notes": [
    "Thiessen polygons are generated separately by region, given substantial variation in how results are reported, digitized, and geocoded across states and union territories.",
-   "Three supplementary shapefiles for India are provided: Thiessen polygons, 1km point buffer, and 5km point buffer."
+   "Three supplementary shapefiles for India are provided: Thiessen polygons, 1km point buffer, and 5km point buffer.",
+   "2024 Lok Sabha: Form 20 gives each polling station a number within its assembly constituency (AC), and no 2024 coordinates are published. Points come, best first, from official 2024 booth layers (Odisha CEO, Karnataka KGIS), from a unique name match to the Election Commission's 2017 polling-station GPS list or to a SAGE 2019 point, or are Inferred: the station at the same relative position in the AC's 2017 (or 2019) list. geometry_type_b names the route. Against 74,374 official 2024 booth points, Inferred points are a median 1.6 km from the station (55% within 2 km, about one in eight more than 10 km off), so they suit AC-section geography, not building- or village-level work. Since v2.0.3 every 2017 point is checked against its own AC: coordinates typed as degrees-minutes but stored as decimals are decoded, and points that cannot be placed (most of Haridwar's) are not used; about 36,000 stations moved or became Missing, and the share of located stations more than 1 km outside their own state fell from 0.79% to 0.08%."
   ]
  },
  "Indonesia": {
@@ -602,10 +604,11 @@
   "unit": "County",
   "election_types": "Presidential",
   "sources": [
-   "Ministry of Interior"
+   "Ministry of Interior",
+   "OCHA common operational datasets (county boundaries, 2017 structure; derived from OpenStreetMap via geoBoundaries, unofficial)"
   ],
   "notes": [
-   "Iranian election results are purportedly reported by city, though in some instances (Chardavol specifically) the unit is above or below that level; furthermore, there appears to be some degree of undercounting in the results. Polygons are obtained by getting “city” centroids then constructing Thiessen polygons, so between the apparent result undercounting and the absence of formal unit boundaries there is more error than expected on average here."
+   "Iranian election results are purportedly reported by city, though in some instances (Chardavol specifically) the unit is above or below that level; furthermore, there appears to be some degree of undercounting in the results. Since v2.0.3 the 2017 results are located on county polygons from the OCHA common operational datasets (2017 administrative structure), matched by name. These polygons are derived from OpenStreetMap and are not official. Four units with no matching county are Missing."
   ]
  },
  "Iraq": {
@@ -674,7 +677,8 @@
   "election_types": "Legislative",
   "sources": [
    "Electoral Commission of Jamaica",
-   "OCHA common operational datasets (parish boundaries; Social Development Commission)"
+   "OCHA common operational datasets (parish boundaries; Social Development Commission)",
+   "Electoral Office of Jamaica GIS (polling-division boundaries, January 2021 and May 2023 layers)"
   ]
  },
  "Japan": {
@@ -747,10 +751,11 @@
   "election_types": "Legislative",
   "sources": [
    "موقع وزارة الداخلية والبلديات اللبنانية (Ministry of Interior and Municipalities)",
-   "OCHA common operational datasets (kaza boundaries)"
+   "OCHA common operational datasets (kaza boundaries)",
+   "OCHA common operational datasets (cadastre boundaries; Council for Development and Reconstruction, 2014)"
   ],
   "notes": [
-   "\"Abroad\" special type inferred using place names in NAME3, some of which are locations definitively outside Lebanon. The 2022 election publishes no polling-station coordinates, so 2022 stations are located by two routes recorded in geometry_type_b: reuse of a 2018 station coordinate where the station recurs, and fresh geocoding of the building name otherwise. Of 6,860 in-country units, 4,937 reuse a 2018 station and 556 are freshly geocoded to the building (80.1% station level); the remaining 1,367 fall back to a locality centroid (1,154 from 2018, 213 geocoded) because the source names the venue only generically, e.g. \"the public school\". Every in-country 2022 unit has a location; rows still marked Missing are out-of-country (\"Abroad\") voting, which has no location in Lebanon by construction."
+   "\"Abroad\" special type inferred using place names in NAME3, some of which are locations definitively outside Lebanon. Since v2.0.3 the 2018 and 2022 elections are located on cadastral areas (Council for Development and Reconstruction boundaries of 2014, via the OCHA common operational datasets): each polling station takes the cadastre of its locality, matched by name and, for the rest, by hand, which places about 96% of ordinary votes. Polling rooms of one locality share its polygon. Stations whose locality cannot be placed, and the civil-servant stations, are Missing. The kaza polygons used in v2.0.2 are an optional join (addons/Lebanon/ in the bucket)."
   ]
  },
  "Lesotho": {
@@ -942,7 +947,8 @@
   "sources": [
    "The Institute for Public Policy Research",
    "Electoral Commission of Namibia",
-   "OCHA common operational datasets (region boundaries; Namibia Statistics Agency)"
+   "OCHA common operational datasets (region boundaries; Namibia Statistics Agency)",
+   "OCHA common operational datasets (constituency boundaries, 2013 delimitation; Namibia Statistics Agency)"
   ]
  },
  "Nepal": {
@@ -1226,7 +1232,8 @@
   "unit": "Polling Station",
   "election_types": "European Parliament, Legislative, Presidential, Referendum",
   "sources": [
-   "Državna volilna komisija"
+   "Državna volilna komisija",
+   "GURS, Register of Spatial Units (polling-station areas, VDV layer; dated snapshots via github.com/stefanb/gurs-rpe)"
   ]
  },
  "Solomon Islands": {

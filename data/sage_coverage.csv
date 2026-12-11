@@ -365,7 +365,7 @@ Austria,AUT,2024,Popular initiative (signatures),Nein zu Atomkraft-Greenwashing,
 Austria,AUT,2024,Popular initiative (signatures),Neutralität Österreichs stärken,,2115,2107,0.996,65040,True
 Austria,AUT,2024,Popular initiative (signatures),Parteienförderungen abschaffen,,2115,2107,0.996,71678,True
 Austria,AUT,2024,Popular initiative (signatures),Tägliche Turnstunde,,2115,2107,0.996,96211,True
-Bangladesh,BGD,2018,Legislative (unicameral),,,40153,40153,1.0,82645218,True
+Bangladesh,BGD,2018,Legislative (unicameral),,,40153,35057,0.873,82645218,True
 Bangladesh,BGD,2024,Legislative (unicameral),,,41999,39272,0.935,49094285,True
 Bangladesh,BGD,2026,Legislative (unicameral),,,42384,40412,0.953,73510765,True
 Barbados,BRB,2022,Legislative,,,313,313,1.0,114013,True
@@ -463,10 +463,10 @@ Bolivia,BOL,2025,Presidential,Abroad,1,1227,0,0.0,119709,True
 Bolivia,BOL,2025,Presidential,Abroad,2,1227,0,0.0,151585,True
 Bolivia,BOL,2025,Presidential,,1,34026,34026,1.0,5236925,True
 Bolivia,BOL,2025,Presidential,,2,34026,34026,1.0,6252610,True
-Bosnia and Herzegovina,BIH,2018,Legislative (lower house),,,5516,5331,0.966,1590998,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Bosniak member,,3276,3212,0.98,569546,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Croat member,,3276,3212,0.98,408359,True
-Bosnia and Herzegovina,BIH,2018,Presidential,Serb member,,2240,2119,0.946,650939,True
+Bosnia and Herzegovina,BIH,2018,Legislative (lower house),,,5516,3972,0.72,1590998,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Bosniak member,,3276,2153,0.657,569546,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Croat member,,3276,2153,0.657,408359,True
+Bosnia and Herzegovina,BIH,2018,Presidential,Serb member,,2240,1819,0.812,650939,True
 Bosnia and Herzegovina,BIH,2018,Regional Elections (governor),President of Republika Srpska,,2240,2119,0.946,645391,True
 Bosnia and Herzegovina,BIH,2018,Regional Parliament,Cantonal Assembly,,3145,3081,0.98,963496,True
 Bosnia and Herzegovina,BIH,2018,Regional Parliament,House of Representatives of the Federation of BiH,,3276,3212,0.98,969818,True
@@ -480,10 +480,10 @@ Bosnia and Herzegovina,BIH,2020,Local Elections (municipal council),National min
 Bosnia and Herzegovina,BIH,2021,Local Elections (mayor),Early election,,80,80,1.0,13461,True
 Bosnia and Herzegovina,BIH,2021,Local Elections (mayor),Repeat election (2020 vote annulled),,106,94,0.887,30089,True
 Bosnia and Herzegovina,BIH,2021,Local Elections (municipal council),Repeat election (2020 vote annulled),,106,94,0.887,31078,True
-Bosnia and Herzegovina,BIH,2022,Legislative (lower house),,,5557,5371,0.967,1529147,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Bosniak member,,3318,3253,0.98,556531,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Croat member,,3318,3253,0.98,391493,True
-Bosnia and Herzegovina,BIH,2022,Presidential,Serb member,,2239,2118,0.946,611651,True
+Bosnia and Herzegovina,BIH,2022,Legislative (lower house),,,5557,4113,0.74,1529147,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Bosniak member,,3318,2201,0.663,556531,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Croat member,,3318,2201,0.663,391493,True
+Bosnia and Herzegovina,BIH,2022,Presidential,Serb member,,2239,1912,0.854,611651,True
 Bosnia and Herzegovina,BIH,2022,Regional Elections (governor),President of Republika Srpska,,2239,2118,0.946,614798,True
 Bosnia and Herzegovina,BIH,2022,Regional Parliament,Cantonal Assembly,,3181,3116,0.98,934729,True
 Bosnia and Herzegovina,BIH,2022,Regional Parliament,House of Representatives of the Federation of BiH,,3318,3253,0.98,940180,True
@@ -512,13 +512,13 @@ Brazil,BRA,2002,Regional Elections (governor),First Round,1,6159,5960,0.968,8404
 Brazil,BRA,2002,Regional Elections (governor),Second Round,2,3047,2990,0.981,47635666,True
 Brazil,BRA,2002,Regional Parliament,,,6159,5960,0.968,87529933,True
 Brazil,BRA,2004,Local Elections (mayor),By-election,,8,8,1.0,43172,True
-Brazil,BRA,2004,Local Elections (mayor),First Round,1,87643,87643,1.0,94855507,True
-Brazil,BRA,2004,Local Elections (mayor),Second Round,2,9109,9109,1.0,21184882,True
-Brazil,BRA,2004,Local Elections (municipal council),,,87650,87650,1.0,97034204,True
-Brazil,BRA,2005,Local Elections (mayor),By-election,,132,127,0.962,261031,True
+Brazil,BRA,2004,Local Elections (mayor),First Round,1,87643,77678,0.886,94855507,True
+Brazil,BRA,2004,Local Elections (mayor),Second Round,2,9109,7322,0.804,21184882,True
+Brazil,BRA,2004,Local Elections (municipal council),,,87650,77685,0.886,97034204,True
+Brazil,BRA,2005,Local Elections (mayor),By-election,,132,114,0.864,261031,True
 Brazil,BRA,2006,Legislative (lower house),,,6215,6200,0.998,93771589,True
 Brazil,BRA,2006,Legislative (upper house),,,6215,6200,0.998,84383805,True
-Brazil,BRA,2006,Local Elections (mayor),By-election,,236,235,0.996,411244,True
+Brazil,BRA,2006,Local Elections (mayor),By-election,,236,214,0.907,411244,True
 Brazil,BRA,2006,Presidential,Abroad,1,77,0,0.0,39077,True
 Brazil,BRA,2006,Presidential,Abroad,2,77,0,0.0,38860,True
 Brazil,BRA,2006,Presidential,First Round,1,6215,6200,0.998,95957656,True
@@ -526,8 +526,8 @@ Brazil,BRA,2006,Presidential,Second Round,2,6215,6200,0.998,95799360,True
 Brazil,BRA,2006,Regional Elections (governor),First Round,1,6215,6200,0.998,93287386,True
 Brazil,BRA,2006,Regional Elections (governor),Second Round,2,2805,2794,0.996,38244618,True
 Brazil,BRA,2006,Regional Parliament,,,6215,6200,0.998,93710047,True
-Brazil,BRA,2007,Local Elections (mayor),By-election,,41,41,1.0,60811,True
-Brazil,BRA,2008,Local Elections (mayor),By-election,,28,28,1.0,65469,True
+Brazil,BRA,2007,Local Elections (mayor),By-election,,41,31,0.756,60811,True
+Brazil,BRA,2008,Local Elections (mayor),By-election,,28,25,0.893,65469,True
 Brazil,BRA,2008,Local Elections (mayor),First Round,1,91102,90110,0.989,99526666,True
 Brazil,BRA,2008,Local Elections (mayor),Second Round,2,8211,8130,0.99,20593105,True
 Brazil,BRA,2008,Local Elections (municipal council),,,91120,90128,0.989,101974774,True
@@ -535,7 +535,7 @@ Brazil,BRA,2009,Local Elections (mayor),By-election,,756,749,0.991,477849,True
 Brazil,BRA,2009,Local Elections (mayor),"By-election, Second Round",2,134,133,0.993,250374,True
 Brazil,BRA,2010,Legislative (lower house),,,6257,6257,1.0,98389861,True
 Brazil,BRA,2010,Legislative (upper house),Two seats (two votes per voter),,6257,6257,1.0,173007018,True
-Brazil,BRA,2010,Local Elections (mayor),By-election,,620,613,0.989,492753,True
+Brazil,BRA,2010,Local Elections (mayor),By-election,,620,607,0.979,492753,True
 Brazil,BRA,2010,Presidential,Abroad,1,126,0,0.0,84303,True
 Brazil,BRA,2010,Presidential,Abroad,2,126,0,0.0,81025,True
 Brazil,BRA,2010,Presidential,First Round,1,6257,6257,1.0,101441152,True
@@ -545,7 +545,7 @@ Brazil,BRA,2010,Presidential,Transit,2,27,0,0.0,53035,True
 Brazil,BRA,2010,Regional Elections (governor),First Round,1,6257,6257,1.0,97298662,True
 Brazil,BRA,2010,Regional Elections (governor),Second Round,2,1110,1110,1.0,13765188,True
 Brazil,BRA,2010,Regional Parliament,,,6257,6257,1.0,99154171,True
-Brazil,BRA,2011,Local Elections (mayor),By-election,,676,670,0.991,482615,True
+Brazil,BRA,2011,Local Elections (mayor),By-election,,676,657,0.972,482615,True
 Brazil,BRA,2012,Local Elections (mayor),By-election,,48,48,1.0,19350,True
 Brazil,BRA,2012,Local Elections (mayor),First Round,1,93416,92374,0.989,103260845,True
 Brazil,BRA,2012,Local Elections (mayor),Second Round,2,10462,10370,0.991,23300841,True
@@ -565,12 +565,12 @@ Brazil,BRA,2015,Local Elections (mayor),By-election,,19,19,1.0,176076,True
 Brazil,BRA,2016,Local Elections (mayor),First Round,1,93411,92652,0.992,103499433,True
 Brazil,BRA,2016,Local Elections (mayor),Second Round,2,11138,11043,0.991,22178276,True
 Brazil,BRA,2016,Local Elections (municipal council),,,93533,92596,0.99,105861839,True
-Brazil,BRA,2017,Local Elections (mayor),By-election,,599,597,0.997,775027,True
+Brazil,BRA,2017,Local Elections (mayor),By-election,,599,567,0.947,775027,True
 Brazil,BRA,2017,Regional Elections (governor),By-election,,74,74,1.0,1489358,True
 Brazil,BRA,2017,Regional Elections (governor),"By-election, Second Round",2,74,74,1.0,1322251,True
 Brazil,BRA,2018,Legislative (lower house),,,93580,92776,0.991,98257142,True
 Brazil,BRA,2018,Legislative (upper house),Two seats (two votes per voter),,93579,92775,0.991,170093885,True
-Brazil,BRA,2018,Local Elections (mayor),By-election,,1053,1041,0.989,1009186,True
+Brazil,BRA,2018,Local Elections (mayor),By-election,,1053,1038,0.986,1009186,True
 Brazil,BRA,2018,Presidential,Abroad,1,171,0,0.0,193381,True
 Brazil,BRA,2018,Presidential,Abroad,2,171,0,0.0,185401,True
 Brazil,BRA,2018,Presidential,First Round,1,93580,92776,0.991,106857368,True
@@ -580,18 +580,18 @@ Brazil,BRA,2018,Regional Elections (governor),"By-election, Second Round",2,140,
 Brazil,BRA,2018,Regional Elections (governor),First Round,1,93579,92775,0.991,95361748,True
 Brazil,BRA,2018,Regional Elections (governor),Second Round,2,49892,49623,0.995,60833568,True
 Brazil,BRA,2018,Regional Parliament,,,93580,92776,0.991,98348004,True
-Brazil,BRA,2019,Local Elections (mayor),By-election,,672,669,0.996,556743,True
+Brazil,BRA,2019,Local Elections (mayor),By-election,,672,662,0.985,556743,True
 Brazil,BRA,2020,Legislative (upper house),By-election,,1416,1314,0.928,1429930,True
 Brazil,BRA,2020,Local Elections (mayor),By-election,,140,138,0.986,65987,True
 Brazil,BRA,2020,Local Elections (mayor),First Round,1,92076,92069,1.0,100954983,True
 Brazil,BRA,2020,Local Elections (mayor),Second Round,2,12854,12854,1.0,23676148,True
 Brazil,BRA,2020,Local Elections (municipal council),,,92074,92066,1.0,101246414,True
-Brazil,BRA,2021,Local Elections (mayor),By-election,,685,679,0.991,525279,True
+Brazil,BRA,2021,Local Elections (mayor),By-election,,685,678,0.99,525279,True
 Brazil,BRA,2022,Legislative (lower house),,,92361,92353,1.0,109305870,True
 Brazil,BRA,2022,Legislative (upper house),,,92361,92353,1.0,99594050,True
-Brazil,BRA,2022,Local Elections (mayor),By-election,,257,257,1.0,212789,True
+Brazil,BRA,2022,Local Elections (mayor),By-election,,257,240,0.934,212789,True
 Brazil,BRA,2022,Local Elections (mayor),"By-election, Second Round",2,151,150,0.993,213683,True
-Brazil,BRA,2022,Local Elections (municipal council),By-election,,3,3,1.0,2985,True
+Brazil,BRA,2022,Local Elections (municipal council),By-election,,3,2,0.667,2985,True
 Brazil,BRA,2022,Presidential,Abroad,1,160,0,0.0,294525,True
 Brazil,BRA,2022,Presidential,Abroad,2,161,0,0.0,298169,True
 Brazil,BRA,2022,Presidential,First Round,1,92361,92353,1.0,117935194,True
@@ -599,29 +599,29 @@ Brazil,BRA,2022,Presidential,Second Round,2,92361,92353,1.0,118254184,True
 Brazil,BRA,2022,Regional Elections (governor),First Round,1,92361,92353,1.0,108448349,True
 Brazil,BRA,2022,Regional Elections (governor),Second Round,2,43584,43577,1.0,60290547,True
 Brazil,BRA,2022,Regional Parliament,,,92361,92353,1.0,108245417,True
-Brazil,BRA,2023,Local Elections (mayor),By-election,,238,231,0.971,190172,True
-Brazil,BRA,2023,Local Elections (municipal council),By-election,,46,46,1.0,33851,True
+Brazil,BRA,2023,Local Elections (mayor),By-election,,238,224,0.941,190172,True
+Brazil,BRA,2023,Local Elections (municipal council),By-election,,46,43,0.935,33851,True
 Brazil,BRA,2024,Local Elections (mayor),By-election,,213,208,0.977,93673,True
 Brazil,BRA,2024,Local Elections (mayor),First Round,1,93097,91115,0.979,111719330,True
 Brazil,BRA,2024,Local Elections (mayor),Second Round,2,10532,10306,0.979,22031290,True
-Brazil,BRA,2024,Local Elections (municipal council),By-election,,39,37,0.949,18412,True
+Brazil,BRA,2024,Local Elections (municipal council),By-election,,39,36,0.923,18412,True
 Brazil,BRA,2024,Local Elections (municipal council),,,93452,91450,0.979,111762102,True
-Brazil,BRA,2025,Local Elections (mayor),By-election,,271,268,0.989,244906,True
+Brazil,BRA,2025,Local Elections (mayor),By-election,,271,267,0.985,244906,True
 Brazil,BRA,2025,Local Elections (municipal council),By-election,,8,8,1.0,1325,True
 Brazil,BRA,2026,Legislative (lower house),,,94539,93698,0.991,113700865,True
 Brazil,BRA,2026,Legislative (upper house),Two seats (two votes per voter),,94539,93695,0.991,207038240,True
-Brazil,BRA,2026,Local Elections (mayor),By-election,,246,243,0.988,239284,True
+Brazil,BRA,2026,Local Elections (mayor),By-election,,246,236,0.959,239284,True
 Brazil,BRA,2026,Local Elections (municipal council),By-election,,17,14,0.824,15142,True
 Brazil,BRA,2026,Presidential,Abroad,1,170,0,0.0,330882,True
 Brazil,BRA,2026,Presidential,Abroad,2,169,0,0.0,371651,True
 Brazil,BRA,2026,Presidential,First Round,1,94539,93698,0.991,118969906,True
 Brazil,BRA,2026,Presidential,Second Round,2,94539,93698,0.991,123710622,True
-Brazil,BRA,2026,Regional Elections (governor),By-election,,348,348,1.0,102845,True
+Brazil,BRA,2026,Regional Elections (governor),By-election,,348,272,0.782,102845,True
 Brazil,BRA,2026,Regional Elections (governor),First Round,1,94539,93695,0.991,111754704,True
 Brazil,BRA,2026,Regional Elections (governor),Second Round,2,7187,7136,0.993,9404837,True
 Brazil,BRA,2026,Regional Parliament,,,94538,93694,0.991,112364946,True
 Bulgaria,BGR,2013,Legislative (unicameral),Abroad,,227,0,0.0,110484,True
-Bulgaria,BGR,2013,Legislative (unicameral),,,11675,11675,1.0,3430075,True
+Bulgaria,BGR,2013,Legislative (unicameral),,,11675,8738,0.748,3430075,True
 Bulgaria,BGR,2013,Local Elections (mayor),"By-election, First Round",1,385,385,1.0,72945,True
 Bulgaria,BGR,2013,Local Elections (mayor),"By-election, Second Round",2,385,385,1.0,75169,True
 Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, First Round",1,32,31,0.969,9855,True
@@ -629,7 +629,7 @@ Bulgaria,BGR,2013,Local Elections (village mayor),"By-election, Second Round",2,
 Bulgaria,BGR,2013,Referendum,Nuclear energy via a new nuclear power plant,,11655,11611,0.996,1385283,True
 Bulgaria,BGR,2014,European Parliament,,,11881,11619,0.978,2239430,True
 Bulgaria,BGR,2014,Legislative (unicameral),Abroad,,428,0,0.0,138126,True
-Bulgaria,BGR,2014,Legislative (unicameral),,,11749,11749,1.0,3145039,True
+Bulgaria,BGR,2014,Legislative (unicameral),,,11749,8754,0.745,3145039,True
 Bulgaria,BGR,2014,Local Elections (mayor),"By-election, First Round",1,3,3,1.0,1384,True
 Bulgaria,BGR,2014,Local Elections (mayor),"By-election, Second Round",2,3,3,1.0,1342,True
 Bulgaria,BGR,2014,Local Elections (village mayor),"By-election, First Round",1,26,25,0.962,7761,True
@@ -1271,7 +1271,7 @@ Denmark,DNK,2004,European Parliament,,,1858,1858,1.0,1892640,True
 Denmark,DNK,2005,Legislative (lower house),,,1854,1853,0.999,3354130,True
 Denmark,DNK,2005,Local Elections (municipal council),,,1416,1416,1.0,2177561,True
 Denmark,DNK,2005,Regional Elections (regional council),,,1420,1420,1.0,2106260,True
-Denmark,DNK,2007,Legislative (lower house),,,1644,1644,1.0,3456231,True
+Denmark,DNK,2007,Legislative (lower house),,,1644,1099,0.668,3456231,True
 Denmark,DNK,2009,European Parliament,,,1582,1582,1.0,2339699,True
 Denmark,DNK,2009,Local Elections (municipal council),,,1582,1582,1.0,2781851,True
 Denmark,DNK,2009,Referendum,Act of Succession amendment,,1582,1582,1.0,2162220,True
@@ -1287,14 +1287,14 @@ Denmark,DNK,2017,Local Elections (municipal council),,,1386,1380,0.996,3172520,T
 Denmark,DNK,2017,Regional Elections (regional council),,,1386,1380,0.996,3077238,True
 Denmark,DNK,2019,European Parliament,,,1382,1377,0.996,2751169,True
 Denmark,DNK,2019,Legislative (lower house),,,1384,1349,0.975,3527724,True
-Denmark,DNK,2021,Local Elections (municipal council),,,1383,1377,0.996,3088217,True
-Denmark,DNK,2021,Regional Elections (regional council),,,1383,1377,0.996,2997288,True
+Denmark,DNK,2021,Local Elections (municipal council),,,1383,1382,0.999,3088217,True
+Denmark,DNK,2021,Regional Elections (regional council),,,1383,1382,0.999,2997288,True
 Denmark,DNK,2022,Legislative (lower house),,,1347,1288,0.956,3533951,True
 Denmark,DNK,2022,Referendum,Abolish EU defence opt-out,,1355,1349,0.996,2761137,True
 Denmark,DNK,2024,European Parliament,,,1297,1297,1.0,2445240,True
 Denmark,DNK,2025,Local Elections (municipal council),,,1307,1307,1.0,3256111,True
 Denmark,DNK,2025,Regional Elections (regional council),,,1307,1307,1.0,3162655,True
-Denmark,DNK,2026,Legislative (lower house),,,1314,1289,0.981,3567625,True
+Denmark,DNK,2026,Legislative (lower house),,,1314,1313,0.999,3567625,True
 Dominica,DMA,2014,Legislative (unicameral),,,250,235,0.94,41084,True
 Dominica,DMA,2014,Local Elections (village council),,,2,0,0.0,1729,True
 Dominica,DMA,2015,Local Elections (village council),By-election,,1,0,0.0,103,False
@@ -1952,13 +1952,13 @@ Iceland,ISL,2020,Presidential,,,6,6,1.0,163710,True
 Iceland,ISL,2021,Legislative (unicameral),,,6,6,1.0,199730,True
 Iceland,ISL,2022,Local Elections (municipal council),,,49,49,1.0,167506,True
 Iceland,ISL,2024,Presidential,,,6,6,1.0,214320,True
-India,IND,2019,Legislative (lower house),,,1020771,1010847,0.99,590763995,True
+India,IND,2019,Legislative (lower house),,,1020771,658611,0.645,590763995,True
 India,IND,2019,Regional Parliament,,,34283,34283,1.0,21235611,True
 India,IND,2020,Regional Parliament,,,12887,12887,1.0,8645520,True
 India,IND,2021,Regional Parliament,,,32796,32796,1.0,18516435,True
 India,IND,2022,Regional Parliament,,,163438,163438,1.0,87357228,True
-India,IND,2024,Legislative (lower house),AC segment total,,131,0,0.0,3132990,True
-India,IND,2024,Legislative (lower house),,,1020236,976405,0.957,619798093,True
+India,IND,2024,Legislative (lower house),AC segment total,,131,131,1.0,3132990,True
+India,IND,2024,Legislative (lower house),,,1020236,1020236,1.0,619798093,True
 Indonesia,IDN,2019,Legislative (lower house),Abroad,,2812,0,0.0,697157,True
 Indonesia,IDN,2019,Legislative (lower house),,,799266,799266,1.0,136686753,True
 Indonesia,IDN,2019,Presidential,Abroad,,3068,0,0.0,785550,True
@@ -2264,13 +2264,13 @@ Jamaica,JAM,2009,Legislative (lower house),By-election,,111,111,1.0,29577,True
 Jamaica,JAM,2009,Local Elections (parish council),By-election,,17,17,1.0,4034,True
 Jamaica,JAM,2010,Legislative (lower house),By-election,,36,36,1.0,5965,True
 Jamaica,JAM,2011,Legislative (lower house),By-election,,33,33,1.0,9167,True
-Jamaica,JAM,2011,Legislative (lower house),,,6629,6050,0.913,870952,True
+Jamaica,JAM,2011,Legislative (lower house),,,6629,6628,1.0,870952,True
 Jamaica,JAM,2011,Local Elections (parish council),By-election,,17,17,1.0,2721,True
 Jamaica,JAM,2012,Local Elections (mayor),,,44,44,1.0,23559,True
 Jamaica,JAM,2012,Local Elections (parish council),,,2399,2399,1.0,567430,True
 Jamaica,JAM,2013,Local Elections (parish council),By-election,,8,7,0.875,2768,True
 Jamaica,JAM,2014,Legislative (lower house),By-election,,59,59,1.0,15089,True
-Jamaica,JAM,2016,Legislative (lower house),,,7039,6570,0.933,872514,True
+Jamaica,JAM,2016,Legislative (lower house),,,7039,7038,1.0,872514,True
 Jamaica,JAM,2016,Local Elections (mayor),,,44,44,1.0,23838,True
 Jamaica,JAM,2016,Local Elections (parish council),,,2339,2339,1.0,546634,True
 Jamaica,JAM,2017,Legislative (lower house),By-election,,97,97,1.0,28939,True
@@ -2279,12 +2279,12 @@ Jamaica,JAM,2018,Legislative (lower house),By-election,,21,21,1.0,7266,True
 Jamaica,JAM,2018,Local Elections (parish council),By-election,,54,54,1.0,7122,True
 Jamaica,JAM,2019,Legislative (lower house),By-election,,52,52,1.0,19659,True
 Jamaica,JAM,2020,Legislative (lower house),By-election,,33,33,1.0,7587,True
-Jamaica,JAM,2020,Legislative (lower house),,,6978,6611,0.947,715511,True
+Jamaica,JAM,2020,Legislative (lower house),,,6978,6977,1.0,715511,True
 Jamaica,JAM,2024,Legislative (lower house),By-election,,78,78,1.0,12627,True
 Jamaica,JAM,2024,Local Elections (mayor),,,46,46,1.0,25708,True
 Jamaica,JAM,2024,Local Elections (parish council),By-election,,30,30,1.0,7300,True
 Jamaica,JAM,2024,Local Elections (parish council),,,2314,2314,1.0,602716,True
-Jamaica,JAM,2025,Legislative (lower house),,,7294,7251,0.994,816593,True
+Jamaica,JAM,2025,Legislative (lower house),,,7294,7292,1.0,816593,True
 Japan,JPN,2009,Legislative (lower house),Proportional Representation,,2025,2025,1.0,70370255,True
 Japan,JPN,2009,Legislative (lower house),Single-Member District,,2037,2037,1.0,70581680,True
 Japan,JPN,2010,Legislative (upper house),Prefectural Constituency,,1882,1867,0.992,57197092,True
@@ -2317,7 +2317,7 @@ Jersey,JEY,2026,Legislative (unicameral),Senators,,1,1,1.0,166629,True
 Kazakhstan,KAZ,2011,Presidential,First Round,1,16,16,1.0,8216370,True
 Kazakhstan,KAZ,2015,Presidential,First Round,1,16,16,1.0,9036724,True
 Kenya,KEN,2022,Presidential,Abroad,,27,0,0.0,5988,True
-Kenya,KEN,2022,Presidential,,,46194,46090,0.998,14206382,True
+Kenya,KEN,2022,Presidential,,,46194,39205,0.849,14206382,True
 Kosovo,XKX,2017,Legislative (unicameral),,,2490,2169,0.871,727986,True
 Kosovo,XKX,2017,Local Elections (mayor),First Round,1,2581,0,0.0,807552,True
 Kosovo,XKX,2017,Local Elections (mayor),Second Round,2,1804,0,0.0,511661,True
@@ -2393,9 +2393,9 @@ Latvia,LVA,2025,Local Elections (municipal council),,,993,938,0.945,640884,True
 Latvia,LVA,2026,Legislative (unicameral),Abroad,,120,0,0.0,21481,True
 Latvia,LVA,2026,Legislative (unicameral),,,939,933,0.994,772365,True
 Lebanon,LBN,2018,Legislative (unicameral),Abroad,,2772,0,0.0,45463,True
-Lebanon,LBN,2018,Legislative (unicameral),,,6835,6835,1.0,1761802,True
+Lebanon,LBN,2018,Legislative (unicameral),,,6835,6645,0.972,1761802,True
 Lebanon,LBN,2022,Legislative (unicameral),Abroad,,5141,0,0.0,138832,True
-Lebanon,LBN,2022,Legislative (unicameral),,,6860,6860,1.0,1735843,True
+Lebanon,LBN,2022,Legislative (unicameral),,,6860,6665,0.972,1735843,True
 Lesotho,LSO,2017,Legislative (lower house),,,79,79,1.0,575053,True
 Lesotho,LSO,2022,Legislative (lower house),,,80,80,1.0,514136,True
 Liberia,LBR,2011,Legislative (lower house),,,4457,4457,1.0,1190004,True
@@ -2629,18 +2629,18 @@ Mexico,MEX,2000,Legislative (upper house),,,113304,112574,0.994,36408449,True
 Mexico,MEX,2000,Presidential,,,113424,112688,0.994,36782429,True
 Mexico,MEX,2003,Legislative (lower house),Extraordinary election,,772,772,1.0,111252,True
 Mexico,MEX,2003,Legislative (lower house),,,121369,120363,0.992,25912250,True
-Mexico,MEX,2006,Legislative (lower house),,,130488,130055,0.997,40126129,True
-Mexico,MEX,2006,Legislative (upper house),,,130396,129948,0.997,40387096,True
-Mexico,MEX,2006,Presidential,,,130788,130055,0.994,40588729,True
-Mexico,MEX,2009,Legislative (lower house),,,139181,139180,1.0,32664842,True
+Mexico,MEX,2006,Legislative (lower house),,,130488,130487,1.0,40126129,True
+Mexico,MEX,2006,Legislative (upper house),,,130396,130395,1.0,40387096,True
+Mexico,MEX,2006,Presidential,,,130788,130487,0.998,40588729,True
+Mexico,MEX,2009,Legislative (lower house),,,139181,139181,1.0,32664842,True
 Mexico,MEX,2012,Legislative (lower house),,,143132,142265,0.994,47308972,True
 Mexico,MEX,2012,Legislative (upper house),,,143132,142265,0.994,47091354,True
 Mexico,MEX,2012,Presidential,,,143437,142265,0.992,49062086,True
 Mexico,MEX,2015,Legislative (lower house),Extraordinary election,,445,445,1.0,105949,True
-Mexico,MEX,2015,Legislative (lower house),,,148833,148827,1.0,37784931,True
-Mexico,MEX,2018,Legislative (lower house),,,156808,156806,1.0,54020556,True
-Mexico,MEX,2018,Legislative (upper house),,,156627,156590,1.0,53918352,True
-Mexico,MEX,2018,Presidential,,,156840,156806,1.0,55007931,True
+Mexico,MEX,2015,Legislative (lower house),,,148833,148833,1.0,37784931,True
+Mexico,MEX,2018,Legislative (lower house),,,156808,156808,1.0,54020556,True
+Mexico,MEX,2018,Legislative (upper house),,,156627,156595,1.0,53918352,True
+Mexico,MEX,2018,Presidential,,,156840,156808,1.0,55007931,True
 Mexico,MEX,2019,Local Elections (mayor),Extraordinary election,,31,31,1.0,33282,True
 Mexico,MEX,2019,Regional Elections (governor),Extraordinary election,,2653,2652,1.0,1479996,True
 Mexico,MEX,2021,Legislative (lower house),,,162793,159251,0.978,47433307,True
@@ -6054,8 +6054,8 @@ Peru,PER,2025,Referendum,Recall: Venturana Calderon Mayhuire,,3,3,1.0,381,True
 Peru,PER,2025,Referendum,Recall: Wilder Alain Pariona Ramos,,5,5,1.0,1007,True
 Peru,PER,2025,Referendum,Recall: Wilder Aquino Orbezo,,9,0,0.0,1627,True
 Peru,PER,2025,Referendum,Recall: Yury Maldonado Villanueva,,4,4,1.0,402,True
-Peru,PER,2026,Presidential,First Round,1,92657,88872,0.959,16749197,True
-Peru,PER,2026,Presidential,Second Round,2,92729,88921,0.959,18397136,True
+Peru,PER,2026,Presidential,First Round,1,92657,67668,0.73,16749197,True
+Peru,PER,2026,Presidential,Second Round,2,92729,67670,0.73,18397136,True
 Philippines,PHL,2022,Legislative (lower house),Abroad,,990,0,0.0,383207,True
 Philippines,PHL,2022,Legislative (lower house),,,102926,102491,0.996,81693992,True
 Philippines,PHL,2022,Legislative (upper house),Abroad,,989,0,0.0,5013703,True
@@ -6514,10 +6514,10 @@ Slovenia,SVN,2017,Presidential,Second Round,2,3494,2851,0.816,712546,True
 Slovenia,SVN,2017,Referendum,Question: Divača-Koper second rail track act (ZIUGDT),,3545,3059,0.863,349473,True
 Slovenia,SVN,2018,Legislative (lower house),,,6445,2825,0.438,891097,True
 Slovenia,SVN,2018,Referendum,"Question: Divača-Koper second rail track act (ZIUGDT), repeat vote",,3480,2990,0.859,254067,True
-Slovenia,SVN,2021,Referendum,Question: Waters Act amendment (ZV-1G),,3465,2875,0.83,787072,True
-Slovenia,SVN,2022,Legislative (lower house),,,14172,2706,0.191,1192293,True
-Slovenia,SVN,2022,Presidential,First Round,1,3797,2827,0.745,871941,True
-Slovenia,SVN,2022,Presidential,Second Round,2,3798,2848,0.75,897841,True
+Slovenia,SVN,2021,Referendum,Question: Waters Act amendment (ZV-1G),,3465,2997,0.865,787072,True
+Slovenia,SVN,2022,Legislative (lower house),,,14172,2994,0.211,1192293,True
+Slovenia,SVN,2022,Presidential,First Round,1,3797,2999,0.79,871941,True
+Slovenia,SVN,2022,Presidential,Second Round,2,3798,2999,0.79,897841,True
 Slovenia,SVN,2026,Legislative (lower house),,,3173,2823,0.89,1179769,True
 Slovenia,SVN,2026,Referendum,Consultative: abolishing the mandatory RTV licence fee,,3180,2939,0.924,927098,True
 Slovenia,SVN,2026,Referendum,Consultative: foreigners' voting rights in local elections,,3180,2939,0.924,926230,True
@@ -6624,14 +6624,14 @@ South Korea,KOR,2013,Local Elections (municipal council),By-election (2013-04-24
 South Korea,KOR,2013,Local Elections (provincial council),By-election (2013-04-24),,81,78,0.963,46194,True
 South Korea,KOR,2014,Legislative (unicameral),By-election (2014-07-30),,1066,1000,0.938,942140,True
 South Korea,KOR,2014,Local Elections (education council),,,78,72,0.923,235439,True
-South Korea,KOR,2014,Local Elections (education superintendent),,,7690,6938,0.902,22226675,True
-South Korea,KOR,2014,Local Elections (governor),,,7712,6938,0.9,22894001,True
-South Korea,KOR,2014,Local Elections (mayor),,,7492,6750,0.901,22431871,True
+South Korea,KOR,2014,Local Elections (education superintendent),,,7690,3051,0.397,22226675,True
+South Korea,KOR,2014,Local Elections (governor),,,7712,3051,0.396,22894001,True
+South Korea,KOR,2014,Local Elections (mayor),,,7492,2967,0.396,22431871,True
 South Korea,KOR,2014,Local Elections (municipal council),By-election (2014-07-30),,20,17,0.85,19207,True
 South Korea,KOR,2014,Local Elections (municipal council),By-election (2014-10-29),,19,15,0.789,12205,True
-South Korea,KOR,2014,Local Elections (municipal council),Proportional,,5991,5424,0.905,19591331,True
-South Korea,KOR,2014,Local Elections (municipal council),,,7396,6638,0.898,21716630,True
-South Korea,KOR,2014,Local Elections (provincial council),Proportional,,7700,6938,0.901,22825155,True
+South Korea,KOR,2014,Local Elections (municipal council),Proportional,,5991,2371,0.396,19591331,True
+South Korea,KOR,2014,Local Elections (municipal council),,,7396,2918,0.395,21716630,True
+South Korea,KOR,2014,Local Elections (provincial council),Proportional,,7700,3051,0.396,22825155,True
 South Korea,KOR,2014,Local Elections (provincial council),,,7062,6306,0.893,21553863,True
 South Korea,KOR,2015,Legislative (unicameral),By-election (2015-04-29),,218,205,0.94,254780,True
 South Korea,KOR,2015,Local Elections (mayor),By-election (2015-10-28),,26,23,0.885,23891,True
@@ -6643,11 +6643,11 @@ South Korea,KOR,2016,Legislative (unicameral),Abroad,,669,0,0.0,238046,True
 South Korea,KOR,2016,Legislative (unicameral),Absentee Voting,,326,0,0.0,52224,True
 South Korea,KOR,2016,Legislative (unicameral),Advance Voting,,5423,4995,0.921,10067077,True
 South Korea,KOR,2016,Legislative (unicameral),,,21457,21426,0.999,37404037,True
-South Korea,KOR,2016,Local Elections (mayor),By-election (2016-04-13),,632,608,0.962,917252,True
+South Korea,KOR,2016,Local Elections (mayor),By-election (2016-04-13),,632,452,0.715,917252,True
 South Korea,KOR,2016,Local Elections (municipal council),By-election (2016-04-13),,494,368,0.745,708069,True
 South Korea,KOR,2016,Local Elections (provincial council),By-election (2016-04-13),,433,348,0.804,780673,True
 South Korea,KOR,2017,Legislative (unicameral),By-election (2017-04-12),,186,178,0.957,96831,True
-South Korea,KOR,2017,Local Elections (mayor),By-election (2017-04-12),,173,167,0.965,119046,True
+South Korea,KOR,2017,Local Elections (mayor),By-election (2017-04-12),,173,114,0.659,119046,True
 South Korea,KOR,2017,Local Elections (municipal council),By-election (2017-04-12),,301,264,0.877,128102,True
 South Korea,KOR,2017,Local Elections (municipal council),By-election (2017-05-09),,55,45,0.818,116635,True
 South Korea,KOR,2017,Local Elections (provincial council),By-election (2017-04-12),,204,187,0.917,98390,True
@@ -6658,12 +6658,12 @@ South Korea,KOR,2017,Presidential,Early Voting,,3491,3483,0.998,7406142,True
 South Korea,KOR,2017,Presidential,,,13964,13960,1.0,21336919,True
 South Korea,KOR,2018,Legislative (unicameral),By-election (2018-06-13),,368,322,0.875,1109164,True
 South Korea,KOR,2018,Local Elections (education council),,,21,18,0.857,90244,True
-South Korea,KOR,2018,Local Elections (education superintendent),,,7731,6958,0.9,24858224,True
-South Korea,KOR,2018,Local Elections (governor),,,7740,6958,0.899,25336595,True
-South Korea,KOR,2018,Local Elections (mayor),,,7609,6838,0.899,24849335,True
-South Korea,KOR,2018,Local Elections (municipal council),Proportional,,6980,6298,0.902,23437620,True
-South Korea,KOR,2018,Local Elections (municipal council),,,7518,6746,0.897,24135983,True
-South Korea,KOR,2018,Local Elections (provincial council),Proportional,,7722,6958,0.901,25277166,True
+South Korea,KOR,2018,Local Elections (education superintendent),,,7731,3039,0.393,24858224,True
+South Korea,KOR,2018,Local Elections (governor),,,7740,3039,0.393,25336595,True
+South Korea,KOR,2018,Local Elections (mayor),,,7609,2991,0.393,24849335,True
+South Korea,KOR,2018,Local Elections (municipal council),Proportional,,6980,2755,0.395,23437620,True
+South Korea,KOR,2018,Local Elections (municipal council),,,7518,2948,0.392,24135983,True
+South Korea,KOR,2018,Local Elections (provincial council),Proportional,,7722,3039,0.394,25277166,True
 South Korea,KOR,2018,Local Elections (provincial council),,,7518,6740,0.897,24486301,True
 South Korea,KOR,2019,Legislative (unicameral),By-election (2019-04-03),,170,163,0.959,172400,True
 South Korea,KOR,2019,Local Elections (municipal council),By-election (2019-04-03),,31,25,0.806,22633,True
@@ -6671,31 +6671,31 @@ South Korea,KOR,2020,Legislative (unicameral),Abroad,,787,0,0.0,216474,True
 South Korea,KOR,2020,Legislative (unicameral),Absentee Voting,,866,0,0.0,5304744,True
 South Korea,KOR,2020,Legislative (unicameral),Advance Voting,,6387,6351,0.994,17624657,True
 South Korea,KOR,2020,Legislative (unicameral),,,26147,26131,0.999,33490476,True
-South Korea,KOR,2020,Local Elections (mayor),By-election (2020-04-15),,541,483,0.893,581911,True
+South Korea,KOR,2020,Local Elections (mayor),By-election (2020-04-15),,541,372,0.688,581911,True
 South Korea,KOR,2020,Local Elections (municipal council),By-election (2020-04-15),,523,386,0.738,837094,True
 South Korea,KOR,2020,Local Elections (provincial council),By-election (2020-04-15),,371,318,0.857,567492,True
 South Korea,KOR,2021,Local Elections (governor),By-election (2021-04-07),,3906,3765,0.964,6401771,True
 South Korea,KOR,2021,Local Elections (mayor),By-election (2021-04-07),,117,113,0.966,125887,True
-South Korea,KOR,2021,Local Elections (municipal council),By-election (2021-04-07),,154,131,0.851,133807,True
+South Korea,KOR,2021,Local Elections (municipal council),By-election (2021-04-07),,154,96,0.623,133807,True
 South Korea,KOR,2021,Local Elections (provincial council),By-election (2021-04-07),,219,200,0.913,150051,True
-South Korea,KOR,2022,Legislative (unicameral),By-election (2022-03-09),,360,341,0.947,585468,True
+South Korea,KOR,2022,Legislative (unicameral),By-election (2022-03-09),,360,259,0.719,585468,True
 South Korea,KOR,2022,Legislative (unicameral),By-election (2022-06-01),,215,188,0.874,648257,True
 South Korea,KOR,2022,Local Elections (education council),,,74,68,0.919,207331,True
-South Korea,KOR,2022,Local Elections (education superintendent),,,7734,6984,0.903,21658250,True
-South Korea,KOR,2022,Local Elections (governor),,,7769,6984,0.899,22213466,True
-South Korea,KOR,2022,Local Elections (mayor),,,7419,6666,0.899,21310754,True
-South Korea,KOR,2022,Local Elections (municipal council),Proportional,,5936,5348,0.901,18420529,True
-South Korea,KOR,2022,Local Elections (municipal council),,,6869,6096,0.887,17899279,True
-South Korea,KOR,2022,Local Elections (provincial council),Proportional,,7752,6984,0.901,22148428,True
-South Korea,KOR,2022,Local Elections (provincial council),,,6464,5736,0.887,19655258,True
+South Korea,KOR,2022,Local Elections (education superintendent),,,7734,3091,0.4,21658250,True
+South Korea,KOR,2022,Local Elections (governor),,,7769,3091,0.398,22213466,True
+South Korea,KOR,2022,Local Elections (mayor),,,7419,2956,0.398,21310754,True
+South Korea,KOR,2022,Local Elections (municipal council),Proportional,,5936,2372,0.4,18420529,True
+South Korea,KOR,2022,Local Elections (municipal council),,,6869,2681,0.39,17899279,True
+South Korea,KOR,2022,Local Elections (provincial council),Proportional,,7752,3091,0.399,22148428,True
+South Korea,KOR,2022,Local Elections (provincial council),,,6464,2538,0.393,19655258,True
 South Korea,KOR,2022,Presidential,Abroad,,501,0,0.0,235043,True
 South Korea,KOR,2022,Presidential,Advance Voting,,250,0,0.0,3859395,True
 South Korea,KOR,2022,Presidential,Early Voting,,3510,3503,0.998,12358565,True
 South Korea,KOR,2022,Presidential,,,14464,14458,1.0,17306663,True
 South Korea,KOR,2023,Legislative (unicameral),By-election (2023-04-05),,60,58,0.967,44486,True
 South Korea,KOR,2023,Local Elections (education superintendent),By-election (2023-04-05),,347,336,0.968,247215,True
-South Korea,KOR,2023,Local Elections (mayor),By-election (2023-04-05),,36,34,0.944,29853,True
-South Korea,KOR,2023,Local Elections (mayor),By-election (2023-10-11),,153,151,0.987,242508,True
+South Korea,KOR,2023,Local Elections (mayor),By-election (2023-04-05),,36,18,0.5,29853,True
+South Korea,KOR,2023,Local Elections (mayor),By-election (2023-10-11),,153,126,0.824,242508,True
 South Korea,KOR,2023,Local Elections (municipal council),By-election (2023-04-05),,84,75,0.893,38563,True
 South Korea,KOR,2023,Local Elections (provincial council),By-election (2023-04-05),,28,23,0.821,21996,True
 South Korea,KOR,2024,Legislative (unicameral),Abroad,,653,0,0.0,228285,True
@@ -6703,12 +6703,12 @@ South Korea,KOR,2024,Legislative (unicameral),Absentee Voting,,330,0,0.0,80125,T
 South Korea,KOR,2024,Legislative (unicameral),Advance Voting,,3951,3543,0.897,27034904,True
 South Korea,KOR,2024,Legislative (unicameral),,,14259,14005,0.982,30233252,True
 South Korea,KOR,2024,Local Elections (education superintendent),By-election (2024-10-16),,2735,2655,0.971,1918252,True
-South Korea,KOR,2024,Local Elections (mayor),By-election (2024-04-10),,144,138,0.958,184716,True
+South Korea,KOR,2024,Local Elections (mayor),By-election (2024-04-10),,144,104,0.722,184716,True
 South Korea,KOR,2024,Local Elections (mayor),By-election (2024-10-16),,214,205,0.958,173251,True
 South Korea,KOR,2024,Local Elections (municipal council),By-election (2024-04-10),,422,298,0.706,632618,True
 South Korea,KOR,2024,Local Elections (provincial council),By-election (2024-04-10),,354,277,0.782,520365,True
 South Korea,KOR,2025,Local Elections (education superintendent),By-election (2025-04-02),,1152,1095,0.951,651404,True
-South Korea,KOR,2025,Local Elections (mayor),By-election (2025-04-02),,424,413,0.974,374653,True
+South Korea,KOR,2025,Local Elections (mayor),By-election (2025-04-02),,424,304,0.717,374653,True
 South Korea,KOR,2025,Local Elections (municipal council),By-election (2025-04-02),,129,111,0.86,74824,True
 South Korea,KOR,2025,Local Elections (provincial council),By-election (2025-04-02),,203,188,0.926,120658,True
 South Korea,KOR,2025,Presidential,Abroad,,506,0,0.0,282453,True
