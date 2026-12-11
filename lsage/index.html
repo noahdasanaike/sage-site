@@ -131,7 +131,8 @@ function render() {
   document.getElementById("units").innerHTML = `<thead><tr><th>${c.unit_label}</th><th>Status</th><th>Pipeline</th><th>Years</th><th>Level</th>
     <th class="num">Contests</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Validated</th><th class="num">Located</th>
     <th class="num">Files</th><th>Last activity</th></tr></thead><tbody>${rows}</tbody>`;
-  if (SEL) show(SEL, true);
+  if (SEL && c.units.some(u => u.code === SEL)) show(SEL, true);
+  else { SEL = null; document.getElementById("detail").innerHTML = ""; }
 }
 
 function show(code, keep) {
