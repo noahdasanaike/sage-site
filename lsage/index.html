@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LSAGE: local elections, live progress</title>
+<link rel="stylesheet" href="/style.css" />
+<style>
+  .live { display: inline-flex; align-items: center; gap: 7px; font-size: 0.9em; color: #444; margin-bottom: 8px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #2d9d5c; box-shadow: 0 0 0 0 rgba(45,157,92,.6); animation: pulse 1.8s infinite; }
+  .dot.stale { background: #bbb; animation: none; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(45,157,92,.6);} 70% { box-shadow: 0 0 0 8px rgba(45,157,92,0);} 100% { box-shadow: 0 0 0 0 rgba(45,157,92,0);} }
+  .tabs button { font: inherit; border: 1px solid #ccc; background: #fff; padding: 4px 10px; margin: 0 4px 6px 0; cursor: pointer; }
+  .tabs button.on { background: #222; color: #fff; border-color: #222; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; margin: 10px 0 16px; }
+  .kpi { border-left: 3px solid #2d6a4f; padding-left: 8px; }
+  .kpi b { display: block; font-size: 1.45em; font-variant-numeric: tabular-nums; }
+  .kpi span { color: #555; font-size: 0.82em; }
+  .row2 { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 760px) { .row2 { grid-template-columns: 1fr; } }
+  .tilemap { display: grid; grid-template-columns: repeat(12, 32px); grid-auto-rows: 28px; gap: 3px; }
+  .tile { display: flex; align-items: center; justify-content: center; font-size: 0.7em; cursor: pointer; border-radius: 3px; color: #222; position: relative; }
+  .tile.busy::after { content: ""; position: absolute; top: 2px; right: 2px; width: 5px; height: 5px; border-radius: 50%; background: #fff; animation: blink 1.2s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .s-done { background: #2d6a4f; color: #fff; } .s-in_progress { background: #74c69d; } .s-partial { background: #f4a261; }
+  .s-blocked { background: #c1121f; color: #fff; } .s-todo { background: #e9ecef; } .s-none { background: #f8f9fa; color: #bbb; }
+  .legend span { display: inline-block; padding: 1px 8px; margin: 6px 6px 0 0; font-size: 0.78em; border-radius: 3px; }
+  .feed { max-height: 290px; overflow-y: auto; font-size: 0.84em; border-left: 1px solid #eee; padding-left: 12px; }
+  .feed div { padding: 3px 0; border-bottom: 1px dotted #eee; }
+  .feed .t { color: #888; display: inline-block; min-width: 64px; font-variant-numeric: tabular-nums; }
+  .feed .u { font-weight: bold; margin-right: 4px; }
+  .kind { display: inline-block; font-size: 0.78em; padding: 0 5px; border-radius: 3px; margin-right: 4px; background: #eef; }
+  .k-download { background: #e7f0ff; } .k-parse { background: #fff3d6; } .k-validate { background: #dff5e7; } .k-geometry { background: #f3e5ff; } .k-official-totals { background: #f1f1f1; }
+  .pipe { white-space: nowrap; }
+  .pipe i { display: inline-block; width: 13px; height: 6px; margin-right: 2px; border-radius: 2px; background: #e6e6e6; }
+  .pipe i.on { background: #2d6a4f; } .pipe i.cur { background: #74c69d; animation: blink 1.4s infinite; }
+  table.grid td { text-align: center; min-width: 28px; font-size: 0.78em; }
+  table.grid td.h { text-align: left; white-space: nowrap; }
+  .muted { color: #888; }
+  tr.sel td { background: #f3faf6; }
+  .term { background: #111; color: #d7e3d9; font: 12px/1.45 Consolas, "SF Mono", Menlo, monospace; height: 260px;
+          overflow-y: auto; padding: 8px 10px; border-radius: 4px; margin: 6px 0 4px; }
+  .term .ln { white-space: pre-wrap; word-break: break-all; }
+  .term .ts { color: #6c7a70; } .term .un { color: #ffd166; } .term .new { animation: flash 2s ease-out; }
+  .term .st-download { color: #8ecae6; } .term .st-parse { color: #ffe08a; } .term .st-validate { color: #95d5b2; }
+  .term .st-geometry { color: #cdb4db; } .term .st-error { color: #ff6b6b; } .term .st-classify { color: #f4a261; }
+  @keyframes flash { from { background: #2a3a2f; } to { background: transparent; } }
+  .termbar { display: flex; justify-content: space-between; font-size: 0.8em; color: #666; }
+  .cursor { display: inline-block; width: 7px; height: 12px; background: #d7e3d9; vertical-align: -2px; animation: blink 1s infinite; }
+</style>
+</head>
+<body>
+<div class="crumbs"><a href="/">SAGE</a> &rsaquo; LSAGE</div>
+<h1>LSAGE: local and down-ballot elections</h1>
+<div class="live"><span class="dot" id="dot"></span><span id="updated">loading…</span></div>
+<div class="tabs" id="tabs"></div>
+<div class="kpis" id="kpis"></div>
+<div class="row2">
+  <div><div id="mapwrap"></div><div class="legend" id="legend"></div></div>
+  <div><h2 style="margin-top:0">Latest activity</h2><div class="feed" id="feed"></div></div>
+</div>
+<h2>Live log: <span id="logcountry"></span></h2>
+<div class="termbar"><span id="logfilter"></span><label><input type="checkbox" id="follow" checked> follow</label></div>
+<div class="term" id="term"></div>
+<h2 style="margin-bottom:0">By <span id="unitlabel">unit</span></h2>
+<p class="muted" style="margin-top:2px;font-size:0.85em">Click a <span id="unitlabel2">unit</span> to see more details: offices and years.</p>
+<div class="table-scroll"><table class="plain" id="units"></table></div>
+<div id="detail"></div>
+
+<script>
+const US_TILES = {AK:[0,0],ME:[0,11],VT:[1,10],NH:[1,11],WA:[2,1],ID:[2,2],MT:[2,3],ND:[2,4],MN:[2,5],IL:[2,6],WI:[2,7],MI:[2,8],NY:[2,9],RI:[2,10],MA:[2,11],
+ OR:[3,1],NV:[3,2],WY:[3,3],SD:[3,4],IA:[3,5],IN:[3,6],OH:[3,7],PA:[3,8],NJ:[3,9],CT:[3,10],CA:[4,1],UT:[4,2],CO:[4,3],NE:[4,4],MO:[4,5],KY:[4,6],WV:[4,7],
+ VA:[4,8],MD:[4,9],DE:[4,10],AZ:[5,2],NM:[5,3],KS:[5,4],AR:[5,5],TN:[5,6],NC:[5,7],SC:[5,8],DC:[5,9],OK:[6,4],LA:[6,5],MS:[6,6],AL:[6,7],GA:[6,8],
+ HI:[7,0],TX:[7,4],FL:[7,8]};
+const LABEL = {done:"done", in_progress:"in progress", partial:"partial", blocked:"blocked", todo:"queued"};
+const STAGES = ["inventory","download","parse","validate","geometry"];
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("en-US");
+const pct = x => x == null ? "–" : (100 * x).toFixed(1) + "%";
+const gb = b => !b ? "0" : b > 1e9 ? (b / 1e9).toFixed(2) + " GB" : (b / 1e6).toFixed(0) + " MB";
+function ago(iso) {
+  if (!iso) return "–";
+  const s = (Date.now() - new Date(iso).getTime()) / 1000;
+  if (s < 60) return "just now"; if (s < 3600) return Math.round(s / 60) + " min ago";
+  if (s < 86400) return Math.round(s / 3600) + " h ago"; return Math.round(s / 86400) + " d ago";
+}
+function hhmm(iso) { const d = new Date(iso); return d.toLocaleDateString("en-US", {month:"short", day:"numeric"}) + " " + d.toTimeString().slice(0,5); }
+let DATA, CUR = 0, SEL = null;
+
+function pipe(u) {
+  if (!u.stages) return '<span class="muted">–</span>';
+  const last = STAGES.reduce((k, s, i) => u.stages[s] ? i : k, -1);
+  return '<span class="pipe" title="' + STAGES.map(s => s + (u.stages[s] ? " ✓" : "")).join(" · ") + '">' +
+    STAGES.map((s, i) => `<i class="${u.stages[s] ? "on" : (u.status === "in_progress" && i === last + 1 ? "cur" : "")}"></i>`).join("") + "</span>";
+}
+
+function render() {
+  const c = DATA.countries[CUR], s = c.summary;
+  document.getElementById("unitlabel").textContent = c.unit_label;
+  document.getElementById("unitlabel2").textContent = c.unit_label;
+  document.getElementById("kpis").innerHTML = [
+    [s.done + " / " + (s.n_units || c.units.length), c.unit_label + "s done"], [s.in_progress, "in progress now"],
+    [s.queued + (s.not_started || 0), "not started yet"],
+    [fmt(s.contests), "contests built"], [fmt(s.rows), "rows"], [fmt(s.votes), "votes counted"],
+    [fmt(s.raw_files), "source files downloaded"], [gb(s.raw_bytes), "downloaded"], [fmt(s.inventory_rows), "elections inventoried"]]
+    .map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+  const byCode = Object.fromEntries(c.units.map(u => [u.code, u]));
+  const TILES = c.tiles || (c.iso3 === "USA" ? US_TILES : null);
+  if (!TILES) {
+    document.getElementById("mapwrap").innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:4px;max-width:420px">' +
+      c.units.map(u => `<div class="tile s-${u.status}" style="padding:0 8px;height:26px" title="${(c.names||{})[u.code]||u.code}: ${LABEL[u.status]||u.status}" onclick="show('${u.code}')">${u.code}</div>`).join("") + "</div>";
+    document.getElementById("legend").innerHTML = Object.entries(LABEL).map(([k, l]) => `<span class="s-${k}">${l}</span>`).join("");
+  } else {
+    let h = '<div class="tilemap">';
+    for (const [st, [r, col]] of Object.entries(TILES)) {
+      const u = byCode[st], cls = u ? "s-" + u.status : "s-none";
+      const busy = u && u.status === "in_progress" && u.last_activity && (Date.now() - new Date(u.last_activity)) < 3600e3;
+      h += `<div class="tile ${cls}${busy ? " busy" : ""}" style="grid-row:${r + 1};grid-column:${col + 1}" title="${(c.names || {})[st] || st}: ${u ? (LABEL[u.status] || u.status) + (u.last_activity ? ", last activity " + ago(u.last_activity) : "") : "not queued"}" onclick="show('${st}')">${st}</div>`;
+    }
+    document.getElementById("mapwrap").innerHTML = h + "</div>";
+    document.getElementById("legend").innerHTML = Object.entries(LABEL).map(([k, l]) => `<span class="s-${k}">${l}</span>`).join("") + '<span class="s-none">not queued</span>';
+  }
+  document.getElementById("feed").innerHTML = (c.feed || []).map(e =>
+    `<div><span class="t" title="${e.t}">${ago(e.t)}</span><span class="u">${e.unit}</span><span class="kind k-${e.kind.replace(/ /g, "-")}">${e.kind}</span>${fmt(e.files)} file${e.files === 1 ? "" : "s"} <span class="muted">${e.where.replace(/^raw\//, "")}</span></div>`).join("") || '<div class="muted">No activity yet.</div>';
+  const rows = c.units.map(u => `<tr class="${u.code === SEL ? "sel" : ""}" onclick="show('${u.code}')" style="cursor:pointer">
+    <td><b>${u.code}</b></td><td>${LABEL[u.status] || u.status}</td><td>${pipe(u)}</td>
+    <td>${u.years && u.years.length ? u.years[0] + "–" + u.years[u.years.length - 1] : "–"}</td>
+    <td class="num">${fmt(u.contests)}</td><td class="num">${fmt(u.rows)}</td><td class="num">${fmt(u.votes)}</td>
+    <td class="num">${pct(u.validated)}</td><td class="num">${pct(u.located)}</td>
+    <td class="num">${fmt(u.raw_files)}</td><td class="muted">${u.last_activity ? ago(u.last_activity) : "–"}</td></tr>`).join("");
+  document.getElementById("units").innerHTML = `<thead><tr><th>${c.unit_label}</th><th>Status</th><th>Pipeline</th><th>Years</th>
+    <th class="num">Contests</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Validated</th><th class="num">Located</th>
+    <th class="num">Files</th><th>Last activity</th></tr></thead><tbody>${rows}</tbody>`;
+  if (SEL) show(SEL, true);
+}
+
+function show(code, keep) {
+  SEL = code;
+  const u = DATA.countries[CUR].units.find(x => x.code === code);
+  const el = document.getElementById("detail");
+  if (!keep) document.querySelectorAll("#units tr").forEach(tr => tr.classList.toggle("sel", tr.cells[0] && tr.cells[0].textContent === code));
+  if (!u) { el.innerHTML = `<h2>${code}</h2><p class="muted">Not queued yet.</p>`; return; }
+  const years = u.years || [], types = Object.entries(u.office_types || {}).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const stageTxt = u.stages ? STAGES.map(s => (u.stages[s] ? "✓ " : "· ") + s).join("&nbsp;&nbsp; ") : "";
+  let h = `<h2>${code}</h2><p class="facts">${LABEL[u.status] || u.status}${u.note ? " · " + u.note : ""}<br>${stageTxt}</p>`;
+  if (u.validation_counts) h += `<p class="facts">Validation: ${Object.entries(u.validation_counts).map(([k, v]) => fmt(v) + " " + k.toLowerCase()).join(", ")}</p>`;
+  if (!years.length) { el.innerHTML = h + '<p class="muted">No contests built yet.</p>'; return; }
+  const max = Math.max(1, ...years.flatMap(y => types.map(t => (u.grid[y] || {})[t] || 0)));
+  h += `<div class="table-scroll"><table class="plain grid"><thead><tr><th>contests</th>` + years.map(y => `<th>${y}</th>`).join("") + "</tr></thead><tbody>";
+  for (const t of types) {
+    h += `<tr><td class="h">${t.replace(/_/g, " ")}</td>` + years.map(y => {
+      const n = (u.grid[y] || {})[t] || 0, a = n ? 0.15 + 0.85 * n / max : 0;
+      return `<td style="background:rgba(45,106,79,${a.toFixed(2)});color:${a > .55 ? "#fff" : "#222"}">${n || ""}</td>`;
+    }).join("") + "</tr>";
+  }
+  el.innerHTML = h + "</tbody></table></div>";
+}
+
+let SEEN = new Set(), LOGUNIT = null;
+function esc(s) { return String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+function renderLog() {
+  const c = DATA.countries[CUR], term = document.getElementById("term");
+  document.getElementById("logcountry").textContent = c.country;
+  const L = (c.log || []).filter(e => !LOGUNIT || e.unit === LOGUNIT);
+  const units = [...new Set((c.log || []).map(e => e.unit))];
+  document.getElementById("logfilter").innerHTML = `<a href="#" onclick="LOGUNIT=null;renderLog();return false">${LOGUNIT ? "all" : "<b>all</b>"}</a> ` +
+    units.map(u => ` · <a href="#" onclick="LOGUNIT='${u}';renderLog();return false">${u === LOGUNIT ? "<b>" + u + "</b>" : u}</a>`).join("");
+  const firstLoad = SEEN.size === 0;
+  term.innerHTML = L.map(e => {
+    const k = e.t + e.unit + e.msg, fresh = !firstLoad && !SEEN.has(k);
+    SEEN.add(k);
+    return `<div class="ln${fresh ? " new" : ""}"><span class="ts">${e.t.replace("T", " ")}</span> <span class="un">[${esc(e.unit)}]</span> <span class="st-${esc(e.step)}">${esc(e.step).padEnd(8)}</span> ${esc(e.msg)}</div>`;
+  }).join("") + '<div class="ln"><span class="cursor"></span></div>';
+  if (document.getElementById("follow").checked) term.scrollTop = term.scrollHeight;
+}
+
+function tick() {
+  if (!DATA) return;
+  const age = (Date.now() - new Date(DATA.updated)) / 1000;
+  document.getElementById("dot").classList.toggle("stale", age > 6 * 3600);
+  document.getElementById("updated").textContent = "Live · data updated " + ago(DATA.updated) + " (" + hhmm(DATA.updated) + ")";
+}
+
+function load() {
+  fetchData().then(d => {
+    const first = !DATA; DATA = d;
+    if (first) document.getElementById("tabs").innerHTML = d.countries.map((c, i) =>
+      `<button class="${i === 0 ? "on" : ""}" onclick="CUR=${i};SEL=null;LOGUNIT=null;SEEN=new Set();[...this.parentNode.children].forEach(b=>b.classList.remove('on'));this.classList.add('on');render()">${c.country}</button>`).join("");
+    render(); renderLog(); tick();
+  });
+}
+// Public data lives in the SAGE bucket (updated every ~2 minutes); the local preview falls back to /data/.
+const SRC = ["https://storage.googleapis.com/sage-archive/lsage/progress.json", "/data/lsage_progress.json"];
+function fetchData() {
+  const local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+  const order = local ? [SRC[1], SRC[0]] : SRC;
+  return fetch(order[0] + "?t=" + Date.now(), {cache: "no-store"}).then(r => { if (!r.ok) throw 0; return r.json(); })
+    .catch(() => fetch(order[1] + "?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()));
+}
+load(); setInterval(load, 10000); setInterval(tick, 5000);
+</script>
+</body>
+</html>
