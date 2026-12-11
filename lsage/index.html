@@ -124,10 +124,11 @@ function render() {
   const rows = c.units.map(u => `<tr class="${u.code === SEL ? "sel" : ""}" onclick="show('${u.code}')" style="cursor:pointer">
     <td><b>${u.code}</b></td><td>${LABEL[u.status] || u.status}</td><td>${pipe(u)}</td>
     <td>${u.years && u.years.length ? u.years[0] + "–" + u.years[u.years.length - 1] : "–"}</td>
+    <td>${(u.levels || []).filter(l => l !== "unknown").map(l => l.replace(/_/g, " ")).join(", ") || '<span class="muted">–</span>'}</td>
     <td class="num">${fmt(u.contests)}</td><td class="num">${fmt(u.rows)}</td><td class="num">${fmt(u.votes)}</td>
     <td class="num">${pct(u.validated)}</td><td class="num">${pct(u.located)}</td>
     <td class="num">${fmt(u.raw_files)}</td><td class="muted">${u.last_activity ? ago(u.last_activity) : "–"}</td></tr>`).join("");
-  document.getElementById("units").innerHTML = `<thead><tr><th>${c.unit_label}</th><th>Status</th><th>Pipeline</th><th>Years</th>
+  document.getElementById("units").innerHTML = `<thead><tr><th>${c.unit_label}</th><th>Status</th><th>Pipeline</th><th>Years</th><th>Level</th>
     <th class="num">Contests</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Validated</th><th class="num">Located</th>
     <th class="num">Files</th><th>Last activity</th></tr></thead><tbody>${rows}</tbody>`;
   if (SEL) show(SEL, true);
@@ -144,6 +145,19 @@ function show(code, keep) {
   let h = `<h2>${code}</h2><p class="facts">${LABEL[u.status] || u.status}${u.note ? " · " + u.note : ""}<br>${stageTxt}</p>`;
   if (u.validation_counts) h += `<p class="facts">Validation: ${Object.entries(u.validation_counts).map(([k, v]) => fmt(v) + " " + k.toLowerCase()).join(", ")}</p>`;
   if (!years.length) { el.innerHTML = h + '<p class="muted">No contests built yet.</p>'; return; }
+  const by = u.by_year || {};
+  const gy = Object.keys(by).sort();
+  if (gy.length) {
+    h += `<h3>Granularity and geometry by year</h3><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th>
+      <th>Unit level (share of votes)</th><th class="num">Votes</th><th class="num">With geometry</th><th>Geometry source (vintage)</th></tr></thead><tbody>` +
+      gy.map(y => {
+        const e = by[y], tot = e.votes || 1;
+        const lv = Object.entries(e.levels || {}).sort((a, b) => b[1] - a[1])
+          .map(([l, n]) => (l === "unknown" ? '<span class="muted">not yet recorded</span>' : l.replace(/_/g, " ")) + " " + Math.round(100 * n / tot) + "%").join(", ");
+        return `<tr><td>${y}</td><td>${lv}</td><td class="num">${fmt(e.votes)}</td><td class="num">${pct(e.located)}</td>
+          <td>${(e.geometry || []).map(esc).join("<br>") || '<span class="muted">–</span>'}</td></tr>`;
+      }).join("") + "</tbody></table></div>";
+  }
   const max = Math.max(1, ...years.flatMap(y => types.map(t => (u.grid[y] || {})[t] || 0)));
   h += `<div class="table-scroll"><table class="plain grid"><thead><tr><th>contests</th>` + years.map(y => `<th>${y}</th>`).join("") + "</tr></thead><tbody>";
   for (const t of types) {
