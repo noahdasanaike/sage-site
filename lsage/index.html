@@ -199,7 +199,7 @@ function load() {
   fetchData().then(d => {
     const first = !DATA; DATA = d;
     if (first) document.getElementById("tabs").innerHTML = d.countries.map((c, i) =>
-      `<button class="${i === 0 ? "on" : ""}" onclick="CUR=${i};SEL=null;LOGUNIT=null;SEEN=new Set();[...this.parentNode.children].forEach(b=>b.classList.remove('on'));this.classList.add('on');render()">${c.country}</button>`).join("");
+      `<button class="${i === 0 ? "on" : ""}" onclick="CUR=${i};SEL=null;LOGUNIT=null;SEEN=new Set();[...this.parentNode.children].forEach(b=>b.classList.remove('on'));this.classList.add('on');render();renderLog()">${c.country}</button>`).join("");
     render(); renderLog(); tick();
   });
 }
