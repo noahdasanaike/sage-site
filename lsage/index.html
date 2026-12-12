@@ -200,6 +200,15 @@ function show(code, keep) {
   let h = `<h2>${code}</h2><p class="facts">${LABEL[u.status] || u.status}${u.note ? " · " + u.note : ""}<br>${stageTxt}</p>`;
   if (u.validation_counts) h += `<p class="facts">Validation: ${Object.entries(u.validation_counts).map(([k, v]) => fmt(v) + " " + k.toLowerCase()).join(", ")}</p>`;
   if (!years.length) { el.innerHTML = h + '<p class="muted">No contests built yet.</p>'; return; }
+  const max = Math.max(1, ...years.flatMap(y => types.map(t => (u.grid[y] || {})[t] || 0)));
+  h += `<div class="table-scroll"><table class="plain grid"><thead><tr><th>contests</th>` + years.map(y => `<th>${y}</th>`).join("") + "</tr></thead><tbody>";
+  for (const t of types) {
+    h += `<tr><td class="h">${t.replace(/_/g, " ")}</td>` + years.map(y => {
+      const n = (u.grid[y] || {})[t] || 0, a = n ? 0.15 + 0.85 * n / max : 0;
+      return `<td style="background:rgba(45,106,79,${a.toFixed(2)});color:${a > .55 ? "#fff" : "#222"}">${n || ""}</td>`;
+    }).join("") + "</tr>";
+  }
+  h += "</tbody></table></div>";
   const by = u.by_year || {};
   const gy = Object.keys(by).sort();
   if (gy.length) {
@@ -213,15 +222,7 @@ function show(code, keep) {
           <td>${(e.geometry || []).map(esc).join("<br>") || '<span class="muted">–</span>'}</td></tr>`;
       }).join("") + "</tbody></table></div>";
   }
-  const max = Math.max(1, ...years.flatMap(y => types.map(t => (u.grid[y] || {})[t] || 0)));
-  h += `<div class="table-scroll"><table class="plain grid"><thead><tr><th>contests</th>` + years.map(y => `<th>${y}</th>`).join("") + "</tr></thead><tbody>";
-  for (const t of types) {
-    h += `<tr><td class="h">${t.replace(/_/g, " ")}</td>` + years.map(y => {
-      const n = (u.grid[y] || {})[t] || 0, a = n ? 0.15 + 0.85 * n / max : 0;
-      return `<td style="background:rgba(45,106,79,${a.toFixed(2)});color:${a > .55 ? "#fff" : "#222"}">${n || ""}</td>`;
-    }).join("") + "</tr>";
-  }
-  el.innerHTML = h + "</tbody></table></div>";
+  el.innerHTML = h;
 }
 
 let SEEN = new Set(), LOGUNIT = null;
