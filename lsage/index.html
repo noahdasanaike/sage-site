@@ -158,8 +158,10 @@ function delta(key, iso) {
   const now = new Date(DATA.updated), cut = now - DELTA_MIN * 60e3;
   let base = null;
   for (const h of H) { if (new Date(h.t) <= cut) base = h; else break; }
-  if (!base) return "";
-  const cur = H[H.length - 1], pick = e => (iso ? (e.c || {})[iso] : e.all) || {};
+  const cur = H[H.length - 1];
+  if (!base && H.length > 1) base = H[0];  // history younger than DELTA_MIN: compare with the oldest entry
+  if (!base || base === cur) return "";
+  const pick = e => (iso ? (e.c || {})[iso] : e.all) || {};
   const d = (pick(cur)[key] || 0) - (pick(base)[key] || 0);
   const mins = Math.round((new Date(cur.t) - new Date(base.t)) / 60e3);
   return `<small class="delta${d > 0 ? " up" : ""}">${d > 0 ? "+" : d < 0 ? "−" : "+"}${fmt(Math.abs(d))} in past ${mins} min</small>`;
