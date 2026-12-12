@@ -6,7 +6,8 @@
 <title>LSAGE: local elections, live progress</title>
 <link rel="stylesheet" href="/style.css" />
 <style>
-  body { max-width: 1180px; }  /* dashboard: wider than the site's 800px text column so wide tables fit */
+  body { max-width: min(1500px, 98vw); }  /* dashboard: wider than the site's 800px text column so wide tables fit */
+  #units td:nth-child(3) { white-space: normal; min-width: 140px; }  /* pipeline column may wrap */
   #units { font-size: 0.9em; }
   #units td, #units th { white-space: nowrap; }
   .live { display: inline-flex; align-items: center; gap: 7px; font-size: 0.9em; color: #444; margin-bottom: 8px; }
