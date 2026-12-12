@@ -17,6 +17,8 @@
   .kpi b { display: block; font-size: 1.45em; font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; }
   @media (max-width: 480px) { .kpis { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .kpi b { font-size: 1.15em; } }
   .kpi span { color: #555; font-size: 0.82em; }
+  .kpi small.delta { display: block; color: #888; font-size: 0.75em; font-variant-numeric: tabular-nums; }
+  .kpi small.delta.up { color: #2d6a4f; }
   .row2 { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: start; }
   @media (max-width: 760px) { .row2 { grid-template-columns: 1fr; } }
   .tilemap { display: grid; grid-template-columns: repeat(12, 32px); grid-auto-rows: 28px; gap: 3px; }
@@ -106,9 +108,10 @@ function render() {
     ...(s.active_now != null ? [[s.active_now, `being worked on (last ${(DATA.overall && DATA.overall.totals.active_window_min) || 15} min)`]] : []),
     [s.in_progress, "marked in progress in the queue"],
     [s.queued + (s.not_started || 0), "not started yet"],
-    [fmt(s.contests), "contests built"], [fmt(s.rows), "rows"], [fmt(s.votes), "votes counted"],
+    [fmt(s.contests), "contests built", delta("contests", c.iso3)], [fmt(s.rows), "rows", delta("rows", c.iso3)],
+    [fmt(s.votes), "votes counted", delta("votes", c.iso3)],
     [fmt(s.raw_files), "source files downloaded"], [gb(s.raw_bytes), "downloaded"], [fmt(s.inventory_rows), "elections inventoried"]]
-    .map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+    .map(kpiHtml).join("");
   const byCode = Object.fromEntries(c.units.map(u => [u.code, u]));
   const TILES = c.tiles || (c.iso3 === "USA" ? US_TILES : null);
   if (!TILES) {
@@ -147,6 +150,21 @@ const recent = t => t && (Date.now() - new Date(t)) < 3600e3;
 // "Active" = units being worked on: progress log or files written in the last N minutes, or an ember worker running
 // the unit (computed by build_progress.py). Older JSON without it falls back to last activity within the hour.
 const busyCountry = r => r.active_now != null ? r.active_now > 0 : recent(r.last_activity);
+// "+N in the past 5 minutes": compare with the newest history entry at least DELTA_MIN older than this build.
+const DELTA_MIN = 5;
+function delta(key, iso) {
+  const H = (DATA.overall && DATA.overall.history) || [];
+  if (!H.length) return "";
+  const now = new Date(DATA.updated), cut = now - DELTA_MIN * 60e3;
+  let base = null;
+  for (const h of H) { if (new Date(h.t) <= cut) base = h; else break; }
+  if (!base) return "";
+  const cur = H[H.length - 1], pick = e => (iso ? (e.c || {})[iso] : e.all) || {};
+  const d = (pick(cur)[key] || 0) - (pick(base)[key] || 0);
+  const mins = Math.round((new Date(cur.t) - new Date(base.t)) / 60e3);
+  return `<small class="delta${d > 0 ? " up" : ""}">${d > 0 ? "+" : d < 0 ? "−" : "+"}${fmt(Math.abs(d))} in past ${mins} min</small>`;
+}
+const kpiHtml = ([v, l, x]) => `<div class="kpi"><b>${v}</b><span>${l}</span>${x || ""}</div>`;
 function renderOverall() {
   const o = DATA.overall, T = o.totals, rows = o.countries;
   const act = rows.filter(busyCountry), win = T.active_window_min || 15;
@@ -156,14 +174,15 @@ function renderOverall() {
   document.getElementById("unitlabel").textContent = "country";
   document.getElementById("hint").innerHTML = "Click a country to open its tab. Units are the states, provinces or regions each country is split into.";
   document.getElementById("kpis").innerHTML = [
-    [fmt(T.rows), "rows"], [fmt(T.votes), "votes counted"], [fmt(T.contests), "contests built"],
-    [T.done + " / " + T.n_units, "units done"], [fmt(T.partial), "units partial"],
+    [fmt(T.rows), "rows", delta("rows")], [fmt(T.votes), "votes counted", delta("votes")],
+    [fmt(T.contests), "contests built", delta("contests")],
+    [T.done + " / " + T.n_units, "units done", delta("done")], [fmt(T.partial), "units partial"],
     ...(T.active_units_now != null ? [[fmt(T.active_units_now), `units being worked on (last ${win} min)`]] : []),
     [fmt(T.in_progress), "units marked in progress in the queue"],
     [fmt(T.todo), "units not started"], [pct(T.located), "of votes located"],
     [act.length + " / " + T.countries, T.active_units_now != null ? `countries active (last ${win} min)` : "countries active (last hour)"],
     ownerKpi]
-    .map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+    .map(kpiHtml).join("");
   const cls = r => r.done === r.n_units ? "s-done" : r.in_progress ? "s-in_progress" : (r.done || r.partial) ? "s-partial" : "s-todo";
   document.getElementById("mapwrap").innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:4px;max-width:420px">' +
     rows.map(r => `<div class="tile ${cls(r)}${busyCountry(r) ? " busy" : ""}" style="padding:0 8px;height:26px" title="${esc(r.country)}: ${r.done} done, ${r.partial} partial of ${r.n_units}${r.active_now ? ", " + r.active_now + " being worked on" : ""}${r.last_activity ? ", last activity " + ago(r.last_activity) : ""}" onclick="selectTab(isoIndex('${r.iso3}'))">${r.iso3}</div>`).join("") + "</div>";
