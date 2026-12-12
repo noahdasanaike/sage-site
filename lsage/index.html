@@ -154,8 +154,8 @@ const recent = t => t && (Date.now() - new Date(t)) < 3600e3;
 // "Active" = units being worked on: progress log or files written in the last N minutes, or an ember worker running
 // the unit (computed by build_progress.py). Older JSON without it falls back to last activity within the hour.
 const busyCountry = r => r.active_now != null ? r.active_now > 0 : recent(r.last_activity);
-// "+N in the past 5 minutes": compare with the newest history entry at least DELTA_MIN older than this build.
-const DELTA_MIN = 5;
+// "+N in the past 30 minutes" (5 min was noise: files being rewritten are re-read at most every 10 min): compare with the newest history entry at least DELTA_MIN older than this build.
+const DELTA_MIN = 30;
 function delta(key, iso) {
   const H = (DATA.overall && DATA.overall.history) || [];
   if (!H.length) return "";
