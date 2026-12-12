@@ -46,6 +46,8 @@
   .term .st-geometry { color: #cdb4db; } .term .st-error { color: #ff6b6b; } .term .st-classify { color: #f4a261; }
   @keyframes flash { from { background: #2a3a2f; } to { background: transparent; } }
   .termbar { display: flex; justify-content: space-between; font-size: 0.8em; color: #666; }
+  .term .co { color: #f28482; }
+  .feed .co { color: #2d6a4f; font-weight: bold; margin-right: 4px; font-size: 0.85em; }
   .cursor { display: inline-block; width: 7px; height: 12px; background: #d7e3d9; vertical-align: -2px; animation: blink 1s infinite; }
 </style>
 </head>
@@ -63,7 +65,7 @@
 <div class="termbar"><span id="logfilter"></span><label><input type="checkbox" id="follow" checked> follow</label></div>
 <div class="term" id="term"></div>
 <h2 style="margin-bottom:0">By <span id="unitlabel">unit</span></h2>
-<p class="muted" style="margin-top:2px;font-size:0.85em">Click a <span id="unitlabel2">unit</span> to see more details: offices and years.</p>
+<p class="muted" id="hint" style="margin-top:2px;font-size:0.85em">Click a <span id="unitlabel2">unit</span> to see more details: offices and years.</p>
 <div class="table-scroll"><table class="plain" id="units"></table></div>
 <div id="detail"></div>
 
@@ -94,9 +96,10 @@ function pipe(u) {
 }
 
 function render() {
+  if (CUR < 0) return renderOverall();
   const c = DATA.countries[CUR], s = c.summary;
   document.getElementById("unitlabel").textContent = c.unit_label;
-  document.getElementById("unitlabel2").textContent = c.unit_label;
+  document.getElementById("hint").innerHTML = `Click a ${esc(c.unit_label)} to see more details: offices and years.`;
   document.getElementById("kpis").innerHTML = [
     [s.done + " / " + (s.n_units || c.units.length), c.unit_label + "s done"], [s.in_progress, "in progress now"],
     [s.queued + (s.not_started || 0), "not started yet"],
@@ -133,6 +136,46 @@ function render() {
     <th class="num">Files</th><th>Last activity</th></tr></thead><tbody>${rows}</tbody>`;
   if (SEL && c.units.some(u => u.code === SEL)) show(SEL, true);
   else { SEL = null; document.getElementById("detail").innerHTML = ""; }
+}
+
+// Overall view: totals, one row per country, merged feed and log (DATA.overall, built by build_progress.py).
+const isoIndex = iso => DATA.countries.findIndex(c => c.iso3 === iso);
+const recent = t => t && (Date.now() - new Date(t)) < 3600e3;
+function renderOverall() {
+  const o = DATA.overall, T = o.totals, rows = o.countries;
+  const act = rows.filter(r => recent(r.last_activity));
+  const agents = [...new Set(act.map(r => r.owner).filter(Boolean))];
+  document.getElementById("unitlabel").textContent = "country";
+  document.getElementById("hint").innerHTML = "Click a country to open its tab. Units are the states, provinces or regions each country is split into.";
+  document.getElementById("kpis").innerHTML = [
+    [fmt(T.rows), "rows"], [fmt(T.votes), "votes counted"], [fmt(T.contests), "contests built"],
+    [T.done + " / " + T.n_units, "units done"], [fmt(T.partial), "units partial"], [fmt(T.in_progress), "units in progress"],
+    [fmt(T.todo), "units not started"], [pct(T.located), "of votes located"],
+    [act.length + " / " + T.countries, "countries active (last hour)"],
+    [agents.length, "agents active" + (agents.length ? " (" + agents.map(esc).join(", ") + ")" : "")]]
+    .map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+  const cls = r => r.done === r.n_units ? "s-done" : r.in_progress ? "s-in_progress" : (r.done || r.partial) ? "s-partial" : "s-todo";
+  document.getElementById("mapwrap").innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:4px;max-width:420px">' +
+    rows.map(r => `<div class="tile ${cls(r)}${recent(r.last_activity) ? " busy" : ""}" style="padding:0 8px;height:26px" title="${esc(r.country)}: ${r.done} done, ${r.partial} partial of ${r.n_units}${r.last_activity ? ", last activity " + ago(r.last_activity) : ""}" onclick="selectTab(isoIndex('${r.iso3}'))">${r.iso3}</div>`).join("") + "</div>";
+  document.getElementById("legend").innerHTML = '<span class="s-done">all units done</span><span class="s-in_progress">in progress</span><span class="s-partial">some built</span><span class="s-todo">not started</span>';
+  document.getElementById("feed").innerHTML = (o.feed || []).map(e =>
+    `<div><span class="t" title="${e.t}">${ago(e.t)}</span><span class="co">${e.country}</span><span class="u">${esc(e.unit)}</span><span class="kind k-${e.kind.replace(/ /g, "-")}">${e.kind}</span>${fmt(e.files)} file${e.files === 1 ? "" : "s"} <span class="muted">${esc(e.where.replace(/^raw\//, ""))}</span></div>`).join("") || '<div class="muted">No activity yet.</div>';
+  document.getElementById("units").innerHTML = `<thead><tr><th>Country</th><th>Agent</th><th class="num">Units</th><th class="num">Done</th><th class="num">Partial</th>
+    <th class="num">In progress</th><th class="num">Not started</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Located</th><th>Years</th><th>Last activity</th></tr></thead><tbody>` +
+    rows.map(r => `<tr onclick="selectTab(isoIndex('${r.iso3}'))" style="cursor:pointer"><td><b>${esc(r.country)}</b></td><td>${esc(r.owner || "–")}</td>
+      <td class="num">${fmt(r.n_units)}</td><td class="num">${fmt(r.done)}</td><td class="num">${fmt(r.partial)}</td><td class="num">${fmt(r.in_progress)}</td>
+      <td class="num">${fmt(r.todo)}${r.blocked ? ` <span class="muted">(+${r.blocked} blocked)</span>` : ""}</td><td class="num">${fmt(r.rows)}</td><td class="num">${fmt(r.votes)}</td>
+      <td class="num">${pct(r.located)}</td><td>${r.years && r.years.length ? r.years[0] + "–" + r.years[1] : "–"}</td>
+      <td class="muted" title="${r.last_activity || ""}">${r.last_activity ? ago(r.last_activity) : "–"}</td></tr>`).join("") + "</tbody>";
+  SEL = null; document.getElementById("detail").innerHTML = "";
+}
+
+function selectTab(i) {
+  if (i < -1 || i >= DATA.countries.length) return;
+  CUR = i; SEL = null; LOGUNIT = null; SEEN = new Set();
+  [...document.getElementById("tabs").children].forEach(b => b.classList.toggle("on", +b.dataset.i === i));
+  render(); renderLog();
+  if (i >= 0) window.scrollTo({top: 0});
 }
 
 function show(code, keep) {
@@ -173,6 +216,7 @@ function show(code, keep) {
 let SEEN = new Set(), LOGUNIT = null;
 function esc(s) { return String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
 function renderLog() {
+  if (CUR < 0) return renderOverallLog();
   const c = DATA.countries[CUR], term = document.getElementById("term");
   document.getElementById("logcountry").textContent = c.country;
   const L = (c.log || []).filter(e => !LOGUNIT || e.unit === LOGUNIT);
@@ -188,6 +232,23 @@ function renderLog() {
   if (document.getElementById("follow").checked) term.scrollTop = term.scrollHeight;
 }
 
+// Merged log across countries, newest first (LOGUNIT filters by country here).
+function renderOverallLog() {
+  const all = DATA.overall.log || [], term = document.getElementById("term");
+  document.getElementById("logcountry").textContent = "all countries (newest first)";
+  const L = all.filter(e => !LOGUNIT || e.country === LOGUNIT);
+  const cs = [...new Set(all.map(e => e.country))];
+  document.getElementById("logfilter").innerHTML = `<a href="#" onclick="LOGUNIT=null;renderLog();return false">${LOGUNIT ? "all" : "<b>all</b>"}</a> ` +
+    cs.map(x => ` · <a href="#" onclick="LOGUNIT='${x}';renderLog();return false">${x === LOGUNIT ? "<b>" + x + "</b>" : x}</a>`).join("");
+  const firstLoad = SEEN.size === 0;
+  term.innerHTML = '<div class="ln"><span class="cursor"></span></div>' + L.map(e => {
+    const k = e.country + e.t + e.unit + e.msg, fresh = !firstLoad && !SEEN.has(k);
+    SEEN.add(k);
+    return `<div class="ln${fresh ? " new" : ""}"><span class="ts">${e.t.replace("T", " ")}</span> <span class="co">${esc(e.country)}</span> <span class="un">[${esc(e.unit)}]</span> <span class="st-${esc(e.step)}">${esc(e.step).padEnd(8)}</span> ${esc(e.msg)}</div>`;
+  }).join("");
+  if (document.getElementById("follow").checked) term.scrollTop = 0;
+}
+
 function tick() {
   if (!DATA) return;
   const age = (Date.now() - new Date(DATA.updated)) / 1000;
@@ -198,8 +259,13 @@ function tick() {
 function load() {
   fetchData().then(d => {
     const first = !DATA; DATA = d;
-    if (first) document.getElementById("tabs").innerHTML = d.countries.map((c, i) =>
-      `<button class="${i === 0 ? "on" : ""}" onclick="CUR=${i};SEL=null;LOGUNIT=null;SEEN=new Set();[...this.parentNode.children].forEach(b=>b.classList.remove('on'));this.classList.add('on');render();renderLog()">${c.country}</button>`).join("");
+    if (first) {
+      CUR = d.overall ? -1 : 0;  // Overall first and selected by default (older JSON without it: first country)
+      document.getElementById("tabs").innerHTML = (d.overall ? '<button data-i="-1" onclick="selectTab(-1)">Overall</button>' : "") +
+        d.countries.map((c, i) => `<button data-i="${i}" onclick="selectTab(${i})">${c.country}</button>`).join("");
+      [...document.getElementById("tabs").children].forEach(b => b.classList.toggle("on", +b.dataset.i === CUR));
+    }
+    if (CUR < 0 && !d.overall) CUR = 0;
     render(); renderLog(); tick();
   });
 }
