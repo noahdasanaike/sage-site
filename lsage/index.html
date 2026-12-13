@@ -108,7 +108,9 @@ function render() {
   document.getElementById("unitlabel").textContent = c.unit_label;
   document.getElementById("hint").innerHTML = `Click a ${esc(c.unit_label)} to see more details: offices and years.`;
   document.getElementById("kpis").innerHTML = [
-    [s.done + " / " + (s.n_units || c.units.length), c.unit_label + "s done"],
+    ((s.n_units || c.units.length) === 1
+      ? [s.done ? "done" : (s.in_progress || s.partial) ? "in progress" : "not started", "country status"]
+      : [s.done + " / " + (s.n_units || c.units.length), c.unit_label.replace(/y$/, "ie") + "s done"]),
     ...(s.active_now != null ? [[s.active_now, `being worked on (last ${(DATA.overall && DATA.overall.totals.active_window_min) || 15} min)`]] : []),
     [s.in_progress, "marked in progress in the queue"],
     [s.queued + (s.not_started || 0), "not started yet"],
