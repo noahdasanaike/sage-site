@@ -114,6 +114,7 @@ function render() {
     [s.queued + (s.not_started || 0), "not started yet"],
     [fmt(s.contests), "contests built", delta("contests", c.iso3)], [fmt(s.rows), "rows", delta("rows", c.iso3)],
     [fmt(s.votes), "votes counted", delta("votes", c.iso3)],
+    ...pipeKpis(c.pipeline),
     [fmt(s.raw_files), "source files downloaded"], [gb(s.raw_bytes), "downloaded"], [fmt(s.inventory_rows), "elections inventoried"]]
     .map(kpiHtml).join("");
   const byCode = Object.fromEntries(c.units.map(u => [u.code, u]));
@@ -171,6 +172,14 @@ function delta(key, iso) {
   return `<small class="delta${d > 0 ? " up" : ""}">${d > 0 ? "+" : d < 0 ? "−" : "+"}${fmt(Math.abs(d))} in past ${mins} min</small>`;
 }
 const kpiHtml = ([v, l, x]) => `<div class="kpi"><b>${v}</b><span>${l}</span>${x || ""}</div>`;
+// find -> download -> process pipeline (scouts find elections, fetch workers download them, Claude processes them)
+const pipeKpis = p => !p || !p.found ? [] : [
+  [fmt(p.found), "elections found (not yet in SAGE)"],
+  [fmt(p.fetched) + (p.fetch_partial ? ` <small style="font-size:0.55em">+${fmt(p.fetch_partial)} partial</small>` : ""),
+   "elections downloaded" + (p.fetch_files ? ` (${fmt(p.fetch_files)} files, ${gb(p.fetch_bytes)})` : ""),
+   (p.fetch_blocked || p.not_published) ? `<small class="delta">${fmt(p.fetch_blocked)} blocked · ${fmt(p.not_published)} not published</small>` : ""],
+  [fmt(p.processed), "elections processed into LSAGE", p.process_failed ? `<small class="delta">${fmt(p.process_failed)} failed</small>` : ""]];
+const pipeCell = p => !p || !p.found ? "–" : `${fmt(p.found)} → ${fmt(p.fetched + (p.fetch_partial || 0))} → ${fmt(p.processed)}`;
 function renderOverall() {
   const o = DATA.overall, T = o.totals, rows = o.countries;
   const act = rows.filter(busyCountry), win = T.active_window_min || 15;
@@ -182,6 +191,7 @@ function renderOverall() {
   document.getElementById("kpis").innerHTML = [
     [fmt(T.rows), "rows", delta("rows")], [fmt(T.votes), "votes counted", delta("votes")],
     [fmt(T.contests), "contests built", delta("contests")],
+    ...pipeKpis(T.pipeline),
     [T.done + " / " + T.n_units, "units done", delta("done")], [fmt(T.partial), "units partial"],
     ...(T.active_units_now != null ? [[fmt(T.active_units_now), `units being worked on (last ${win} min)`]] : []),
     [fmt(T.in_progress), "units marked in progress in the queue"],
@@ -196,11 +206,11 @@ function renderOverall() {
   document.getElementById("feed").innerHTML = (o.feed || []).map(e =>
     `<div><span class="t" title="${e.t}">${ago(e.t)}</span><span class="co">${e.country}</span><span class="u">${esc(e.unit)}</span><span class="kind k-${e.kind.replace(/ /g, "-")}">${e.kind}</span>${fmt(e.files)} file${e.files === 1 ? "" : "s"} <span class="muted">${esc(e.where.replace(/^raw\//, ""))}</span></div>`).join("") || '<div class="muted">No activity yet.</div>';
   document.getElementById("units").innerHTML = `<thead><tr><th>Country</th><th>Agent</th><th class="num">Units</th><th class="num">Done</th><th class="num">Partial</th>
-    <th class="num" title="Units with progress-log lines or file writes in the last ${win} minutes, or run by an ember worker. In brackets: units marked in progress in the queue.">Active (${win} min)</th><th class="num">Not started</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Located</th><th>Years</th><th>Last activity</th></tr></thead><tbody>` +
+    <th class="num" title="Units with progress-log lines or file writes in the last ${win} minutes, or run by an ember worker. In brackets: units marked in progress in the queue.">Active (${win} min)</th><th class="num">Not started</th><th class="num" title="Elections not yet in SAGE: found by scouts → downloaded → processed into LSAGE">Elections found → downloaded → processed</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Located</th><th>Years</th><th>Last activity</th></tr></thead><tbody>` +
     rows.map(r => `<tr onclick="selectTab(isoIndex('${r.iso3}'))" style="cursor:pointer"><td><b>${esc(r.country)}</b></td><td>${esc(r.owner || "–")}</td>
       <td class="num">${fmt(r.n_units)}</td><td class="num">${fmt(r.done)}</td><td class="num">${fmt(r.partial)}</td>
       <td class="num" title="${esc((r.active_units || []).join(", "))}${r.active_by_owner && Object.keys(r.active_by_owner).length > 1 ? " (" + esc(Object.entries(r.active_by_owner).map(([k, n]) => k + " " + n).join(", ")) + ")" : ""}">${r.active_now != null ? fmt(r.active_now) : "–"}${r.in_progress ? ` <span class="muted">(${r.in_progress} queued as in progress)</span>` : ""}</td>
-      <td class="num">${fmt(r.todo)}${r.blocked ? ` <span class="muted">(+${r.blocked} blocked)</span>` : ""}</td><td class="num">${fmt(r.rows)}</td><td class="num">${fmt(r.votes)}</td>
+      <td class="num">${fmt(r.todo)}${r.blocked ? ` <span class="muted">(+${r.blocked} blocked)</span>` : ""}</td><td class="num">${pipeCell(r.pipeline)}</td><td class="num">${fmt(r.rows)}</td><td class="num">${fmt(r.votes)}</td>
       <td class="num">${pct(r.located)}</td><td>${r.years && r.years.length ? r.years[0] + "–" + r.years[1] : "–"}</td>
       <td class="muted" title="${r.last_activity || ""}">${r.last_activity ? ago(r.last_activity) : "–"}</td></tr>`).join("") + "</tbody>";
   SEL = null; document.getElementById("detail").innerHTML = "";
