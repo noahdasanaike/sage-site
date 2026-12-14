@@ -62,6 +62,7 @@
 <div class="crumbs"><a href="/">SAGE</a> &rsaquo; (L)SAGE</div>
 <h1>(L)SAGE: local and down-ballot elections</h1>
 <p class="facts" style="margin-top:-4px">Please cite: Dasanaike, Noah. “The Small-Area Global Elections (SAGE) Dataset.” <i>Scientific Data</i> (2026).</p>
+<p class="facts"><strong>First pass.</strong> The current releases are a first pass over each country and region. “Done” means the first pass is complete, not that collection is finished: later releases will add elections, offices and places, and correct errors. Download the latest files here.</p>
 <div class="live"><span class="dot" id="dot"></span><span id="updated">loading…</span></div>
 <div class="tabs" id="tabs"></div>
 <div class="kpis" id="kpis"></div>
@@ -84,7 +85,7 @@ const US_TILES = {AK:[0,0],ME:[0,11],VT:[1,10],NH:[1,11],WA:[2,1],ID:[2,2],MT:[2
  OR:[3,1],NV:[3,2],WY:[3,3],SD:[3,4],IA:[3,5],IN:[3,6],OH:[3,7],PA:[3,8],NJ:[3,9],CT:[3,10],CA:[4,1],UT:[4,2],CO:[4,3],NE:[4,4],MO:[4,5],KY:[4,6],WV:[4,7],
  VA:[4,8],MD:[4,9],DE:[4,10],AZ:[5,2],NM:[5,3],KS:[5,4],AR:[5,5],TN:[5,6],NC:[5,7],SC:[5,8],DC:[5,9],OK:[6,4],LA:[6,5],MS:[6,6],AL:[6,7],GA:[6,8],
  HI:[7,0],TX:[7,4],FL:[7,8]};
-const LABEL = {done:"done", in_progress:"in progress", partial:"partial", blocked:"blocked", todo:"queued"};
+const LABEL = {done:"first pass done", in_progress:"in progress", partial:"partial", blocked:"blocked", todo:"queued"};
 const STAGES = ["inventory","download","parse","validate","geometry"];
 const fmt = n => n == null ? "–" : Number(n).toLocaleString("en-US");
 const pct = x => x == null ? "–" : (100 * x).toFixed(1) + "%";
@@ -125,7 +126,7 @@ function renderDownloads(c) {
   const yrs = Object.keys(d.years).sort().reverse().map(y =>
     `<tr><td>${y}</td><td>${["csv", "gpkg", "parquet"].map(k => dlCell(d.years[y][k], k)).filter(Boolean).join(" ")}</td></tr>`).join("");
   el.innerHTML = `<h2 id="download">Download</h2>
-    <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
+    <p class="facts"><strong>First-pass release</strong> (${esc(d.released)}): later releases will add elections, offices and places and correct errors, so download the latest files here. ${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry.
     One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
     ${all ? `<p><strong>All years:</strong> ${all}</p>` : ""}${d.partial ? `<p class="muted">${esc(d.partial)}</p>` : ""}
     ${Object.keys(d.years).length ? `<details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>` : ""}${unitsDl(c, d)}`;
@@ -146,8 +147,8 @@ function render() {
   document.getElementById("hint").innerHTML = `Click a ${esc(c.unit_label)} to see more details: offices and years.`;
   document.getElementById("kpis").innerHTML = [
     ((s.n_units || c.units.length) === 1
-      ? [s.done ? "done" : (s.in_progress || s.partial) ? "in progress" : "not started", "country status"]
-      : [s.done + " / " + (s.n_units || c.units.length), c.unit_label.replace(/y$/, "ie") + "s done"]),
+      ? [s.done ? "first pass done" : (s.in_progress || s.partial) ? "in progress" : "not started", "country status"]
+      : [s.done + " / " + (s.n_units || c.units.length), c.unit_label.replace(/y$/, "ie") + "s with first pass done"]),
     ...(s.active_now != null ? [[s.active_now, `being worked on (last ${(DATA.overall && DATA.overall.totals.active_window_min) || 15} min)`]] : []),
     [s.in_progress, "marked in progress in the queue"],
     [s.queued + (s.not_started || 0), "not started yet"],
@@ -231,7 +232,7 @@ function renderOverall() {
     [fmt(T.rows), "rows", delta("rows")], [fmt(T.votes), "votes counted", delta("votes")],
     [fmt(T.contests), "contests built", delta("contests")],
     ...pipeKpis(T.pipeline),
-    [T.done + " / " + T.n_units, "units done", delta("done")], [fmt(T.partial), "units partial"],
+    [T.done + " / " + T.n_units, "units with first pass done", delta("done")], [fmt(T.partial), "units partial"],
     ...(T.active_units_now != null ? [[fmt(T.active_units_now), `units being worked on (last ${win} min)`]] : []),
     [fmt(T.in_progress), "units marked in progress in the queue"],
     [fmt(T.todo), "units not started"], [pct(T.located), "of votes located"],
@@ -241,7 +242,7 @@ function renderOverall() {
   const cls = r => r.done === r.n_units ? "s-done" : r.in_progress ? "s-in_progress" : (r.done || r.partial) ? "s-partial" : "s-todo";
   document.getElementById("mapwrap").innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:4px;max-width:420px">' +
     rows.map(r => `<div class="tile ${cls(r)}${busyCountry(r) ? " busy" : ""}" style="padding:0 8px;height:26px" title="${esc(r.country)}: ${r.done} done, ${r.partial} partial of ${r.n_units}${r.active_now ? ", " + r.active_now + " being worked on" : ""}${r.last_activity ? ", last activity " + ago(r.last_activity) : ""}" onclick="selectTab(isoIndex('${r.iso3}'))">${r.iso3}</div>`).join("") + "</div>";
-  document.getElementById("legend").innerHTML = '<span class="s-done">all units done</span><span class="s-in_progress">in progress</span><span class="s-partial">some built</span><span class="s-todo">not started</span>';
+  document.getElementById("legend").innerHTML = '<span class="s-done">first pass done (all units)</span><span class="s-in_progress">in progress</span><span class="s-partial">some built</span><span class="s-todo">not started</span>';
   document.getElementById("feed").innerHTML = (o.feed || []).map(e =>
     `<div><span class="t" title="${e.t}">${ago(e.t)}</span><span class="co">${e.country}</span><span class="u">${esc(e.unit)}</span><span class="kind k-${e.kind.replace(/ /g, "-")}">${e.kind}</span>${fmt(e.files)} file${e.files === 1 ? "" : "s"} <span class="muted">${esc(e.where.replace(/^raw\//, ""))}</span></div>`).join("") || '<div class="muted">No activity yet.</div>';
   document.getElementById("units").innerHTML = `<thead><tr><th>Country</th><th>Agent</th><th class="num">Units</th><th class="num">Done</th><th class="num">Partial</th>
