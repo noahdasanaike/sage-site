@@ -531,6 +531,7 @@ Python: import sage
 
     <h2>Citation</h2>
     <p>{CITE} <a href="{PAPER}">Paper</a> &middot; <a href="{DOI}">Harvard Dataverse</a></p>
+    <p>Please do not redistribute without attribution.</p>
     {also_cite}
 
     <p class="crumbs" style="margin-top:2em;">
