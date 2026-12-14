@@ -128,7 +128,15 @@ function renderDownloads(c) {
     <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
     One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
     <p><strong>All years:</strong> ${all}</p>
-    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>`;
+    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>${unitsDl(c, d)}`;
+}
+// Per-unit (e.g. per-state) downloads: every year of one unit, when the release has them (d.units).
+function unitsDl(c, d) {
+  const u = d.units || {}, codes = Object.keys(u).sort((a, b) => (u[a].name || a).localeCompare(u[b].name || b));
+  if (!codes.length) return "";
+  const rows = codes.map(k => `<tr><td>${esc(u[k].name || k)}</td><td class="num">${fmt(u[k].rows)}</td><td>${
+    ["csv", "gpkg", "parquet"].map(x => dlCell(u[k][x], x)).filter(Boolean).join(" ")}</td></tr>`).join("");
+  return `<details><summary>By ${esc(c.unit_label)} (${codes.length}), all years</summary><div class="table-scroll"><table class="plain"><thead><tr><th>${esc(c.unit_label[0].toUpperCase() + c.unit_label.slice(1))}</th><th class="num">Rows</th><th>Downloads</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
 }
 function render() {
   if (CUR < 0) { renderDownloads(null); return renderOverall(); }
