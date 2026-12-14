@@ -126,7 +126,8 @@ function renderDownloads(c) {
     <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
     One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
     <p><strong>All years:</strong> ${all}</p>
-    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>`;
+    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>
+    <h2 id="progress">Progress</h2>`;
 }
 function render() {
   if (CUR < 0) { renderDownloads(null); return renderOverall(); }
