@@ -64,6 +64,7 @@
 <div class="live"><span class="dot" id="dot"></span><span id="updated">loading…</span></div>
 <div class="tabs" id="tabs"></div>
 <div class="kpis" id="kpis"></div>
+<div id="downloads"></div>
 <div class="row2">
   <div><div id="mapwrap"></div><div class="legend" id="legend"></div></div>
   <div><h2 style="margin-top:0">Latest activity</h2><div class="feed" id="feed"></div></div>
@@ -102,9 +103,35 @@ function pipe(u) {
     STAGES.map((s, i) => `<i class="${u.stages[s] ? "on" : (u.status === "in_progress" && i === last + 1 ? "cur" : "")}"></i>`).join("") + "</span>";
 }
 
+// Downloads of finished countries (tools/release_country.py -> release/downloads.json -> progress JSON), same
+// formats as the SAGE country pages: per-year CSV / GeoPackage / Parquet, all years, R file and codebook.
+const GCS = "https://storage.googleapis.com/sage-archive/";
+const dlSize = b => !b ? "" : b >= 1e9 ? (b / 1e9).toFixed(1) + " GB" : b >= 1e6 ? (b / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
+function dlCell(f, label) {
+  if (!f || !f.path) return "";
+  const tgt = f.path.endsWith(".pdf") ? ' target="_blank" rel="noopener"' : "";
+  return `<a class="dl" href="${GCS}${f.path.split("/").map(encodeURIComponent).join("/")}"${tgt}>[${label} <span class="dl-size">${dlSize(f.bytes)}</span>]</a>`;
+}
+function renderDownloads(c) {
+  const el = document.getElementById("downloads"), d = c && c.downloads;
+  if (!d) {
+    const s = c && c.summary, finished = s && c.units.length && c.units.every(u => u.status === "done");
+    el.innerHTML = finished ? '<h2 id="download">Download</h2><p class="muted">All units are done; the download files are being prepared.</p>' : "";
+    return;
+  }
+  const all = ["csv", "gpkg", "parquet", "rds", "codebook"].map(k => dlCell(d.all[k], k)).filter(Boolean).join(" ");
+  const yrs = Object.keys(d.years).sort().reverse().map(y =>
+    `<tr><td>${y}</td><td>${["csv", "gpkg", "parquet"].map(k => dlCell(d.years[y][k], k)).filter(Boolean).join(" ")}</td></tr>`).join("");
+  el.innerHTML = `<h2 id="download">Download</h2>
+    <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
+    One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
+    <p><strong>All years:</strong> ${all}</p>
+    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>`;
+}
 function render() {
-  if (CUR < 0) return renderOverall();
+  if (CUR < 0) { renderDownloads(null); return renderOverall(); }
   const c = DATA.countries[CUR], s = c.summary;
+  renderDownloads(c);
   document.getElementById("unitlabel").textContent = c.unit_label;
   document.getElementById("hint").innerHTML = `Click a ${esc(c.unit_label)} to see more details: offices and years.`;
   document.getElementById("kpis").innerHTML = [
@@ -209,7 +236,7 @@ function renderOverall() {
     `<div><span class="t" title="${e.t}">${ago(e.t)}</span><span class="co">${e.country}</span><span class="u">${esc(e.unit)}</span><span class="kind k-${e.kind.replace(/ /g, "-")}">${e.kind}</span>${fmt(e.files)} file${e.files === 1 ? "" : "s"} <span class="muted">${esc(e.where.replace(/^raw\//, ""))}</span></div>`).join("") || '<div class="muted">No activity yet.</div>';
   document.getElementById("units").innerHTML = `<thead><tr><th>Country</th><th>Agent</th><th class="num">Units</th><th class="num">Done</th><th class="num">Partial</th>
     <th class="num" title="Units with progress-log lines or file writes in the last ${win} minutes, or run by an ember worker. In brackets: units marked in progress in the queue.">Active (${win} min)</th><th class="num">Not started</th><th class="num" title="Elections not yet in SAGE: found by scouts → downloaded → processed into LSAGE">Elections found → downloaded → processed</th><th class="num">Rows</th><th class="num">Votes</th><th class="num">Located</th><th>Years</th><th>Last activity</th></tr></thead><tbody>` +
-    rows.map(r => `<tr onclick="selectTab(isoIndex('${r.iso3}'))" style="cursor:pointer"><td><b>${esc(r.country)}</b></td><td>${esc(r.owner || "–")}</td>
+    rows.map(r => `<tr onclick="selectTab(isoIndex('${r.iso3}'))" style="cursor:pointer"><td><b>${esc(r.country)}</b>${(DATA.countries[isoIndex(r.iso3)] || {}).downloads ? ' <span class="s-done" style="font-size:0.75em;padding:0 4px;border-radius:3px" title="Finished: open the tab to download">download</span>' : ""}</td><td>${esc(r.owner || "–")}</td>
       <td class="num">${fmt(r.n_units)}</td><td class="num">${fmt(r.done)}</td><td class="num">${fmt(r.partial)}</td>
       <td class="num" title="${esc((r.active_units || []).join(", "))}${r.active_by_owner && Object.keys(r.active_by_owner).length > 1 ? " (" + esc(Object.entries(r.active_by_owner).map(([k, n]) => k + " " + n).join(", ")) + ")" : ""}">${r.active_now != null ? fmt(r.active_now) : "–"}${r.in_progress ? ` <span class="muted">(${r.in_progress} queued as in progress)</span>` : ""}</td>
       <td class="num">${fmt(r.todo)}${r.blocked ? ` <span class="muted">(+${r.blocked} blocked)</span>` : ""}</td><td class="num">${pipeCell(r.pipeline)}</td><td class="num">${fmt(r.rows)}</td><td class="num">${fmt(r.votes)}</td>
