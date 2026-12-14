@@ -261,14 +261,13 @@ CL_NOT = {
 
 
 def changelog_for(c):
-    """Entries of the full change log that name the country (or an alias), plus the ones tagged 'All countries'."""
+    """Entries of the full change log that name the country (or an alias); 'All countries' entries are left out."""
     pat = re.compile(r'\b(?:' + '|'.join(re.escape(x) for x in [c] + CL_ALIASES.get(c, [])) + r')\b')
     if CHANGELOG_MD:
         hits = []
         for label, entry, txt, tag in CHANGELOG_MD:
             if tag.lower() == 'all countries':
-                hits.append((label, entry))
-                continue
+                continue  # owner 12-14: country pages list only entries about the country
             for x in CL_NOT.get(c, []):
                 txt = re.sub(x, '', txt)
             if pat.search(txt):
@@ -452,7 +451,7 @@ def country_page(c):
     cl = changelog_for(c)
     if cl:
         cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>The changes to the {E(c)} data in each release are '
-                   f'listed below, together with the changes made to all countries. These entries are drawn from the '
+                   f'listed below. These entries are drawn from the '
                    f'<a href="{CHANGELOG_URL if CHANGELOG_MD else "/#changelog"}">full changelog</a>.</p>\n'
                    f'    <ul class="changelog">'
                    + ''.join(f'<li><span class="cl-ver">{lab}</span>{ent}</li>' for lab, ent in cl) + '</ul>')
