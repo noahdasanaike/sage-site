@@ -138,7 +138,8 @@ function unitsDl(c, d) {
   if (!codes.length) return "";
   const rows = codes.map(k => `<tr><td>${esc(u[k].name || k)}</td><td class="num">${fmt(u[k].rows)}</td><td>${
     ["csv", "gpkg", "parquet"].map(x => dlCell(u[k][x], x)).filter(Boolean).join(" ")}</td><td class="muted">${esc(updStr(u[k].updated || d.uploaded || d.released))}</td></tr>`).join("");
-  return `<details><summary>By ${esc(c.unit_label)} (${codes.length}), all years</summary><div class="table-scroll"><table class="plain"><thead><tr><th>${esc(c.unit_label[0].toUpperCase() + c.unit_label.slice(1))}</th><th class="num">Rows</th><th>Downloads</th><th>Last updated</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
+  const lab = String(c.unit_label || "unit").replace(/_/g, " ");
+  return `<details><summary>By ${esc(lab)} (${codes.length}), all years</summary><div class="table-scroll"><table class="plain"><thead><tr><th>${esc(lab[0].toUpperCase() + lab.slice(1))}</th><th class="num">Rows</th><th>Downloads</th><th>Last updated</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
 }
 // A 'Latest activity' entry: an agent's progress-log message, or a count of files written in one folder.
 function feedWhat(e) {
