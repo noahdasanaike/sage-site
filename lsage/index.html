@@ -127,8 +127,8 @@ function renderDownloads(c) {
   el.innerHTML = `<h2 id="download">Download</h2>
     <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
     One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
-    <p><strong>All years:</strong> ${all}</p>
-    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>${unitsDl(c, d)}`;
+    ${all ? `<p><strong>All years:</strong> ${all}</p>` : ""}${d.partial ? `<p class="muted">${esc(d.partial)}</p>` : ""}
+    ${Object.keys(d.years).length ? `<details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>` : ""}${unitsDl(c, d)}`;
 }
 // Per-unit (e.g. per-state) downloads: every year of one unit, when the release has them (d.units).
 function unitsDl(c, d) {
