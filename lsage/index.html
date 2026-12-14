@@ -65,6 +65,7 @@
 <div class="tabs" id="tabs"></div>
 <div class="kpis" id="kpis"></div>
 <div id="downloads"></div>
+<h2 id="progress">Progress</h2>
 <div class="row2">
   <div><div id="mapwrap"></div><div class="legend" id="legend"></div></div>
   <div><h2 style="margin-top:0">Latest activity</h2><div class="feed" id="feed"></div></div>
@@ -126,8 +127,7 @@ function renderDownloads(c) {
     <p class="facts">${esc(c.country)}: ${fmt(d.contests)} contests, ${fmt(d.rows)} rows, ${pct(d.located)} of rows with geometry. Released ${esc(d.released)}.
     One row per candidate or option per contest per unit. GeoPackage files hold the polygons or points; join them to the results on <code>polygon_id</code>. The codebook lists coverage, offices, geometry sources and variables.</p>
     <p><strong>All years:</strong> ${all}</p>
-    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>
-    <h2 id="progress">Progress</h2>`;
+    <details><summary>By year (${Object.keys(d.years).length})</summary><div class="table-scroll"><table class="plain"><thead><tr><th>Year</th><th>Downloads</th></tr></thead><tbody>${yrs}</tbody></table></div></details>`;
 }
 function render() {
   if (CUR < 0) { renderDownloads(null); return renderOverall(); }
