@@ -201,6 +201,43 @@ def parse_changelog(src):
 CHANGELOG = parse_changelog(home)
 assert CHANGELOG, 'no changelog entries found in src/home.html'
 
+# The country pages use the full public change log (CHANGELOG.md of the sage repo), not the release summaries on
+# the home page: the summaries name few countries, so most per-country changes were missing (Armenia showed one entry
+# of seven). A copy is kept in data/ so the build does not depend on G:.
+CHANGELOG_URL = 'https://github.com/noahdasanaike/sage/blob/main/CHANGELOG.md'
+_cl_src = 'G:/sage/CHANGELOG.md'
+_cl_copy = os.path.join(ROOT, 'data', 'sage_CHANGELOG.md')
+if os.path.exists(_cl_src):
+    with open(_cl_src, encoding='utf-8') as _f, open(_cl_copy, 'w', encoding='utf-8', newline='\n') as _g:
+        _g.write(_f.read())
+
+
+def _md_inline(s):
+    s = html.escape(s, quote=False)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    return s
+
+
+def parse_changelog_md(path):
+    """[(release label, entry html, entry text, tag)] from CHANGELOG.md: every bullet under each '## vX (date)'."""
+    out, label = [], None
+    for line in open(path, encoding='utf-8'):
+        m = re.match(r'##\s+(v[\d.]+)\s*\((.*?)\)', line)
+        if m:
+            label = f'{m.group(1)}, {m.group(2)}'
+            continue
+        m = re.match(r'\s*[-*]\s+(.*\S)', line)
+        if m and label:
+            body = m.group(1)
+            t = re.match(r'\*\*(.+?)\*\*:?', body)
+            out.append((label, _md_inline(body), _text(_md_inline(body)), t.group(1).strip() if t else ''))
+    return out
+
+
+CHANGELOG_MD = parse_changelog_md(_cl_copy) if os.path.exists(_cl_copy) else []
+
 # Other names an entry may use for a country; each is matched as a whole word.
 CL_ALIASES = {
     'United States of America': ['United States', 'USA', 'US', 'Alaska', 'Arizona'],
@@ -224,7 +261,19 @@ CL_NOT = {
 
 
 def changelog_for(c):
+    """Entries of the full change log that name the country (or an alias), plus the ones tagged 'All countries'."""
     pat = re.compile(r'\b(?:' + '|'.join(re.escape(x) for x in [c] + CL_ALIASES.get(c, [])) + r')\b')
+    if CHANGELOG_MD:
+        hits = []
+        for label, entry, txt, tag in CHANGELOG_MD:
+            if tag.lower() == 'all countries':
+                hits.append((label, entry))
+                continue
+            for x in CL_NOT.get(c, []):
+                txt = re.sub(x, '', txt)
+            if pat.search(txt):
+                hits.append((label, entry))
+        return hits
     hits = []
     for label, entry, txt in CHANGELOG:
         for x in CL_NOT.get(c, []):
@@ -403,7 +452,8 @@ def country_page(c):
     cl = changelog_for(c)
     if cl:
         cl_html = (f'<h2 id="changelog">Changelog</h2>\n    <p>The changes to the {E(c)} data in each release are '
-                   f'listed below. These entries are drawn from the <a href="/#changelog">full changelog</a>.</p>\n'
+                   f'listed below, together with the changes made to all countries. These entries are drawn from the '
+                   f'<a href="{CHANGELOG_URL if CHANGELOG_MD else "/#changelog"}">full changelog</a>.</p>\n'
                    f'    <ul class="changelog">'
                    + ''.join(f'<li><span class="cl-ver">{lab}</span>{ent}</li>' for lab, ent in cl) + '</ul>')
     else:
